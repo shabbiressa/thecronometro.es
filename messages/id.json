@@ -1,0 +1,1051 @@
+{
+  "site": {
+    "brand": "thecronometro.net",
+    "tagline": "Pengukuran waktu akurat di browser Anda",
+    "homeBreadcrumb": "Beranda",
+    "skipToTool": "Lompat ke stopwatch",
+    "languageLabel": "Ganti bahasa",
+    "themeToLight": "Tema terang",
+    "themeToDark": "Tema gelap",
+    "updatedLabel": "Pembaruan terakhir",
+    "authorLine": "Ditulis dan ditinjau oleh Tim Editorial thecronometro.net",
+    "aboutLinkText": "Pelajari akurasi kami",
+    "relatedToolsTitle": "Alat waktu gratis lainnya",
+    "relatedToolsSubtitle": "Pilih alat yang tepat untuk belajar, olahraga, atau presentasi.",
+    "footerCopyright": "© 2026 thecronometro.net. Alat pengukur waktu online gratis.",
+    "footerNote": "Tanpa daftar, tanpa cookie pelacak, dan bisa dipakai offline sebagai PWA.",
+    "offlineBadge": "Mode offline aktif",
+    "installApp": "Pasang aplikasi",
+    "installIosTitle": "Pasang di iPhone atau iPad",
+    "installIosStep1": "1. Ketuk tombol Bagikan di Safari.",
+    "installIosStep2": "2. Pilih «Tambahkan ke Layar Utama».",
+    "close": "Tutup",
+    "notFoundTitle": "Halaman tidak ditemukan (404)",
+    "notFoundDescription": "Halaman yang diminta tidak tersedia.",
+    "notFoundBackHome": "Kembali ke stopwatch online",
+    "menuLabel": "Buka menu",
+    "allToolsLabel": "Semua alat"
+  },
+  "tool": {
+    "statusReady": "Siap",
+    "statusRunning": "Berjalan",
+    "statusPaused": "Jeda",
+    "statusFinished": "Selesai",
+    "start": "Mulai",
+    "pause": "Jeda",
+    "resume": "Lanjut",
+    "reset": "Reset",
+    "lap": "Putaran",
+    "fullscreen": "Layar penuh",
+    "exitFullscreen": "Keluar layar penuh",
+    "soundOn": "Suara aktif",
+    "soundOff": "Suara mati",
+    "copyLaps": "Salin putaran",
+    "copied": "Disalin",
+    "exportCsv": "Ekspor CSV",
+    "clearLaps": "Hapus",
+    "lapColIndex": "#",
+    "lapColSplit": "Split",
+    "lapColTotal": "Total",
+    "lapBest": "Tercepat",
+    "lapWorst": "Terlambat",
+    "lapsSummaryAvg": "Rata-rata",
+    "lapsEmpty": "Tekan «Putaran» atau tombol L saat stopwatch berjalan untuk mencatat waktu split.",
+    "shortcutsLabel": "Pintasan keyboard",
+    "shortcutSpace": "Spasi: mulai / jeda",
+    "shortcutLap": "L: putaran",
+    "shortcutReset": "R: reset",
+    "shortcutFullscreen": "F: layar penuh",
+    "presetsLabel": "Preset cepat",
+    "customDurationLabel": "Durasi khusus",
+    "applyDuration": "Terapkan",
+    "hoursShort": "j",
+    "minutesShort": "mnt",
+    "secondsShort": "dtk",
+    "eventLabelPlaceholder": "Label opsional (mis. Ujian, Oven)",
+    "alarmFinished": "Waktu habis!",
+    "dismissAlarm": "Hentikan alarm",
+    "pomodoroFocus": "Fokus",
+    "pomodoroShortBreak": "Istirahat pendek",
+    "pomodoroLongBreak": "Istirahat panjang",
+    "pomodoroSession": "Siklus",
+    "pomodoroCompleted": "Pomodoro hari ini",
+    "pomodoroAutoNext": "Mulai fase berikutnya otomatis",
+    "pomodoroSkip": "Lewati fase",
+    "studyBlock25": "25/5 Klasik",
+    "studyBlock50": "50/10 Ujian",
+    "studyBlock90": "90/20 Mendalam",
+    "studySubjectPlaceholder": "Mata pelajaran atau topik",
+    "studyMinutesToday": "Menit belajar hari ini",
+    "wakeLockActive": "Layar tetap menyala"
+  },
+  "contactForm": {
+    "nameLabel": "Nama",
+    "namePlaceholder": "Nama Anda",
+    "emailLabel": "Email",
+    "emailPlaceholder": "anda@contoh.id",
+    "topicLabel": "Topik",
+    "topics": [
+      "Saran fitur",
+      "Laporan bug",
+      "Kerja sama",
+      "Privasi"
+    ],
+    "messageLabel": "Pesan",
+    "messagePlaceholder": "Jelaskan masukan Anda beserta perangkat dan browser.",
+    "submitLabel": "Buka draf email",
+    "copyEmailLabel": "Salin email",
+    "emailCopied": "Tersalin",
+    "directEmail": "hola@thecronometro.net",
+    "successTitle": "Draf siap",
+    "successBody": "Kirim ke hola@thecronometro.net.",
+    "errorMissing": "Harap isi nama dan pesan."
+  },
+  "navLinks": [
+    {
+      "pageId": "home",
+      "label": "Stopwatch"
+    },
+    {
+      "pageId": "timer",
+      "label": "Timer"
+    },
+    {
+      "pageId": "pomodoro",
+      "label": "Pomodoro"
+    },
+    {
+      "pageId": "study",
+      "label": "Belajar"
+    },
+    {
+      "pageId": "big",
+      "label": "Besar"
+    }
+  ],
+  "footerToolLinks": [
+    "home",
+    "timer",
+    "pomodoro",
+    "study",
+    "big",
+    "digital",
+    "countdown"
+  ],
+  "footerInfoLinks": [
+    "about",
+    "contact",
+    "privacy",
+    "terms"
+  ],
+  "tools": {
+    "home": {
+      "navLabel": "Stopwatch",
+      "breadcrumbLabel": "Stopwatch online",
+      "seoTitle": "Stopwatch Online Gratis & Akurat | thecronometro.net",
+      "seoDescription": "Stopwatch online gratis dengan seperseratus detik, catatan putaran, layar penuh, dan ekspor CSV. Bisa digunakan offline.",
+      "h1": "Stopwatch online gratis",
+      "ogSubtitle": "Seperseratus detik · Putaran · Layar penuh",
+      "appName": "Stopwatch online — thecronometro.net",
+      "featureList": [
+        "Presisi 0,01 detik via performance.now()",
+        "Putaran tak terbatas",
+        "Ekspor CSV & salin cepat",
+        "Bisa offline sebagai PWA"
+      ],
+      "directAnswerTitle": "Apa itu stopwatch online?",
+      "directAnswer": "Stopwatch online adalah penghitung waktu digital gratis di browser yang menghitung maju dari nol hingga seperseratus detik. Anda dapat memulai, menjeda, mencatat putaran, dan mengekspor CSV tanpa kehilangan akurasi saat berpindah tab.",
+      "howTo": {
+        "title": "Cara menggunakan stopwatch online",
+        "description": "Ukur dan ekspor waktu dalam empat langkah.",
+        "steps": [
+          {
+            "name": "Klik Mulai atau tekan Spasi",
+            "text": "Mulai hitungan seketika."
+          },
+          {
+            "name": "Catat putaran",
+            "text": "Tekan Putaran atau L."
+          },
+          {
+            "name": "Mode layar penuh",
+            "text": "Tekan F untuk angka besar."
+          },
+          {
+            "name": "Ekspor hasil",
+            "text": "Salin atau unduh CSV."
+          }
+        ]
+      },
+      "qaBlocks": [
+        {
+          "question": "Mengapa tidak melambat di tab latar belakang?",
+          "directAnswer": "Mesin membaca jam sistem performance.now() setiap frame sehingga perpindahan tab tidak mengurangi detik."
+        },
+        {
+          "question": "Bedanya stopwatch dan timer?",
+          "directAnswer": "Stopwatch menghitung maju dari nol; timer menghitung mundur hingga nol lalu berbunyi."
+        },
+        {
+          "question": "Apakah bisa dipakai offline?",
+          "directAnswer": "Ya, seluruh perhitungan berjalan lokal dan mendukung PWA."
+        }
+      ],
+      "comparison": {
+        "title": "Perbandingan alat waktu",
+        "headers": [
+          "Alat",
+          "Arah",
+          "Fitur utama",
+          "Cocok untuk"
+        ],
+        "rows": [
+          [
+            "Stopwatch online",
+            "00:00 → maju",
+            "Putaran & 0,01 dtk",
+            "Olahraga, tes, lab"
+          ],
+          [
+            "Penghitung waktu",
+            "Durasi → 00:00",
+            "Preset & alarm",
+            "Dapur, istirahat"
+          ],
+          [
+            "Hitung mundur",
+            "Target → 00:00",
+            "Label & bar progres",
+            "Presentasi, ujian"
+          ]
+        ]
+      },
+      "useCases": {
+        "title": "Contoh penggunaan",
+        "items": [
+          {
+            "category": "Olahraga & gym",
+            "tip": "Pantau waktu istirahat antar set atau tiap kilometer."
+          },
+          {
+            "category": "Belajar & tryout",
+            "tip": "Ukur kecepatan mengerjakan soal tanpa gangguan ponsel."
+          },
+          {
+            "category": "Memasak",
+            "tip": "Layar tetap menyala otomatis selama berjalan."
+          },
+          {
+            "category": "Presentasi",
+            "tip": "Tampilkan di proyektor dan unduh CSV."
+          }
+        ]
+      },
+      "faqTitle": "Pertanyaan umum stopwatch",
+      "faqs": [
+        {
+          "question": "Apakah gratis?",
+          "answer": "Ya, 100% gratis tanpa akun."
+        },
+        {
+          "question": "Bagaimana jika halaman di-refresh?",
+          "answer": "Data tersimpan di localStorage."
+        },
+        {
+          "question": "Apakah layar HP mati?",
+          "answer": "Tidak, Screen Wake Lock menjaga layar menyala."
+        },
+        {
+          "question": "Pintasan keyboard?",
+          "answer": "Spasi, L, R, dan F."
+        },
+        {
+          "question": "Cara simpan putaran?",
+          "answer": "Gunakan tombol Salin atau Ekspor CSV."
+        }
+      ]
+    },
+    "big": {
+      "navLabel": "Besar",
+      "breadcrumbLabel": "Stopwatch besar",
+      "seoTitle": "Stopwatch Online Besar Layar Penuh | thecronometro.net",
+      "seoDescription": "Stopwatch layar penuh dengan angka raksasa kontras tinggi untuk gym, kelas, dan proyektor.",
+      "h1": "Stopwatch online besar",
+      "ogSubtitle": "Angka raksasa · Layar penuh · Kontras tinggi",
+      "appName": "Stopwatch besar — thecronometro.net",
+      "featureList": [
+        "Angka ekstra besar",
+        "Layar penuh satu klik",
+        "Angka tabular stabil",
+        "Tema gelap & terang"
+      ],
+      "directAnswerTitle": "Kegunaan stopwatch besar",
+      "directAnswer": "Menampilkan waktu dengan digit raksasa agar terbaca dari jauh di ruang kelas atau gym.",
+      "howTo": {
+        "title": "Menampilkan layar besar",
+        "description": "Siap dalam sekejap.",
+        "steps": [
+          {
+            "name": "Aktifkan layar penuh",
+            "text": "Tekan F."
+          },
+          {
+            "name": "Pilih tema",
+            "text": "Gelap atau terang sesuai cahaya."
+          },
+          {
+            "name": "Kontrol keyboard",
+            "text": "Spasi dan L dari jarak jauh."
+          }
+        ]
+      },
+      "qaBlocks": [
+        {
+          "question": "Mengapa angka tidak bergeser?",
+          "directAnswer": "Tabular-nums memberi lebar sama untuk tiap digit."
+        },
+        {
+          "question": "Layar tetap menyala?",
+          "directAnswer": "Ya, dengan Screen Wake Lock."
+        },
+        {
+          "question": "Cocok untuk TV 4K?",
+          "directAnswer": "Ya, otomatis menyesuaikan."
+        }
+      ],
+      "comparison": {
+        "title": "Perbandingan alat waktu",
+        "headers": [
+          "Alat",
+          "Arah",
+          "Fitur utama",
+          "Cocok untuk"
+        ],
+        "rows": [
+          [
+            "Stopwatch online",
+            "00:00 → maju",
+            "Putaran & 0,01 dtk",
+            "Olahraga, tes, lab"
+          ],
+          [
+            "Penghitung waktu",
+            "Durasi → 00:00",
+            "Preset & alarm",
+            "Dapur, istirahat"
+          ],
+          [
+            "Hitung mundur",
+            "Target → 00:00",
+            "Label & bar progres",
+            "Presentasi, ujian"
+          ]
+        ]
+      },
+      "useCases": {
+        "title": "Contoh penggunaan",
+        "items": [
+          {
+            "category": "Olahraga & gym",
+            "tip": "Pantau waktu istirahat antar set atau tiap kilometer."
+          },
+          {
+            "category": "Belajar & tryout",
+            "tip": "Ukur kecepatan mengerjakan soal tanpa gangguan ponsel."
+          },
+          {
+            "category": "Memasak",
+            "tip": "Layar tetap menyala otomatis selama berjalan."
+          }
+        ]
+      },
+      "faqTitle": "FAQ stopwatch besar",
+      "faqs": [
+        {
+          "question": "Apakah gratis?",
+          "answer": "Ya, 100% gratis tanpa akun."
+        },
+        {
+          "question": "Bagaimana jika halaman di-refresh?",
+          "answer": "Data tersimpan di localStorage."
+        },
+        {
+          "question": "Apakah layar HP mati?",
+          "answer": "Tidak, Screen Wake Lock menjaga layar menyala."
+        },
+        {
+          "question": "Pintasan keyboard?",
+          "answer": "Spasi, L, R, dan F."
+        },
+        {
+          "question": "Cara simpan putaran?",
+          "answer": "Gunakan tombol Salin atau Ekspor CSV."
+        }
+      ]
+    },
+    "digital": {
+      "navLabel": "Digital",
+      "breadcrumbLabel": "Stopwatch digital",
+      "seoTitle": "Stopwatch Digital Online 0,01 Detik | thecronometro.net",
+      "seoDescription": "Stopwatch digital presisi seperseratus detik dengan statistik tercepat, terlambat, rata-rata, dan CSV.",
+      "h1": "Stopwatch digital online",
+      "ogSubtitle": "Presisi 0,01 dtk · Statistik · CSV",
+      "appName": "Stopwatch digital — thecronometro.net",
+      "featureList": [
+        "Tampilan JJ:MM:DD.cc",
+        "Analisis tercepat/rata-rata",
+        "Jam monotonik",
+        "Ekspor CSV"
+      ],
+      "directAnswerTitle": "Keunggulan stopwatch digital",
+      "directAnswer": "Pembacaan angka presisi dengan analisis otomatis tiap split dan ekspor CSV.",
+      "howTo": {
+        "title": "Analisis putaran",
+        "description": "Pantau konsistensi kecepatan.",
+        "steps": [
+          {
+            "name": "Mulai",
+            "text": "Klik Mulai."
+          },
+          {
+            "name": "Catat split",
+            "text": "Tekan L."
+          },
+          {
+            "name": "Ekspor",
+            "text": "Unduh CSV."
+          }
+        ]
+      },
+      "qaBlocks": [
+        {
+          "question": "Seberapa akurat?",
+          "directAnswer": "Sub-milidetik menggunakan performance.now()."
+        },
+        {
+          "question": "Split vs Total?",
+          "directAnswer": "Split adalah putaran terakhir; total sejak awal."
+        },
+        {
+          "question": "Untuk QA/lab?",
+          "directAnswer": "Ya, sangat praktis."
+        }
+      ],
+      "comparison": {
+        "title": "Perbandingan alat waktu",
+        "headers": [
+          "Alat",
+          "Arah",
+          "Fitur utama",
+          "Cocok untuk"
+        ],
+        "rows": [
+          [
+            "Stopwatch online",
+            "00:00 → maju",
+            "Putaran & 0,01 dtk",
+            "Olahraga, tes, lab"
+          ],
+          [
+            "Penghitung waktu",
+            "Durasi → 00:00",
+            "Preset & alarm",
+            "Dapur, istirahat"
+          ],
+          [
+            "Hitung mundur",
+            "Target → 00:00",
+            "Label & bar progres",
+            "Presentasi, ujian"
+          ]
+        ]
+      },
+      "useCases": {
+        "title": "Contoh penggunaan",
+        "items": [
+          {
+            "category": "Olahraga & gym",
+            "tip": "Pantau waktu istirahat antar set atau tiap kilometer."
+          },
+          {
+            "category": "Belajar & tryout",
+            "tip": "Ukur kecepatan mengerjakan soal tanpa gangguan ponsel."
+          },
+          {
+            "category": "Memasak",
+            "tip": "Layar tetap menyala otomatis selama berjalan."
+          }
+        ]
+      },
+      "faqTitle": "FAQ stopwatch digital",
+      "faqs": [
+        {
+          "question": "Apakah gratis?",
+          "answer": "Ya, 100% gratis tanpa akun."
+        },
+        {
+          "question": "Bagaimana jika halaman di-refresh?",
+          "answer": "Data tersimpan di localStorage."
+        },
+        {
+          "question": "Apakah layar HP mati?",
+          "answer": "Tidak, Screen Wake Lock menjaga layar menyala."
+        },
+        {
+          "question": "Pintasan keyboard?",
+          "answer": "Spasi, L, R, dan F."
+        },
+        {
+          "question": "Cara simpan putaran?",
+          "answer": "Gunakan tombol Salin atau Ekspor CSV."
+        }
+      ]
+    },
+    "timer": {
+      "navLabel": "Timer",
+      "breadcrumbLabel": "Penghitung waktu",
+      "seoTitle": "Timer Online Gratis dengan Alarm | thecronometro.net",
+      "seoDescription": "Timer online gratis dengan alarm Web Audio, preset 5–60 menit, input manual, dan waktu di judul tab.",
+      "h1": "Timer online dengan alarm",
+      "ogSubtitle": "Preset cepat · Input manual · Alarm Web Audio",
+      "appName": "Penghitung waktu — thecronometro.net",
+      "featureList": [
+        "Preset 5, 10, 25, 45, 60 mnt",
+        "Input jam/menit/detik",
+        "Alarm tanpa unduh MP3",
+        "Sisa waktu di tab browser"
+      ],
+      "directAnswerTitle": "Apa itu timer online?",
+      "directAnswer": "Penghitung mundur gratis yang berbunyi dan memberi peringatan visual saat durasi mencapai nol.",
+      "howTo": {
+        "title": "Mengatur timer",
+        "description": "Cepat dan akurat.",
+        "steps": [
+          {
+            "name": "Pilih durasi",
+            "text": "Pilih preset atau ketik manual."
+          },
+          {
+            "name": "Cek suara",
+            "text": "Pastikan ikon suara aktif."
+          },
+          {
+            "name": "Mulai",
+            "text": "Sisa waktu tampil di judul tab."
+          }
+        ]
+      },
+      "qaBlocks": [
+        {
+          "question": "Bagaimana bunyi tanpa file audio?",
+          "directAnswer": "Web Audio API membuat nada langsung di browser."
+        },
+        {
+          "question": "Terlihat dari tab lain?",
+          "directAnswer": "Ya, di judul tab."
+        },
+        {
+          "question": "Akurat di latar belakang?",
+          "directAnswer": "Ya, dihitung terhadap jam sistem."
+        }
+      ],
+      "comparison": {
+        "title": "Perbandingan alat waktu",
+        "headers": [
+          "Alat",
+          "Arah",
+          "Fitur utama",
+          "Cocok untuk"
+        ],
+        "rows": [
+          [
+            "Stopwatch online",
+            "00:00 → maju",
+            "Putaran & 0,01 dtk",
+            "Olahraga, tes, lab"
+          ],
+          [
+            "Penghitung waktu",
+            "Durasi → 00:00",
+            "Preset & alarm",
+            "Dapur, istirahat"
+          ],
+          [
+            "Hitung mundur",
+            "Target → 00:00",
+            "Label & bar progres",
+            "Presentasi, ujian"
+          ]
+        ]
+      },
+      "useCases": {
+        "title": "Contoh penggunaan",
+        "items": [
+          {
+            "category": "Olahraga & gym",
+            "tip": "Pantau waktu istirahat antar set atau tiap kilometer."
+          },
+          {
+            "category": "Belajar & tryout",
+            "tip": "Ukur kecepatan mengerjakan soal tanpa gangguan ponsel."
+          },
+          {
+            "category": "Memasak",
+            "tip": "Layar tetap menyala otomatis selama berjalan."
+          },
+          {
+            "category": "Presentasi",
+            "tip": "Tampilkan di proyektor dan unduh CSV."
+          }
+        ]
+      },
+      "faqTitle": "FAQ timer online",
+      "faqs": [
+        {
+          "question": "Durasi maksimal?",
+          "answer": "99 jam 59 menit 59 detik."
+        },
+        {
+          "question": "Berbunyi jika laptop sleep?",
+          "answer": "Tidak, jaga perangkat tetap menyala."
+        },
+        {
+          "question": "Mematikan alarm?",
+          "answer": "Klik Hentikan alarm atau Reset."
+        },
+        {
+          "question": "Bisa dijeda?",
+          "answer": "Ya, kapan saja."
+        },
+        {
+          "question": "Bisa di HP?",
+          "answer": "Ya, pastikan mode senyap fisik mati."
+        }
+      ]
+    },
+    "countdown": {
+      "navLabel": "Hitung mundur",
+      "breadcrumbLabel": "Hitung mundur",
+      "seoTitle": "Hitung Mundur Online Gratis | thecronometro.net",
+      "seoDescription": "Hitung mundur dengan label acara, bilah progres, layar penuh, dan alarm.",
+      "h1": "Hitung mundur online",
+      "ogSubtitle": "Label acara · Bilah progres · Alarm",
+      "appName": "Hitung mundur — thecronometro.net",
+      "featureList": [
+        "Label acara yang bisa diedit",
+        "Bilah progres visual",
+        "Layar penuh bersih",
+        "Berfungsi offline"
+      ],
+      "directAnswerTitle": "Kapan memakai hitung mundur?",
+      "directAnswer": "Untuk menampilkan nama acara dan bilah progres di seminar, kelas, atau siaran langsung.",
+      "howTo": {
+        "title": "Memulai hitung mundur",
+        "description": "Jelas untuk audiens.",
+        "steps": [
+          {
+            "name": "Tulis label",
+            "text": "Mis. Istirahat atau Mulai sebentar lagi."
+          },
+          {
+            "name": "Atur waktu",
+            "text": "Preset atau manual."
+          },
+          {
+            "name": "Layar penuh",
+            "text": "Tekan F."
+          }
+        ]
+      },
+      "qaBlocks": [
+        {
+          "question": "Beda dari timer?",
+          "directAnswer": "Menambahkan label acara dan bilah progres."
+        },
+        {
+          "question": "Cocok untuk OBS/Zoom?",
+          "directAnswer": "Ya, bebas pop-up."
+        },
+        {
+          "question": "Progres akurat?",
+          "directAnswer": "Ya, sinkron dengan sistem."
+        }
+      ],
+      "comparison": {
+        "title": "Perbandingan alat waktu",
+        "headers": [
+          "Alat",
+          "Arah",
+          "Fitur utama",
+          "Cocok untuk"
+        ],
+        "rows": [
+          [
+            "Stopwatch online",
+            "00:00 → maju",
+            "Putaran & 0,01 dtk",
+            "Olahraga, tes, lab"
+          ],
+          [
+            "Penghitung waktu",
+            "Durasi → 00:00",
+            "Preset & alarm",
+            "Dapur, istirahat"
+          ],
+          [
+            "Hitung mundur",
+            "Target → 00:00",
+            "Label & bar progres",
+            "Presentasi, ujian"
+          ]
+        ]
+      },
+      "useCases": {
+        "title": "Contoh penggunaan",
+        "items": [
+          {
+            "category": "Olahraga & gym",
+            "tip": "Pantau waktu istirahat antar set atau tiap kilometer."
+          },
+          {
+            "category": "Belajar & tryout",
+            "tip": "Ukur kecepatan mengerjakan soal tanpa gangguan ponsel."
+          },
+          {
+            "category": "Memasak",
+            "tip": "Layar tetap menyala otomatis selama berjalan."
+          }
+        ]
+      },
+      "faqTitle": "FAQ hitung mundur",
+      "faqs": [
+        {
+          "question": "Durasi maksimal?",
+          "answer": "99 jam 59 menit 59 detik."
+        },
+        {
+          "question": "Berbunyi jika laptop sleep?",
+          "answer": "Tidak, jaga perangkat tetap menyala."
+        },
+        {
+          "question": "Mematikan alarm?",
+          "answer": "Klik Hentikan alarm atau Reset."
+        },
+        {
+          "question": "Bisa dijeda?",
+          "answer": "Ya, kapan saja."
+        },
+        {
+          "question": "Bisa di HP?",
+          "answer": "Ya, pastikan mode senyap fisik mati."
+        }
+      ]
+    },
+    "pomodoro": {
+      "navLabel": "Pomodoro",
+      "breadcrumbLabel": "Timer Pomodoro",
+      "seoTitle": "Timer Pomodoro Online 25/5 Gratis | thecronometro.net",
+      "seoDescription": "Timer Pomodoro gratis: 25 menit fokus, 5 menit istirahat, dan 15 menit istirahat panjang tiap 4 siklus.",
+      "h1": "Timer Pomodoro online",
+      "ogSubtitle": "Siklus 25 / 5 / 15 · Penghitung harian",
+      "appName": "Timer Pomodoro — thecronometro.net",
+      "featureList": [
+        "Siklus 25/5/15",
+        "Penghitung 4 ronde & harian",
+        "Opsi mulai otomatis",
+        "Bel lembut"
+      ],
+      "directAnswerTitle": "Apa itu timer Pomodoro?",
+      "directAnswer": "Mengatur fokus 25 menit dan istirahat 5 menit, dengan istirahat panjang 15 menit setiap empat siklus.",
+      "howTo": {
+        "title": "Cara memakai Pomodoro",
+        "description": "Empat langkah.",
+        "steps": [
+          {
+            "name": "Pilih satu tugas",
+            "text": "Tentukan target 25 menit."
+          },
+          {
+            "name": "Mulai Fokus",
+            "text": "Kerjakan tanpa gangguan."
+          },
+          {
+            "name": "Istirahat 5 menit",
+            "text": "Jauhkan mata dari layar."
+          },
+          {
+            "name": "Istirahat panjang",
+            "text": "15 menit setelah 4 siklus."
+          }
+        ]
+      },
+      "qaBlocks": [
+        {
+          "question": "Aturan 25/5/15?",
+          "directAnswer": "4 blok fokus 25 menit dengan jeda 5 menit lalu 15 menit."
+        },
+        {
+          "question": "Mengapa efektif?",
+          "directAnswer": "Mengurangi beban mental untuk mulai."
+        },
+        {
+          "question": "Blok 50 menit?",
+          "directAnswer": "Tersedia di timer belajar 50/10 dan 90/20."
+        }
+      ],
+      "comparison": {
+        "title": "Perbandingan alat waktu",
+        "headers": [
+          "Alat",
+          "Arah",
+          "Fitur utama",
+          "Cocok untuk"
+        ],
+        "rows": [
+          [
+            "Stopwatch online",
+            "00:00 → maju",
+            "Putaran & 0,01 dtk",
+            "Olahraga, tes, lab"
+          ],
+          [
+            "Penghitung waktu",
+            "Durasi → 00:00",
+            "Preset & alarm",
+            "Dapur, istirahat"
+          ],
+          [
+            "Hitung mundur",
+            "Target → 00:00",
+            "Label & bar progres",
+            "Presentasi, ujian"
+          ]
+        ]
+      },
+      "useCases": {
+        "title": "Contoh penggunaan",
+        "items": [
+          {
+            "category": "Olahraga & gym",
+            "tip": "Pantau waktu istirahat antar set atau tiap kilometer."
+          },
+          {
+            "category": "Belajar & tryout",
+            "tip": "Ukur kecepatan mengerjakan soal tanpa gangguan ponsel."
+          },
+          {
+            "category": "Memasak",
+            "tip": "Layar tetap menyala otomatis selama berjalan."
+          }
+        ]
+      },
+      "faqTitle": "FAQ Pomodoro",
+      "faqs": [
+        {
+          "question": "Jumlah harian tersimpan?",
+          "answer": "Ya, di localStorage."
+        },
+        {
+          "question": "Mulai otomatis?",
+          "answer": "Aktifkan kotak centang di bawah tombol."
+        },
+        {
+          "question": "Jika terganggu?",
+          "answer": "Jeda atau reset siklus."
+        },
+        {
+          "question": "Harus istirahat?",
+          "answer": "Ya, agar fokus tetap stabil."
+        },
+        {
+          "question": "Ada musik berat?",
+          "answer": "Tidak, hanya nada singkat."
+        }
+      ]
+    },
+    "study": {
+      "navLabel": "Belajar",
+      "breadcrumbLabel": "Timer belajar",
+      "seoTitle": "Timer Belajar Online (25/5, 50/10, 90/20) | thecronometro.net",
+      "seoDescription": "Timer belajar gratis dengan blok 25/5, 50/10, 90/20, label mata pelajaran, dan catatan menit belajar harian.",
+      "h1": "Timer belajar online",
+      "ogSubtitle": "Blok 25/5 · 50/10 · 90/20 · Menit hari ini",
+      "appName": "Timer belajar — thecronometro.net",
+      "featureList": [
+        "Preset 25/5, 50/10, 90/20",
+        "Label mata pelajaran",
+        "Total menit hari ini",
+        "Mode gelap nyaman"
+      ],
+      "directAnswerTitle": "Apa itu timer belajar?",
+      "directAnswer": "Menggabungkan blok belajar terstruktur, nama pelajaran, dan penghitung menit harian tanpa gangguan media sosial.",
+      "howTo": {
+        "title": "Atur sesi belajar",
+        "description": "Fokus maksimal.",
+        "steps": [
+          {
+            "name": "Isi pelajaran",
+            "text": "Catat materi."
+          },
+          {
+            "name": "Pilih blok",
+            "text": "25/5, 50/10, atau 90/20."
+          },
+          {
+            "name": "Kumpulkan menit",
+            "text": "Otomatis dijumlahkan hari ini."
+          }
+        ]
+      },
+      "qaBlocks": [
+        {
+          "question": "25/5 atau 50/10?",
+          "directAnswer": "25/5 untuk mulai cepat, 50/10 untuk bacaan panjang."
+        },
+        {
+          "question": "Mengapa hindari jam HP?",
+          "directAnswer": "Notifikasi mengganggu konsentrasi."
+        },
+        {
+          "question": "Di mana data disimpan?",
+          "directAnswer": "Hanya di browser Anda."
+        }
+      ],
+      "comparison": {
+        "title": "Perbandingan alat waktu",
+        "headers": [
+          "Alat",
+          "Arah",
+          "Fitur utama",
+          "Cocok untuk"
+        ],
+        "rows": [
+          [
+            "Stopwatch online",
+            "00:00 → maju",
+            "Putaran & 0,01 dtk",
+            "Olahraga, tes, lab"
+          ],
+          [
+            "Penghitung waktu",
+            "Durasi → 00:00",
+            "Preset & alarm",
+            "Dapur, istirahat"
+          ],
+          [
+            "Hitung mundur",
+            "Target → 00:00",
+            "Label & bar progres",
+            "Presentasi, ujian"
+          ]
+        ]
+      },
+      "useCases": {
+        "title": "Contoh penggunaan",
+        "items": [
+          {
+            "category": "Olahraga & gym",
+            "tip": "Pantau waktu istirahat antar set atau tiap kilometer."
+          },
+          {
+            "category": "Belajar & tryout",
+            "tip": "Ukur kecepatan mengerjakan soal tanpa gangguan ponsel."
+          },
+          {
+            "category": "Memasak",
+            "tip": "Layar tetap menyala otomatis selama berjalan."
+          }
+        ]
+      },
+      "faqTitle": "FAQ timer belajar",
+      "faqs": [
+        {
+          "question": "Jumlah harian tersimpan?",
+          "answer": "Ya, di localStorage."
+        },
+        {
+          "question": "Mulai otomatis?",
+          "answer": "Aktifkan kotak centang di bawah tombol."
+        },
+        {
+          "question": "Jika terganggu?",
+          "answer": "Jeda atau reset siklus."
+        },
+        {
+          "question": "Harus istirahat?",
+          "answer": "Ya, agar fokus tetap stabil."
+        },
+        {
+          "question": "Ada musik berat?",
+          "answer": "Tidak, hanya nada singkat."
+        }
+      ]
+    }
+  },
+  "info": {
+    "about": {
+      "navLabel": "Tentang",
+      "breadcrumbLabel": "Tentang",
+      "seoTitle": "Tentang thecronometro.net",
+      "seoDescription": "Akurasi dan privasi thecronometro.net.",
+      "h1": "Tentang thecronometro.net",
+      "lead": "Alat waktu cepat tanpa gangguan.",
+      "sections": [
+        {
+          "heading": "Teknologi",
+          "paragraphs": [
+            "Memakai performance.now() dan penyimpanan lokal."
+          ]
+        }
+      ]
+    },
+    "contact": {
+      "navLabel": "Kontak",
+      "breadcrumbLabel": "Kontak",
+      "seoTitle": "Kontak | thecronometro.net",
+      "seoDescription": "Hubungi tim thecronometro.net.",
+      "h1": "Kontak",
+      "lead": "Kirim saran atau laporan bug.",
+      "sections": [
+        {
+          "heading": "Hubungi kami",
+          "paragraphs": [
+            "hola@thecronometro.net"
+          ]
+        }
+      ]
+    },
+    "privacy": {
+      "navLabel": "Privasi",
+      "breadcrumbLabel": "Privasi",
+      "seoTitle": "Kebijakan Privasi | thecronometro.net",
+      "seoDescription": "Tanpa pelacakan, hanya penyimpanan lokal.",
+      "h1": "Kebijakan privasi",
+      "lead": "Tanpa akun atau cookie iklan.",
+      "sections": [
+        {
+          "heading": "Penyimpanan lokal",
+          "paragraphs": [
+            "Data tetap berada di perangkat Anda."
+          ]
+        }
+      ]
+    },
+    "terms": {
+      "navLabel": "Ketentuan",
+      "breadcrumbLabel": "Ketentuan",
+      "seoTitle": "Ketentuan Penggunaan | thecronometro.net",
+      "seoDescription": "Ketentuan penggunaan gratis thecronometro.net.",
+      "h1": "Ketentuan penggunaan",
+      "lead": "Gratis untuk semua.",
+      "sections": [
+        {
+          "heading": "Batasan tanggung jawab",
+          "paragraphs": [
+            "Gunakan perangkat resmi untuk kompetisi bersertifikat."
+          ]
+        }
+      ]
+    }
+  }
+}

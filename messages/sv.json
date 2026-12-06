@@ -1,0 +1,1051 @@
+{
+  "site": {
+    "brand": "thecronometro.net",
+    "tagline": "Exakt tidtagning direkt i webbläsaren",
+    "homeBreadcrumb": "Hem",
+    "skipToTool": "Gå till stoppuret",
+    "languageLabel": "Byt språk",
+    "themeToLight": "Byt till ljust tema",
+    "themeToDark": "Byt till mörkt tema",
+    "updatedLabel": "Senast uppdaterad",
+    "authorLine": "Skriven och granskad av redaktionen på thecronometro.net",
+    "aboutLinkText": "Läs om vår precision",
+    "relatedToolsTitle": "Fler gratis tidverktyg",
+    "relatedToolsSubtitle": "Välj rätt verktyg för studier, träning eller presentationer.",
+    "footerCopyright": "© 2026 thecronometro.net. Gratis tidtagarverktyg online.",
+    "footerNote": "Ingen registrering, inga spårningscookies och fungerar offline som PWA.",
+    "offlineBadge": "Offlineläge aktivt",
+    "installApp": "Installera app",
+    "installIosTitle": "Installera på iPhone eller iPad",
+    "installIosStep1": "1. Tryck på Dela i Safari.",
+    "installIosStep2": "2. Välj «Lägg till på hemskärmen».",
+    "close": "Stäng",
+    "notFoundTitle": "Sidan hittades inte (404)",
+    "notFoundDescription": "Sidan finns inte längre.",
+    "notFoundBackHome": "Tillbaka till stoppuret",
+    "menuLabel": "Öppna meny",
+    "allToolsLabel": "Alla verktyg"
+  },
+  "tool": {
+    "statusReady": "Redo",
+    "statusRunning": "Pågår",
+    "statusPaused": "Pausad",
+    "statusFinished": "Klar",
+    "start": "Starta",
+    "pause": "Pausa",
+    "resume": "Fortsätt",
+    "reset": "Återställ",
+    "lap": "Varv",
+    "fullscreen": "Helskärm",
+    "exitFullscreen": "Avsluta helskärm",
+    "soundOn": "Ljud på",
+    "soundOff": "Ljud av",
+    "copyLaps": "Kopiera varv",
+    "copied": "Kopierat",
+    "exportCsv": "Exportera CSV",
+    "clearLaps": "Rensa",
+    "lapColIndex": "#",
+    "lapColSplit": "Mellantid",
+    "lapColTotal": "Totalt",
+    "lapBest": "Snabbast",
+    "lapWorst": "Långsammast",
+    "lapsSummaryAvg": "Snitt",
+    "lapsEmpty": "Tryck på «Varv» eller L medan stoppuret går för att spara mellantider.",
+    "shortcutsLabel": "Kortkommandon",
+    "shortcutSpace": "Mellanslag: start / paus",
+    "shortcutLap": "L: varv",
+    "shortcutReset": "R: återställ",
+    "shortcutFullscreen": "F: helskärm",
+    "presetsLabel": "Snabbval",
+    "customDurationLabel": "Egen tid",
+    "applyDuration": "Verkställ",
+    "hoursShort": "h",
+    "minutesShort": "min",
+    "secondsShort": "s",
+    "eventLabelPlaceholder": "Valfri etikett (t.ex. Prov, Paus)",
+    "alarmFinished": "Tiden är ute!",
+    "dismissAlarm": "Stäng av larm",
+    "pomodoroFocus": "Fokus",
+    "pomodoroShortBreak": "Kort paus",
+    "pomodoroLongBreak": "Lång paus",
+    "pomodoroSession": "Cykel",
+    "pomodoroCompleted": "Pomodoros idag",
+    "pomodoroAutoNext": "Starta nästa fas automatiskt",
+    "pomodoroSkip": "Hoppa över",
+    "studyBlock25": "25/5 Klassisk",
+    "studyBlock50": "50/10 Tentamen",
+    "studyBlock90": "90/20 Djupfokus",
+    "studySubjectPlaceholder": "Ämne eller kurs",
+    "studyMinutesToday": "Studerade minuter idag",
+    "wakeLockActive": "Skärmen hålls vaken"
+  },
+  "contactForm": {
+    "nameLabel": "Namn",
+    "namePlaceholder": "Ditt namn",
+    "emailLabel": "E-post",
+    "emailPlaceholder": "du@exempel.se",
+    "topicLabel": "Ämne",
+    "topics": [
+      "Förslag",
+      "Felrapport",
+      "Samarbete",
+      "Integritet"
+    ],
+    "messageLabel": "Meddelande",
+    "messagePlaceholder": "Beskriv ditt ärende samt enhet och webbläsare.",
+    "submitLabel": "Öppna i e-postapp",
+    "copyEmailLabel": "Kopiera e-post",
+    "emailCopied": "Kopierad",
+    "directEmail": "hola@thecronometro.net",
+    "successTitle": "Utkast klart",
+    "successBody": "Skicka till hola@thecronometro.net.",
+    "errorMissing": "Ange namn och meddelande."
+  },
+  "navLinks": [
+    {
+      "pageId": "home",
+      "label": "Stoppur"
+    },
+    {
+      "pageId": "timer",
+      "label": "Timer"
+    },
+    {
+      "pageId": "pomodoro",
+      "label": "Pomodoro"
+    },
+    {
+      "pageId": "study",
+      "label": "Studier"
+    },
+    {
+      "pageId": "big",
+      "label": "Stort"
+    }
+  ],
+  "footerToolLinks": [
+    "home",
+    "timer",
+    "pomodoro",
+    "study",
+    "big",
+    "digital",
+    "countdown"
+  ],
+  "footerInfoLinks": [
+    "about",
+    "contact",
+    "privacy",
+    "terms"
+  ],
+  "tools": {
+    "home": {
+      "navLabel": "Stoppur",
+      "breadcrumbLabel": "Online-stoppur",
+      "seoTitle": "Gratis Stoppur Online med Hundradelar | thecronometro.net",
+      "seoDescription": "Exakt gratis online-stoppur med hundradels sekunder, varvtider, helskärm och CSV-export. Fungerar offline.",
+      "h1": "Gratis stoppur online",
+      "ogSubtitle": "Hundradelar · Varvtider · Helskärm",
+      "appName": "Online-stoppur — thecronometro.net",
+      "featureList": [
+        "Hundradels precision med performance.now()",
+        "Obegränsat antal varv",
+        "CSV-export och kopiering",
+        "Fungerar offline som PWA"
+      ],
+      "directAnswerTitle": "Vad är ett online-stoppur?",
+      "directAnswer": "Ett gratis digitalt tidtagarur direkt i webbläsaren som räknar uppåt från noll med hundradels precision, stöder varvtider och behåller tiden exakt även om du byter flik.",
+      "howTo": {
+        "title": "Så använder du stoppuret",
+        "description": "Mät och exportera i fyra steg.",
+        "steps": [
+          {
+            "name": "Starta med klick eller Mellanslag",
+            "text": "Sätt igång tidtagningen direkt."
+          },
+          {
+            "name": "Logga varv",
+            "text": "Tryck på Varv eller L."
+          },
+          {
+            "name": "Öppna helskärm",
+            "text": "Tryck F för stora siffror."
+          },
+          {
+            "name": "Exportera",
+            "text": "Kopiera eller ladda ner CSV."
+          }
+        ]
+      },
+      "qaBlocks": [
+        {
+          "question": "Varför tappar det aldrig tid i bakgrunden?",
+          "directAnswer": "Motorn läser webbläsarens högupplösta performance.now()-klocka vid varje bildruta."
+        },
+        {
+          "question": "Skillnad mellan stoppur och timer?",
+          "directAnswer": "Stoppuret räknar uppåt från noll medan timern räknar ned till noll och larmar."
+        },
+        {
+          "question": "Fungerar det offline?",
+          "directAnswer": "Ja, all beräkning sker lokalt och kan installeras som PWA."
+        }
+      ],
+      "comparison": {
+        "title": "Jämförelse av verktyg",
+        "headers": [
+          "Verktyg",
+          "Riktning",
+          "Funktion",
+          "Passar för"
+        ],
+        "rows": [
+          [
+            "Stoppur",
+            "00:00 → upp",
+            "Varv & hundradelar",
+            "Sport, labb, tester"
+          ],
+          [
+            "Timer",
+            "Tid → 00:00",
+            "Snabbval & larm",
+            "Matlagning, pauser"
+          ],
+          [
+            "Nedräkning",
+            "Mål → 00:00",
+            "Etikett & förloppsindikator",
+            "Föredrag, prov"
+          ]
+        ]
+      },
+      "useCases": {
+        "title": "Vanliga användningsområden",
+        "items": [
+          {
+            "category": "Träning",
+            "tip": "Mät vila mellan set och kilometertider."
+          },
+          {
+            "category": "Studier",
+            "tip": "Ta tid på övningsprov utan mobilstörningar."
+          },
+          {
+            "category": "Kök",
+            "tip": "Skärmen hålls tänd automatiskt."
+          },
+          {
+            "category": "Presentationer",
+            "tip": "Visa på projektor och exportera CSV."
+          }
+        ]
+      },
+      "faqTitle": "Vanliga frågor",
+      "faqs": [
+        {
+          "question": "Är det helt gratis?",
+          "answer": "Ja, utan konto och kostnad."
+        },
+        {
+          "question": "Vad händer vid omladdning?",
+          "answer": "Tiden sparas i localStorage."
+        },
+        {
+          "question": "Släcks mobilskärmen?",
+          "answer": "Nej, Screen Wake Lock håller den vaken."
+        },
+        {
+          "question": "Kortkommandon?",
+          "answer": "Mellanslag, L, R och F."
+        },
+        {
+          "question": "Hur sparar jag varv?",
+          "answer": "Via Kopiera varv eller Exportera CSV."
+        }
+      ]
+    },
+    "big": {
+      "navLabel": "Stort",
+      "breadcrumbLabel": "Stort stoppur",
+      "seoTitle": "Stort Stoppur Online i Helskärm | thecronometro.net",
+      "seoDescription": "Stort stoppur med jättesiffror i helskärm för gym, klassrum och projektorer.",
+      "h1": "Stort stoppur online",
+      "ogSubtitle": "Jättesiffror · Helskärm · Hög kontrast",
+      "appName": "Stort stoppur — thecronometro.net",
+      "featureList": [
+        "Extra stora siffror",
+        "Ett klick till helskärm",
+        "Tabellsiffror utan darr",
+        "Mörkt och ljust läge"
+      ],
+      "directAnswerTitle": "När behövs ett stort stoppur?",
+      "directAnswer": "När tiden behöver läsas på långt håll i klassrum, gym eller på scen.",
+      "howTo": {
+        "title": "Projicera stoppuret",
+        "description": "Redo direkt.",
+        "steps": [
+          {
+            "name": "Helskärm",
+            "text": "Tryck F."
+          },
+          {
+            "name": "Välj kontrast",
+            "text": "Mörkt eller ljust."
+          },
+          {
+            "name": "Tangentbord",
+            "text": "Mellanslag och L."
+          }
+        ]
+      },
+      "qaBlocks": [
+        {
+          "question": "Varför hoppar inte siffrorna?",
+          "directAnswer": "Tabular-nums ger varje siffra exakt samma bredd."
+        },
+        {
+          "question": "Hålls skärmen vaken?",
+          "directAnswer": "Ja, via Screen Wake Lock."
+        },
+        {
+          "question": "Funkar det på TV?",
+          "directAnswer": "Ja, skalar upp till 4K."
+        }
+      ],
+      "comparison": {
+        "title": "Jämförelse av verktyg",
+        "headers": [
+          "Verktyg",
+          "Riktning",
+          "Funktion",
+          "Passar för"
+        ],
+        "rows": [
+          [
+            "Stoppur",
+            "00:00 → upp",
+            "Varv & hundradelar",
+            "Sport, labb, tester"
+          ],
+          [
+            "Timer",
+            "Tid → 00:00",
+            "Snabbval & larm",
+            "Matlagning, pauser"
+          ],
+          [
+            "Nedräkning",
+            "Mål → 00:00",
+            "Etikett & förloppsindikator",
+            "Föredrag, prov"
+          ]
+        ]
+      },
+      "useCases": {
+        "title": "Vanliga användningsområden",
+        "items": [
+          {
+            "category": "Träning",
+            "tip": "Mät vila mellan set och kilometertider."
+          },
+          {
+            "category": "Studier",
+            "tip": "Ta tid på övningsprov utan mobilstörningar."
+          },
+          {
+            "category": "Kök",
+            "tip": "Skärmen hålls tänd automatiskt."
+          }
+        ]
+      },
+      "faqTitle": "Vanliga frågor",
+      "faqs": [
+        {
+          "question": "Är det helt gratis?",
+          "answer": "Ja, utan konto och kostnad."
+        },
+        {
+          "question": "Vad händer vid omladdning?",
+          "answer": "Tiden sparas i localStorage."
+        },
+        {
+          "question": "Släcks mobilskärmen?",
+          "answer": "Nej, Screen Wake Lock håller den vaken."
+        },
+        {
+          "question": "Kortkommandon?",
+          "answer": "Mellanslag, L, R och F."
+        },
+        {
+          "question": "Hur sparar jag varv?",
+          "answer": "Via Kopiera varv eller Exportera CSV."
+        }
+      ]
+    },
+    "digital": {
+      "navLabel": "Digitalt",
+      "breadcrumbLabel": "Digitalt stoppur",
+      "seoTitle": "Digitalt Stoppur med Hundradelar | thecronometro.net",
+      "seoDescription": "Exakt digitalt stoppur med hundradelar, snabbaste/långsammaste/snittvarv och CSV-export.",
+      "h1": "Digitalt stoppur online",
+      "ogSubtitle": "0,01 s · Varvstatistik · CSV",
+      "appName": "Digitalt stoppur — thecronometro.net",
+      "featureList": [
+        "Tydlig HH:MM:SS.cc",
+        "Snabbaste/långsammaste/snitt",
+        "Monoton klocka",
+        "CSV-export"
+      ],
+      "directAnswerTitle": "Fördelar med digitalt stoppur",
+      "directAnswer": "Ger exakt siffervisning och automatisk varvanalys.",
+      "howTo": {
+        "title": "Analysera varv",
+        "description": "Följ ditt tempo.",
+        "steps": [
+          {
+            "name": "Starta",
+            "text": "Tryck Starta."
+          },
+          {
+            "name": "Logga varv",
+            "text": "Tryck L."
+          },
+          {
+            "name": "Exportera",
+            "text": "Hämta CSV."
+          }
+        ]
+      },
+      "qaBlocks": [
+        {
+          "question": "Hur exakt är det?",
+          "directAnswer": "Submillisekundprecision med performance.now()."
+        },
+        {
+          "question": "Mellantid vs totaltid?",
+          "directAnswer": "Mellantid visar senaste varvet."
+        },
+        {
+          "question": "Bra för tester?",
+          "directAnswer": "Ja, med snabb CSV."
+        }
+      ],
+      "comparison": {
+        "title": "Jämförelse av verktyg",
+        "headers": [
+          "Verktyg",
+          "Riktning",
+          "Funktion",
+          "Passar för"
+        ],
+        "rows": [
+          [
+            "Stoppur",
+            "00:00 → upp",
+            "Varv & hundradelar",
+            "Sport, labb, tester"
+          ],
+          [
+            "Timer",
+            "Tid → 00:00",
+            "Snabbval & larm",
+            "Matlagning, pauser"
+          ],
+          [
+            "Nedräkning",
+            "Mål → 00:00",
+            "Etikett & förloppsindikator",
+            "Föredrag, prov"
+          ]
+        ]
+      },
+      "useCases": {
+        "title": "Vanliga användningsområden",
+        "items": [
+          {
+            "category": "Träning",
+            "tip": "Mät vila mellan set och kilometertider."
+          },
+          {
+            "category": "Studier",
+            "tip": "Ta tid på övningsprov utan mobilstörningar."
+          },
+          {
+            "category": "Kök",
+            "tip": "Skärmen hålls tänd automatiskt."
+          }
+        ]
+      },
+      "faqTitle": "Vanliga frågor",
+      "faqs": [
+        {
+          "question": "Är det helt gratis?",
+          "answer": "Ja, utan konto och kostnad."
+        },
+        {
+          "question": "Vad händer vid omladdning?",
+          "answer": "Tiden sparas i localStorage."
+        },
+        {
+          "question": "Släcks mobilskärmen?",
+          "answer": "Nej, Screen Wake Lock håller den vaken."
+        },
+        {
+          "question": "Kortkommandon?",
+          "answer": "Mellanslag, L, R och F."
+        },
+        {
+          "question": "Hur sparar jag varv?",
+          "answer": "Via Kopiera varv eller Exportera CSV."
+        }
+      ]
+    },
+    "timer": {
+      "navLabel": "Timer",
+      "breadcrumbLabel": "Timer online",
+      "seoTitle": "Gratis Timer Online med Larm | thecronometro.net",
+      "seoDescription": "Gratis timer med Web Audio-larm, snabbval (5, 10, 25, 45, 60 min), egen tid och återstående tid i fliken.",
+      "h1": "Online-timer med larm",
+      "ogSubtitle": "Snabbval · Egen tid · Ljudlarm",
+      "appName": "Timer online — thecronometro.net",
+      "featureList": [
+        "Snabbval 5–60 min",
+        "Valfri H:M:S",
+        "Larm utan ljudfiler",
+        "Visas i fliktiteln"
+      ],
+      "directAnswerTitle": "Vad är en online-timer?",
+      "directAnswer": "Räknar ned från vald tid till noll och signalerar med ljud och bild.",
+      "howTo": {
+        "title": "Ställ in timern",
+        "description": "Snabbt och enkelt.",
+        "steps": [
+          {
+            "name": "Välj tid",
+            "text": "Klicka snabbval eller ange själv."
+          },
+          {
+            "name": "Kolla ljudet",
+            "text": "Låt högtalaren vara på."
+          },
+          {
+            "name": "Starta",
+            "text": "Se tiden i webbläsarfliken."
+          }
+        ]
+      },
+      "qaBlocks": [
+        {
+          "question": "Hur låter larmet offline?",
+          "directAnswer": "Web Audio API skapar ljudet direkt i webbläsaren."
+        },
+        {
+          "question": "Syns i andra flikar?",
+          "directAnswer": "Ja, i sidtiteln."
+        },
+        {
+          "question": "Tappar den fart i bakgrunden?",
+          "directAnswer": "Nej, kontroll mot systemklockan."
+        }
+      ],
+      "comparison": {
+        "title": "Jämförelse av verktyg",
+        "headers": [
+          "Verktyg",
+          "Riktning",
+          "Funktion",
+          "Passar för"
+        ],
+        "rows": [
+          [
+            "Stoppur",
+            "00:00 → upp",
+            "Varv & hundradelar",
+            "Sport, labb, tester"
+          ],
+          [
+            "Timer",
+            "Tid → 00:00",
+            "Snabbval & larm",
+            "Matlagning, pauser"
+          ],
+          [
+            "Nedräkning",
+            "Mål → 00:00",
+            "Etikett & förloppsindikator",
+            "Föredrag, prov"
+          ]
+        ]
+      },
+      "useCases": {
+        "title": "Vanliga användningsområden",
+        "items": [
+          {
+            "category": "Träning",
+            "tip": "Mät vila mellan set och kilometertider."
+          },
+          {
+            "category": "Studier",
+            "tip": "Ta tid på övningsprov utan mobilstörningar."
+          },
+          {
+            "category": "Kök",
+            "tip": "Skärmen hålls tänd automatiskt."
+          },
+          {
+            "category": "Presentationer",
+            "tip": "Visa på projektor och exportera CSV."
+          }
+        ]
+      },
+      "faqTitle": "Vanliga frågor",
+      "faqs": [
+        {
+          "question": "Maxlängd?",
+          "answer": "99 timmar 59 minuter 59 sekunder."
+        },
+        {
+          "question": "Larmar i viloläge?",
+          "answer": "Nej, håll datorn vaken."
+        },
+        {
+          "question": "Stoppa larm?",
+          "answer": "Klicka Stäng av larm eller Återställ."
+        },
+        {
+          "question": "Pausa?",
+          "answer": "Ja, när som helst."
+        },
+        {
+          "question": "Funkar i mobilen?",
+          "answer": "Ja, stäng av fysiskt tyst läge för ljud."
+        }
+      ]
+    },
+    "countdown": {
+      "navLabel": "Nedräkning",
+      "breadcrumbLabel": "Nedräkning",
+      "seoTitle": "Gratis Nedräkning Online med Etikett | thecronometro.net",
+      "seoDescription": "Anpassningsbar nedräkning med händelseetikett, förloppsindikator och helskärm.",
+      "h1": "Nedräkning online",
+      "ogSubtitle": "Etikett · Förlopp · Larm",
+      "appName": "Nedräkning — thecronometro.net",
+      "featureList": [
+        "Valfri händelseetikett",
+        "Visuell förloppsindikator",
+        "Ren helskärm",
+        "Fungerar offline"
+      ],
+      "directAnswerTitle": "Vad är en nedräkning online?",
+      "directAnswer": "Visar kvarvarande tid till en deadline med etikett och stapel för föreläsningar, prov och sändningar.",
+      "howTo": {
+        "title": "Starta nedräkning",
+        "description": "Tydligt för publik.",
+        "steps": [
+          {
+            "name": "Skriv etikett",
+            "text": "T.ex. Fikapaus."
+          },
+          {
+            "name": "Välj längd",
+            "text": "Snabbval eller egen tid."
+          },
+          {
+            "name": "Helskärm",
+            "text": "Tryck F."
+          }
+        ]
+      },
+      "qaBlocks": [
+        {
+          "question": "Skillnad mot timer?",
+          "directAnswer": "Lägger till etikett och stapel för delade skärmar."
+        },
+        {
+          "question": "Passar OBS/Meet?",
+          "directAnswer": "Ja, helt utan popups."
+        },
+        {
+          "question": "Exakt stapel?",
+          "directAnswer": "Ja, beräknas mot systemtid."
+        }
+      ],
+      "comparison": {
+        "title": "Jämförelse av verktyg",
+        "headers": [
+          "Verktyg",
+          "Riktning",
+          "Funktion",
+          "Passar för"
+        ],
+        "rows": [
+          [
+            "Stoppur",
+            "00:00 → upp",
+            "Varv & hundradelar",
+            "Sport, labb, tester"
+          ],
+          [
+            "Timer",
+            "Tid → 00:00",
+            "Snabbval & larm",
+            "Matlagning, pauser"
+          ],
+          [
+            "Nedräkning",
+            "Mål → 00:00",
+            "Etikett & förloppsindikator",
+            "Föredrag, prov"
+          ]
+        ]
+      },
+      "useCases": {
+        "title": "Vanliga användningsområden",
+        "items": [
+          {
+            "category": "Träning",
+            "tip": "Mät vila mellan set och kilometertider."
+          },
+          {
+            "category": "Studier",
+            "tip": "Ta tid på övningsprov utan mobilstörningar."
+          },
+          {
+            "category": "Kök",
+            "tip": "Skärmen hålls tänd automatiskt."
+          }
+        ]
+      },
+      "faqTitle": "Vanliga frågor",
+      "faqs": [
+        {
+          "question": "Maxlängd?",
+          "answer": "99 timmar 59 minuter 59 sekunder."
+        },
+        {
+          "question": "Larmar i viloläge?",
+          "answer": "Nej, håll datorn vaken."
+        },
+        {
+          "question": "Stoppa larm?",
+          "answer": "Klicka Stäng av larm eller Återställ."
+        },
+        {
+          "question": "Pausa?",
+          "answer": "Ja, när som helst."
+        },
+        {
+          "question": "Funkar i mobilen?",
+          "answer": "Ja, stäng av fysiskt tyst läge för ljud."
+        }
+      ]
+    },
+    "pomodoro": {
+      "navLabel": "Pomodoro",
+      "breadcrumbLabel": "Pomodoro-timer",
+      "seoTitle": "Pomodoro-Timer Online 25/5 Gratis | thecronometro.net",
+      "seoDescription": "Gratis Pomodoro-timer med 25 min fokus, 5 min kort paus och 15 min lång paus efter 4 cykler.",
+      "h1": "Pomodoro-timer online",
+      "ogSubtitle": "25 / 5 / 15 cykler · Dagsräknare",
+      "appName": "Pomodoro-timer — thecronometro.net",
+      "featureList": [
+        "25/5/15-cykler",
+        "4-rundorsräknare",
+        "Valfri autostart",
+        "Mjuk signal"
+      ],
+      "directAnswerTitle": "Vad är en Pomodoro-timer?",
+      "directAnswer": "Varvar 25 minuters fokuserat arbete med 5 minuters paus och 15 minuters lång paus efter fyra rundor.",
+      "howTo": {
+        "title": "Använd Pomodoro-metoden",
+        "description": "Fyra steg.",
+        "steps": [
+          {
+            "name": "Välj en uppgift",
+            "text": "Fokusera på ett mål."
+          },
+          {
+            "name": "Starta Fokus",
+            "text": "Jobba 25 minuter."
+          },
+          {
+            "name": "Ta 5 min paus",
+            "text": "Vila ögonen."
+          },
+          {
+            "name": "Lång paus efter 4 cykler",
+            "text": "15 minuters återhämtning."
+          }
+        ]
+      },
+      "qaBlocks": [
+        {
+          "question": "Hur funkar 25/5/15?",
+          "directAnswer": "4 pass à 25 min med 5 min paus och sedan 15 min vila."
+        },
+        {
+          "question": "Varför minskar det prokrastinering?",
+          "directAnswer": "25 min känns lätt att påbörja."
+        },
+        {
+          "question": "Längre pass?",
+          "directAnswer": "Se studietimern för 50/10 och 90/20."
+        }
+      ],
+      "comparison": {
+        "title": "Jämförelse av verktyg",
+        "headers": [
+          "Verktyg",
+          "Riktning",
+          "Funktion",
+          "Passar för"
+        ],
+        "rows": [
+          [
+            "Stoppur",
+            "00:00 → upp",
+            "Varv & hundradelar",
+            "Sport, labb, tester"
+          ],
+          [
+            "Timer",
+            "Tid → 00:00",
+            "Snabbval & larm",
+            "Matlagning, pauser"
+          ],
+          [
+            "Nedräkning",
+            "Mål → 00:00",
+            "Etikett & förloppsindikator",
+            "Föredrag, prov"
+          ]
+        ]
+      },
+      "useCases": {
+        "title": "Vanliga användningsområden",
+        "items": [
+          {
+            "category": "Träning",
+            "tip": "Mät vila mellan set och kilometertider."
+          },
+          {
+            "category": "Studier",
+            "tip": "Ta tid på övningsprov utan mobilstörningar."
+          },
+          {
+            "category": "Kök",
+            "tip": "Skärmen hålls tänd automatiskt."
+          }
+        ]
+      },
+      "faqTitle": "Vanliga frågor",
+      "faqs": [
+        {
+          "question": "Sparas dagens antal?",
+          "answer": "Ja, lokalt i webbläsaren."
+        },
+        {
+          "question": "Kan pausen starta själv?",
+          "answer": "Ja, markera autostart."
+        },
+        {
+          "question": "Vid avbrott?",
+          "answer": "Pausa eller starta om."
+        },
+        {
+          "question": "Behövs pausen?",
+          "answer": "Ja, för uthålligt fokus."
+        },
+        {
+          "question": "Bakgrundsmusik?",
+          "answer": "Nej, bara en mild signal."
+        }
+      ]
+    },
+    "study": {
+      "navLabel": "Studier",
+      "breadcrumbLabel": "Studietimer",
+      "seoTitle": "Studietimer Online (25/5, 50/10, 90/20) | thecronometro.net",
+      "seoDescription": "Gratis studietimer med 25/5, 50/10 och 90/20 block, ämnesetikett och daglig studieminut-räknare.",
+      "h1": "Studietimer online",
+      "ogSubtitle": "25/5 · 50/10 · 90/20 · Minuter idag",
+      "appName": "Studietimer — thecronometro.net",
+      "featureList": [
+        "25/5, 50/10, 90/20",
+        "Ämnesfält",
+        "Dagliga studieminuter",
+        "Mörkt läge"
+      ],
+      "directAnswerTitle": "Vad är en studietimer?",
+      "directAnswer": "Kombinerar strukturerade studieblock, ämnesetikett och lokal minuträkning utan störningar.",
+      "howTo": {
+        "title": "Strukturera studierna",
+        "description": "Mätbar pluggtid.",
+        "steps": [
+          {
+            "name": "Ange ämne",
+            "text": "Skriv kursnamn."
+          },
+          {
+            "name": "Välj block",
+            "text": "25/5, 50/10 eller 90/20."
+          },
+          {
+            "name": "Samla minuter",
+            "text": "Summeras automatiskt idag."
+          }
+        ]
+      },
+      "qaBlocks": [
+        {
+          "question": "25/5 eller 50/10?",
+          "directAnswer": "25/5 för repetition, 50/10 för djupplugg."
+        },
+        {
+          "question": "Varför inte mobilen?",
+          "directAnswer": "Notiser bryter koncentrationen."
+        },
+        {
+          "question": "Var sparas tiden?",
+          "directAnswer": "Endast lokalt i localStorage."
+        }
+      ],
+      "comparison": {
+        "title": "Jämförelse av verktyg",
+        "headers": [
+          "Verktyg",
+          "Riktning",
+          "Funktion",
+          "Passar för"
+        ],
+        "rows": [
+          [
+            "Stoppur",
+            "00:00 → upp",
+            "Varv & hundradelar",
+            "Sport, labb, tester"
+          ],
+          [
+            "Timer",
+            "Tid → 00:00",
+            "Snabbval & larm",
+            "Matlagning, pauser"
+          ],
+          [
+            "Nedräkning",
+            "Mål → 00:00",
+            "Etikett & förloppsindikator",
+            "Föredrag, prov"
+          ]
+        ]
+      },
+      "useCases": {
+        "title": "Vanliga användningsområden",
+        "items": [
+          {
+            "category": "Träning",
+            "tip": "Mät vila mellan set och kilometertider."
+          },
+          {
+            "category": "Studier",
+            "tip": "Ta tid på övningsprov utan mobilstörningar."
+          },
+          {
+            "category": "Kök",
+            "tip": "Skärmen hålls tänd automatiskt."
+          }
+        ]
+      },
+      "faqTitle": "Vanliga frågor",
+      "faqs": [
+        {
+          "question": "Sparas dagens antal?",
+          "answer": "Ja, lokalt i webbläsaren."
+        },
+        {
+          "question": "Kan pausen starta själv?",
+          "answer": "Ja, markera autostart."
+        },
+        {
+          "question": "Vid avbrott?",
+          "answer": "Pausa eller starta om."
+        },
+        {
+          "question": "Behövs pausen?",
+          "answer": "Ja, för uthålligt fokus."
+        },
+        {
+          "question": "Bakgrundsmusik?",
+          "answer": "Nej, bara en mild signal."
+        }
+      ]
+    }
+  },
+  "info": {
+    "about": {
+      "navLabel": "Om oss",
+      "breadcrumbLabel": "Om oss",
+      "seoTitle": "Om thecronometro.net",
+      "seoDescription": "Precision och integritet hos thecronometro.net.",
+      "h1": "Om thecronometro.net",
+      "lead": "Snabba tidverktyg utan störningar.",
+      "sections": [
+        {
+          "heading": "Teknik",
+          "paragraphs": [
+            "Byggd med performance.now() och requestAnimationFrame."
+          ]
+        }
+      ]
+    },
+    "contact": {
+      "navLabel": "Kontakt",
+      "breadcrumbLabel": "Kontakt",
+      "seoTitle": "Kontakt | thecronometro.net",
+      "seoDescription": "Kontakta thecronometro.net.",
+      "h1": "Kontakt",
+      "lead": "Hör av dig med förslag.",
+      "sections": [
+        {
+          "heading": "Kontakt",
+          "paragraphs": [
+            "Skriv till hola@thecronometro.net."
+          ]
+        }
+      ]
+    },
+    "privacy": {
+      "navLabel": "Integritet",
+      "breadcrumbLabel": "Integritetspolicy",
+      "seoTitle": "Integritetspolicy | thecronometro.net",
+      "seoDescription": "Lokal lagring utan spårning.",
+      "h1": "Integritetspolicy",
+      "lead": "Inga konton eller spårningscookies.",
+      "sections": [
+        {
+          "heading": "Lokal lagring",
+          "paragraphs": [
+            "All data stannar i din webbläsare."
+          ]
+        }
+      ]
+    },
+    "terms": {
+      "navLabel": "Villkor",
+      "breadcrumbLabel": "Användarvillkor",
+      "seoTitle": "Användarvillkor | thecronometro.net",
+      "seoDescription": "Gratis användarvillkor.",
+      "h1": "Användarvillkor",
+      "lead": "Fritt att använda.",
+      "sections": [
+        {
+          "heading": "Ansvar",
+          "paragraphs": [
+            "Använd certifierad utrustning vid officiella tävlingar."
+          ]
+        }
+      ]
+    }
+  }
+}

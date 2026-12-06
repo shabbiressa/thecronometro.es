@@ -1,0 +1,1051 @@
+{
+  "site": {
+    "brand": "thecronometro.net",
+    "tagline": "Misurazione del tempo precisa nel browser",
+    "homeBreadcrumb": "Home",
+    "skipToTool": "Vai al cronometro",
+    "languageLabel": "Cambia lingua",
+    "themeToLight": "Passa al tema chiaro",
+    "themeToDark": "Passa al tema scuro",
+    "updatedLabel": "Ultimo aggiornamento",
+    "authorLine": "Scritto e verificato dal Team Editoriale di thecronometro.net",
+    "aboutLinkText": "Scopri la nostra precisione",
+    "relatedToolsTitle": "Altri strumenti gratuiti",
+    "relatedToolsSubtitle": "Scegli lo strumento adatto per studio, sport o presentazioni.",
+    "footerCopyright": "© 2026 thecronometro.net. Strumenti gratuiti per misurare il tempo.",
+    "footerNote": "Senza registrazione, senza cookie di tracciamento e utilizzabile offline come PWA.",
+    "offlineBadge": "Modalità offline attiva",
+    "installApp": "Installa app",
+    "installIosTitle": "Installa su iPhone o iPad",
+    "installIosStep1": "1. Tocca Condividi nella barra di Safari.",
+    "installIosStep2": "2. Scegli «Aggiungi alla schermata Home».",
+    "close": "Chiudi",
+    "notFoundTitle": "Pagina non trovata (404)",
+    "notFoundDescription": "La pagina richiesta non esiste.",
+    "notFoundBackHome": "Torna al cronometro online",
+    "menuLabel": "Apri menu",
+    "allToolsLabel": "Tutti gli strumenti"
+  },
+  "tool": {
+    "statusReady": "Pronto",
+    "statusRunning": "In corso",
+    "statusPaused": "In pausa",
+    "statusFinished": "Terminato",
+    "start": "Avvia",
+    "pause": "Pausa",
+    "resume": "Riprendi",
+    "reset": "Azzera",
+    "lap": "Giro",
+    "fullscreen": "Schermo intero",
+    "exitFullscreen": "Esci da schermo intero",
+    "soundOn": "Audio attivo",
+    "soundOff": "Audio disattivo",
+    "copyLaps": "Copia giri",
+    "copied": "Copiato",
+    "exportCsv": "Esporta CSV",
+    "clearLaps": "Cancella giri",
+    "lapColIndex": "#",
+    "lapColSplit": "Parziale",
+    "lapColTotal": "Totale",
+    "lapBest": "Migliore",
+    "lapWorst": "Più lento",
+    "lapsSummaryAvg": "Media",
+    "lapsEmpty": "Premi «Giro» o il tasto L mentre il cronometro scorre per registrare i parziali.",
+    "shortcutsLabel": "Scorciatoie da tastiera",
+    "shortcutSpace": "Spazio: avvia / pausa",
+    "shortcutLap": "L: giro",
+    "shortcutReset": "R: azzera",
+    "shortcutFullscreen": "F: schermo intero",
+    "presetsLabel": "Preimpostazioni",
+    "customDurationLabel": "Durata personalizzata",
+    "applyDuration": "Applica",
+    "hoursShort": "h",
+    "minutesShort": "min",
+    "secondsShort": "s",
+    "eventLabelPlaceholder": "Etichetta opzionale (es. Esame, Forno)",
+    "alarmFinished": "Tempo scaduto!",
+    "dismissAlarm": "Ferma allarme",
+    "pomodoroFocus": "Focus",
+    "pomodoroShortBreak": "Pausa breve",
+    "pomodoroLongBreak": "Pausa lunga",
+    "pomodoroSession": "Ciclo",
+    "pomodoroCompleted": "Pomodori oggi",
+    "pomodoroAutoNext": "Avvia automaticamente la fase successiva",
+    "pomodoroSkip": "Salta fase",
+    "studyBlock25": "25/5 Classico",
+    "studyBlock50": "50/10 Esami",
+    "studyBlock90": "90/20 Profondo",
+    "studySubjectPlaceholder": "Materia o argomento (es. Diritto, Inglese)",
+    "studyMinutesToday": "Minuti studiati oggi",
+    "wakeLockActive": "Schermo attivo"
+  },
+  "contactForm": {
+    "nameLabel": "Nome",
+    "namePlaceholder": "Il tuo nome",
+    "emailLabel": "Email",
+    "emailPlaceholder": "tu@esempio.it",
+    "topicLabel": "Oggetto",
+    "topics": [
+      "Suggerimento",
+      "Segnala bug",
+      "Collaborazione",
+      "Privacy"
+    ],
+    "messageLabel": "Messaggio",
+    "messagePlaceholder": "Descrivi la tua richiesta indicando dispositivo e browser.",
+    "submitLabel": "Apri bozza email",
+    "copyEmailLabel": "Copia email",
+    "emailCopied": "Copiata",
+    "directEmail": "hola@thecronometro.net",
+    "successTitle": "Bozza pronta",
+    "successBody": "Invia a hola@thecronometro.net.",
+    "errorMissing": "Inserisci nome e messaggio."
+  },
+  "navLinks": [
+    {
+      "pageId": "home",
+      "label": "Cronometro"
+    },
+    {
+      "pageId": "timer",
+      "label": "Timer"
+    },
+    {
+      "pageId": "pomodoro",
+      "label": "Pomodoro"
+    },
+    {
+      "pageId": "study",
+      "label": "Studio"
+    },
+    {
+      "pageId": "big",
+      "label": "Grande"
+    }
+  ],
+  "footerToolLinks": [
+    "home",
+    "timer",
+    "pomodoro",
+    "study",
+    "big",
+    "digital",
+    "countdown"
+  ],
+  "footerInfoLinks": [
+    "about",
+    "contact",
+    "privacy",
+    "terms"
+  ],
+  "tools": {
+    "home": {
+      "navLabel": "Cronometro",
+      "breadcrumbLabel": "Cronometro online",
+      "seoTitle": "Cronometro Online Gratis e Preciso | thecronometro.net",
+      "seoDescription": "Cronometro online gratuito con centesimi di secondo, giri parziali, schermo intero e scorciatoie da tastiera. Funziona anche offline.",
+      "h1": "Cronometro online gratuito",
+      "ogSubtitle": "Centesimi di secondo · Giri · Schermo intero",
+      "appName": "Cronometro online — thecronometro.net",
+      "featureList": [
+        "Precisione ai centesimi con performance.now()",
+        "Giri illimitati con parziale e totale",
+        "Esportazione CSV",
+        "Funziona offline come PWA"
+      ],
+      "directAnswerTitle": "Che cos’è questo cronometro online?",
+      "directAnswer": "Un cronometro online è un orologio digitale gratuito che misura il tempo trascorso da zero al centesimo di secondo direttamente nel browser. Consente di avviare, mettere in pausa, registrare giri ed esportare i dati senza rallentamenti quando cambi scheda.",
+      "howTo": {
+        "title": "Come usare il cronometro online",
+        "description": "Misura i tempi e salva i parziali in pochi clic.",
+        "steps": [
+          {
+            "name": "Premi Avvia o Spazio",
+            "text": "Avvia il conteggio subito dal pulsante o dalla barra spaziatrice."
+          },
+          {
+            "name": "Registra i giri",
+            "text": "Usa «Giro» o il tasto L per salvare ogni intervallo."
+          },
+          {
+            "name": "Espandi a schermo intero",
+            "text": "Premi F per visualizzare cifre grandi."
+          },
+          {
+            "name": "Esporta i risultati",
+            "text": "Copia negli appunti o scarica il file CSV."
+          }
+        ]
+      },
+      "qaBlocks": [
+        {
+          "question": "Come mantiene la precisione in background?",
+          "directAnswer": "Leggendo l’orologio di sistema ad alta risoluzione performance.now() a ogni fotogramma invece di contare tick lenti, il cronometro non perde mai secondi cambiando scheda."
+        },
+        {
+          "question": "Differenza tra cronometro e timer?",
+          "directAnswer": "Il cronometro conta in avanti da 00:00:00.00 per misurare una durata; il timer scala da un tempo prefissato fino a zero."
+        },
+        {
+          "question": "Funziona senza connessione internet?",
+          "directAnswer": "Sì, tutta la logica gira localmente nel browser ed è installabile come PWA."
+        }
+      ],
+      "comparison": {
+        "title": "Confronto tra gli strumenti",
+        "headers": [
+          "Strumento",
+          "Direzione",
+          "Funzione chiave",
+          "Uso ideale"
+        ],
+        "rows": [
+          [
+            "Cronometro online",
+            "00:00 → avanti",
+            "Giri e centesimi",
+            "Sport, test, laboratorio"
+          ],
+          [
+            "Timer online",
+            "Durata → 00:00",
+            "Preset rapidi e allarme",
+            "Cucina, pause"
+          ],
+          [
+            "Conto alla rovescia",
+            "Target → 00:00",
+            "Etichetta e barra",
+            "Presentazioni, esami"
+          ]
+        ]
+      },
+      "useCases": {
+        "title": "Casi d’uso comuni",
+        "items": [
+          {
+            "category": "Sport e palestra",
+            "tip": "Controlla i recuperi o i chilometri con il tasto Giro."
+          },
+          {
+            "category": "Studio ed esami",
+            "tip": "Cronometra simulazioni senza distrazioni dal telefono."
+          },
+          {
+            "category": "Cucina",
+            "tip": "Lo schermo resta acceso automaticamente durante la corsa."
+          },
+          {
+            "category": "Lezioni e presentazioni",
+            "tip": "Proietta in aula ed esporta i tempi in CSV."
+          }
+        ]
+      },
+      "faqTitle": "Domande frequenti sul cronometro",
+      "faqs": [
+        {
+          "question": "È gratuito?",
+          "answer": "Sì, totalmente gratuito e senza account."
+        },
+        {
+          "question": "Cosa succede se ricarico la pagina?",
+          "answer": "Lo stato e i giri vengono ripristinati da localStorage."
+        },
+        {
+          "question": "Lo schermo del telefono si spegne?",
+          "answer": "No, attiviamo Screen Wake Lock mentre è in corso."
+        },
+        {
+          "question": "Quali scorciatoie funzionano?",
+          "answer": "Spazio per avvio/pausa, L per giro, R per azzerare, F per schermo intero."
+        },
+        {
+          "question": "Come salvo i giri?",
+          "answer": "Con i pulsanti «Copia giri» ed «Esporta CSV»."
+        }
+      ]
+    },
+    "big": {
+      "navLabel": "Grande",
+      "breadcrumbLabel": "Cronometro grande",
+      "seoTitle": "Cronometro Online Grande Schermo Intero | thecronometro.net",
+      "seoDescription": "Cronometro online grande con numeri giganti ad alto contrasto per palestre, aule e proiettori.",
+      "h1": "Cronometro online grande",
+      "ogSubtitle": "Numeri giganti · Schermo intero · Alta leggibilità",
+      "appName": "Cronometro grande — thecronometro.net",
+      "featureList": [
+        "Cifre giganti ad alto contrasto",
+        "Schermo intero in un clic",
+        "Numeri tabulari stabili",
+        "Tema scuro e chiaro"
+      ],
+      "directAnswerTitle": "A cosa serve un cronometro grande?",
+      "directAnswer": "Mostra il tempo con caratteri giganti leggibili da lontano in aule, palestre e conferenze, mantenendo il display acceso.",
+      "howTo": {
+        "title": "Proiettare il cronometro",
+        "description": "Pronto in tre passaggi.",
+        "steps": [
+          {
+            "name": "Attiva schermo intero",
+            "text": "Premi F o clicca su Schermo intero."
+          },
+          {
+            "name": "Scegli il tema",
+            "text": "Scuro in sala buia, chiaro con forte luce."
+          },
+          {
+            "name": "Usa la tastiera",
+            "text": "Spazio e L funzionano a distanza."
+          }
+        ]
+      },
+      "qaBlocks": [
+        {
+          "question": "Perché le cifre non tremano?",
+          "directAnswer": "I numeri tabulari mantengono larghezza fissa per ogni cifra."
+        },
+        {
+          "question": "Lo schermo resta acceso?",
+          "directAnswer": "Sì tramite Screen Wake Lock API."
+        },
+        {
+          "question": "Adatto a TV e 4K?",
+          "directAnswer": "Sì, si adatta automaticamente a ogni schermo."
+        }
+      ],
+      "comparison": {
+        "title": "Confronto tra gli strumenti",
+        "headers": [
+          "Strumento",
+          "Direzione",
+          "Funzione chiave",
+          "Uso ideale"
+        ],
+        "rows": [
+          [
+            "Cronometro online",
+            "00:00 → avanti",
+            "Giri e centesimi",
+            "Sport, test, laboratorio"
+          ],
+          [
+            "Timer online",
+            "Durata → 00:00",
+            "Preset rapidi e allarme",
+            "Cucina, pause"
+          ],
+          [
+            "Conto alla rovescia",
+            "Target → 00:00",
+            "Etichetta e barra",
+            "Presentazioni, esami"
+          ]
+        ]
+      },
+      "useCases": {
+        "title": "Casi d’uso comuni",
+        "items": [
+          {
+            "category": "Sport e palestra",
+            "tip": "Controlla i recuperi o i chilometri con il tasto Giro."
+          },
+          {
+            "category": "Studio ed esami",
+            "tip": "Cronometra simulazioni senza distrazioni dal telefono."
+          },
+          {
+            "category": "Cucina",
+            "tip": "Lo schermo resta acceso automaticamente durante la corsa."
+          }
+        ]
+      },
+      "faqTitle": "Domande frequenti",
+      "faqs": [
+        {
+          "question": "È gratuito?",
+          "answer": "Sì, totalmente gratuito e senza account."
+        },
+        {
+          "question": "Cosa succede se ricarico la pagina?",
+          "answer": "Lo stato e i giri vengono ripristinati da localStorage."
+        },
+        {
+          "question": "Lo schermo del telefono si spegne?",
+          "answer": "No, attiviamo Screen Wake Lock mentre è in corso."
+        },
+        {
+          "question": "Quali scorciatoie funzionano?",
+          "answer": "Spazio per avvio/pausa, L per giro, R per azzerare, F per schermo intero."
+        },
+        {
+          "question": "Come salvo i giri?",
+          "answer": "Con i pulsanti «Copia giri» ed «Esporta CSV»."
+        }
+      ]
+    },
+    "digital": {
+      "navLabel": "Digitale",
+      "breadcrumbLabel": "Cronometro digitale",
+      "seoTitle": "Cronometro Digitale Online con Centesimi | thecronometro.net",
+      "seoDescription": "Cronometro digitale preciso ai centesimi di secondo con analisi automatica di miglior giro, peggiore e media.",
+      "h1": "Cronometro digitale online",
+      "ogSubtitle": "0,01 s · Statistiche giri · CSV",
+      "appName": "Cronometro digitale — thecronometro.net",
+      "featureList": [
+        "Formato HH:MM:SS.cc chiaro",
+        "Evidenziazione migliore/peggiore/media",
+        "Orologio monotonico",
+        "Export CSV"
+      ],
+      "directAnswerTitle": "Cos’ha in più il cronometro digitale?",
+      "directAnswer": "Mostra ore, minuti, secondi e centesimi con statistiche immediate sui parziali ed esportazione CSV.",
+      "howTo": {
+        "title": "Analizzare i parziali",
+        "description": "Misura ogni frazione con precisione.",
+        "steps": [
+          {
+            "name": "Avvia la misura",
+            "text": "Premi Avvia."
+          },
+          {
+            "name": "Segna i giri",
+            "text": "Premi L ad ogni passaggio."
+          },
+          {
+            "name": "Controlla la media",
+            "text": "Confronta i tempi ed esporta in CSV."
+          }
+        ]
+      },
+      "qaBlocks": [
+        {
+          "question": "Quanto è preciso?",
+          "directAnswer": "Usa performance.now() con risoluzione inferiore al millisecondo."
+        },
+        {
+          "question": "Differenza parziale vs totale?",
+          "directAnswer": "Il parziale misura l’ultimo giro, il totale il tempo dall’avvio."
+        },
+        {
+          "question": "Utile per test tecnici?",
+          "directAnswer": "Sì, grazie all’esportazione CSV immediata."
+        }
+      ],
+      "comparison": {
+        "title": "Confronto tra gli strumenti",
+        "headers": [
+          "Strumento",
+          "Direzione",
+          "Funzione chiave",
+          "Uso ideale"
+        ],
+        "rows": [
+          [
+            "Cronometro online",
+            "00:00 → avanti",
+            "Giri e centesimi",
+            "Sport, test, laboratorio"
+          ],
+          [
+            "Timer online",
+            "Durata → 00:00",
+            "Preset rapidi e allarme",
+            "Cucina, pause"
+          ],
+          [
+            "Conto alla rovescia",
+            "Target → 00:00",
+            "Etichetta e barra",
+            "Presentazioni, esami"
+          ]
+        ]
+      },
+      "useCases": {
+        "title": "Casi d’uso comuni",
+        "items": [
+          {
+            "category": "Sport e palestra",
+            "tip": "Controlla i recuperi o i chilometri con il tasto Giro."
+          },
+          {
+            "category": "Studio ed esami",
+            "tip": "Cronometra simulazioni senza distrazioni dal telefono."
+          },
+          {
+            "category": "Cucina",
+            "tip": "Lo schermo resta acceso automaticamente durante la corsa."
+          }
+        ]
+      },
+      "faqTitle": "Domande frequenti",
+      "faqs": [
+        {
+          "question": "È gratuito?",
+          "answer": "Sì, totalmente gratuito e senza account."
+        },
+        {
+          "question": "Cosa succede se ricarico la pagina?",
+          "answer": "Lo stato e i giri vengono ripristinati da localStorage."
+        },
+        {
+          "question": "Lo schermo del telefono si spegne?",
+          "answer": "No, attiviamo Screen Wake Lock mentre è in corso."
+        },
+        {
+          "question": "Quali scorciatoie funzionano?",
+          "answer": "Spazio per avvio/pausa, L per giro, R per azzerare, F per schermo intero."
+        },
+        {
+          "question": "Come salvo i giri?",
+          "answer": "Con i pulsanti «Copia giri» ed «Esporta CSV»."
+        }
+      ]
+    },
+    "timer": {
+      "navLabel": "Timer",
+      "breadcrumbLabel": "Timer online",
+      "seoTitle": "Timer Online Gratis con Allarme | thecronometro.net",
+      "seoDescription": "Timer online gratuito con allarme Web Audio, preset rapidi (5, 10, 25, 45, 60 min) e durata personalizzata.",
+      "h1": "Timer online con allarme",
+      "ogSubtitle": "Preset rapidi · Durata libera · Allarme integrato",
+      "appName": "Timer online — thecronometro.net",
+      "featureList": [
+        "Preset 5, 10, 25, 45, 60 minuti",
+        "Ore, minuti e secondi personalizzati",
+        "Allarme Web Audio senza file MP3",
+        "Tempo residuo nel titolo della scheda"
+      ],
+      "directAnswerTitle": "Che cos’è un timer online?",
+      "directAnswer": "È un conto alla rovescia gratuito che ti avvisa allo scadere del tempo con suono e notifica visiva, aggiornando anche il titolo della scheda.",
+      "howTo": {
+        "title": "Impostare il timer",
+        "description": "Pronto in due tocchi.",
+        "steps": [
+          {
+            "name": "Scegli i minuti",
+            "text": "Usa i pulsanti rapidi o inserisci un tempo manuale."
+          },
+          {
+            "name": "Controlla l’audio",
+            "text": "Lascia attivo il suono per udire la campana finale."
+          },
+          {
+            "name": "Avvia",
+            "text": "Il tempo residuo resta visibile nella scheda del browser."
+          }
+        ]
+      },
+      "qaBlocks": [
+        {
+          "question": "Come suona senza scaricare audio?",
+          "directAnswer": "La Web Audio API genera il tono direttamente nel browser, anche offline."
+        },
+        {
+          "question": "Vedo il tempo da altre schede?",
+          "directAnswer": "Sì, nel titolo della finestra."
+        },
+        {
+          "question": "Ritarda in background?",
+          "directAnswer": "No, confronta l’ora di fine con l’orologio di sistema."
+        }
+      ],
+      "comparison": {
+        "title": "Confronto tra gli strumenti",
+        "headers": [
+          "Strumento",
+          "Direzione",
+          "Funzione chiave",
+          "Uso ideale"
+        ],
+        "rows": [
+          [
+            "Cronometro online",
+            "00:00 → avanti",
+            "Giri e centesimi",
+            "Sport, test, laboratorio"
+          ],
+          [
+            "Timer online",
+            "Durata → 00:00",
+            "Preset rapidi e allarme",
+            "Cucina, pause"
+          ],
+          [
+            "Conto alla rovescia",
+            "Target → 00:00",
+            "Etichetta e barra",
+            "Presentazioni, esami"
+          ]
+        ]
+      },
+      "useCases": {
+        "title": "Casi d’uso comuni",
+        "items": [
+          {
+            "category": "Sport e palestra",
+            "tip": "Controlla i recuperi o i chilometri con il tasto Giro."
+          },
+          {
+            "category": "Studio ed esami",
+            "tip": "Cronometra simulazioni senza distrazioni dal telefono."
+          },
+          {
+            "category": "Cucina",
+            "tip": "Lo schermo resta acceso automaticamente durante la corsa."
+          },
+          {
+            "category": "Lezioni e presentazioni",
+            "tip": "Proietta in aula ed esporta i tempi in CSV."
+          }
+        ]
+      },
+      "faqTitle": "Domande frequenti sul timer",
+      "faqs": [
+        {
+          "question": "Durata massima?",
+          "answer": "Fino a 99 ore, 59 minuti e 59 secondi."
+        },
+        {
+          "question": "Suona se il PC va in sospensione?",
+          "answer": "No, mantieni attivo il dispositivo."
+        },
+        {
+          "question": "Come fermo l’allarme?",
+          "answer": "Premi «Ferma allarme» o Azzera."
+        },
+        {
+          "question": "Posso mettere in pausa?",
+          "answer": "Sì, in qualsiasi momento."
+        },
+        {
+          "question": "Funziona su smartphone?",
+          "answer": "Sì, disattiva il silenzioso fisico per sentire il tono."
+        }
+      ]
+    },
+    "countdown": {
+      "navLabel": "Conto alla rovescia",
+      "breadcrumbLabel": "Conto alla rovescia",
+      "seoTitle": "Conto alla Rovescia Online Gratis | thecronometro.net",
+      "seoDescription": "Conto alla rovescia personalizzabile con titolo evento, barra di avanzamento e schermo intero.",
+      "h1": "Conto alla rovescia online",
+      "ogSubtitle": "Etichetta evento · Barra visiva · Allarme",
+      "appName": "Conto alla rovescia — thecronometro.net",
+      "featureList": [
+        "Etichetta personalizzabile",
+        "Barra di avanzamento",
+        "Schermo intero pulito",
+        "Supporto offline"
+      ],
+      "directAnswerTitle": "Perché usare il conto alla rovescia?",
+      "directAnswer": "Mostra chiaramente quanto manca alla fine di una prova, pausa o intervento con titolo visibile e barra proporzionale.",
+      "howTo": {
+        "title": "Avviare il conto alla rovescia",
+        "description": "Chiaro per pubblico e riunioni.",
+        "steps": [
+          {
+            "name": "Scrivi un titolo",
+            "text": "Es. Pausa caffè o Esame."
+          },
+          {
+            "name": "Imposta il tempo",
+            "text": "Scegli un preset o inserisci la durata."
+          },
+          {
+            "name": "Avvia a schermo intero",
+            "text": "Premi F per proiettare."
+          }
+        ]
+      },
+      "qaBlocks": [
+        {
+          "question": "Differenza dal timer?",
+          "directAnswer": "Include etichetta visibile e barra per schermi condivisi."
+        },
+        {
+          "question": "Adatto a OBS o Meet?",
+          "directAnswer": "Sì, interfaccia pulita senza pop-up."
+        },
+        {
+          "question": "Avanzamento preciso?",
+          "directAnswer": "Sì, basato sull’orologio di sistema."
+        }
+      ],
+      "comparison": {
+        "title": "Confronto tra gli strumenti",
+        "headers": [
+          "Strumento",
+          "Direzione",
+          "Funzione chiave",
+          "Uso ideale"
+        ],
+        "rows": [
+          [
+            "Cronometro online",
+            "00:00 → avanti",
+            "Giri e centesimi",
+            "Sport, test, laboratorio"
+          ],
+          [
+            "Timer online",
+            "Durata → 00:00",
+            "Preset rapidi e allarme",
+            "Cucina, pause"
+          ],
+          [
+            "Conto alla rovescia",
+            "Target → 00:00",
+            "Etichetta e barra",
+            "Presentazioni, esami"
+          ]
+        ]
+      },
+      "useCases": {
+        "title": "Casi d’uso comuni",
+        "items": [
+          {
+            "category": "Sport e palestra",
+            "tip": "Controlla i recuperi o i chilometri con il tasto Giro."
+          },
+          {
+            "category": "Studio ed esami",
+            "tip": "Cronometra simulazioni senza distrazioni dal telefono."
+          },
+          {
+            "category": "Cucina",
+            "tip": "Lo schermo resta acceso automaticamente durante la corsa."
+          }
+        ]
+      },
+      "faqTitle": "Domande frequenti",
+      "faqs": [
+        {
+          "question": "Durata massima?",
+          "answer": "Fino a 99 ore, 59 minuti e 59 secondi."
+        },
+        {
+          "question": "Suona se il PC va in sospensione?",
+          "answer": "No, mantieni attivo il dispositivo."
+        },
+        {
+          "question": "Come fermo l’allarme?",
+          "answer": "Premi «Ferma allarme» o Azzera."
+        },
+        {
+          "question": "Posso mettere in pausa?",
+          "answer": "Sì, in qualsiasi momento."
+        },
+        {
+          "question": "Funziona su smartphone?",
+          "answer": "Sì, disattiva il silenzioso fisico per sentire il tono."
+        }
+      ]
+    },
+    "pomodoro": {
+      "navLabel": "Pomodoro",
+      "breadcrumbLabel": "Timer Pomodoro",
+      "seoTitle": "Timer Pomodoro Online 25/5 Gratis | thecronometro.net",
+      "seoDescription": "Timer Pomodoro gratuito con cicli da 25 min di focus, 5 min di pausa e 15 min di pausa lunga ogni 4 sessioni.",
+      "h1": "Timer Pomodoro online",
+      "ogSubtitle": "Cicli 25 / 5 / 15 · Contatore sessioni",
+      "appName": "Timer Pomodoro — thecronometro.net",
+      "featureList": [
+        "Cicli classici 25/5/15",
+        "Contatore giornaliero",
+        "Avanzamento automatico opzionale",
+        "Avviso sonoro delicato"
+      ],
+      "directAnswerTitle": "Cos’è il timer Pomodoro?",
+      "directAnswer": "Alterna 25 minuti di concentrazione a 5 minuti di pausa, con una pausa lunga di 15 minuti ogni quattro cicli per mantenere alta l’attenzione.",
+      "howTo": {
+        "title": "Applicare la tecnica Pomodoro",
+        "description": "Quattro passi semplici.",
+        "steps": [
+          {
+            "name": "Scegli un compito",
+            "text": "Definisci l’obiettivo dei prossimi 25 minuti."
+          },
+          {
+            "name": "Avvia Focus",
+            "text": "Lavora senza interruzioni fino al segnale."
+          },
+          {
+            "name": "Pausa di 5 minuti",
+            "text": "Alzati e riposa gli occhi."
+          },
+          {
+            "name": "Pausa lunga dopo 4 cicli",
+            "text": "15 minuti di recupero."
+          }
+        ]
+      },
+      "qaBlocks": [
+        {
+          "question": "Come funziona la regola 25/5/15?",
+          "directAnswer": "Quattro blocchi da 25 min con pause da 5 min e una pausa lunga da 15 min."
+        },
+        {
+          "question": "Perché combatte la procrastinazione?",
+          "directAnswer": "25 minuti sono facili da iniziare senza ansia."
+        },
+        {
+          "question": "Blocchi più lunghi?",
+          "directAnswer": "Usa il timer studio per 50/10 e 90/20."
+        }
+      ],
+      "comparison": {
+        "title": "Confronto tra gli strumenti",
+        "headers": [
+          "Strumento",
+          "Direzione",
+          "Funzione chiave",
+          "Uso ideale"
+        ],
+        "rows": [
+          [
+            "Cronometro online",
+            "00:00 → avanti",
+            "Giri e centesimi",
+            "Sport, test, laboratorio"
+          ],
+          [
+            "Timer online",
+            "Durata → 00:00",
+            "Preset rapidi e allarme",
+            "Cucina, pause"
+          ],
+          [
+            "Conto alla rovescia",
+            "Target → 00:00",
+            "Etichetta e barra",
+            "Presentazioni, esami"
+          ]
+        ]
+      },
+      "useCases": {
+        "title": "Casi d’uso comuni",
+        "items": [
+          {
+            "category": "Sport e palestra",
+            "tip": "Controlla i recuperi o i chilometri con il tasto Giro."
+          },
+          {
+            "category": "Studio ed esami",
+            "tip": "Cronometra simulazioni senza distrazioni dal telefono."
+          },
+          {
+            "category": "Cucina",
+            "tip": "Lo schermo resta acceso automaticamente durante la corsa."
+          }
+        ]
+      },
+      "faqTitle": "Domande frequenti",
+      "faqs": [
+        {
+          "question": "I cicli sono salvati?",
+          "answer": "Sì, localmente per la giornata corrente."
+        },
+        {
+          "question": "La pausa parte da sola?",
+          "answer": "Sì, se attivi l’opzione automatica."
+        },
+        {
+          "question": "Se vengo interrotto?",
+          "answer": "Metti in pausa o riavvia il ciclo."
+        },
+        {
+          "question": "Serve davvero la pausa?",
+          "answer": "Sì, mantiene costante la resa."
+        },
+        {
+          "question": "C’è musica pesante?",
+          "answer": "No, solo un breve segnale."
+        }
+      ]
+    },
+    "study": {
+      "navLabel": "Studio",
+      "breadcrumbLabel": "Timer studio",
+      "seoTitle": "Timer per Studiare Online (25/5, 50/10, 90/20) | thecronometro.net",
+      "seoDescription": "Timer per studiare gratuito con blocchi 25/5, 50/10, 90/20, nome materia e contatore minuti studiati oggi.",
+      "h1": "Timer per studiare online",
+      "ogSubtitle": "Blocchi 25/5 · 50/10 · 90/20 · Minuti oggi",
+      "appName": "Timer studio — thecronometro.net",
+      "featureList": [
+        "Modelli 25/5, 50/10 e 90/20",
+        "Campo materia",
+        "Conteggio minuti di oggi",
+        "Tema scuro notturno"
+      ],
+      "directAnswerTitle": "Cos’è un timer per studiare?",
+      "directAnswer": "Unisce blocchi di studio (25/5, 50/10, 90/20), etichetta per la materia e registro locale dei minuti netti studiati oggi senza distrazioni.",
+      "howTo": {
+        "title": "Organizzare lo studio",
+        "description": "Sessioni misurabili in biblioteca o a casa.",
+        "steps": [
+          {
+            "name": "Inserisci la materia",
+            "text": "Scrivi cosa stai ripassando."
+          },
+          {
+            "name": "Scegli il blocco",
+            "text": "25/5, 50/10 o 90/20."
+          },
+          {
+            "name": "Accumula minuti",
+            "text": "Ogni blocco completato si somma al totale."
+          }
+        ]
+      },
+      "qaBlocks": [
+        {
+          "question": "Meglio 25/5 o 50/10?",
+          "directAnswer": "25/5 per iniziare, 50/10 per concorsi e letture lunghe."
+        },
+        {
+          "question": "Perché non usare il telefono?",
+          "directAnswer": "Le notifiche spezzano la concentrazione."
+        },
+        {
+          "question": "Dove restano i dati?",
+          "directAnswer": "Solo nel tuo browser."
+        }
+      ],
+      "comparison": {
+        "title": "Confronto tra gli strumenti",
+        "headers": [
+          "Strumento",
+          "Direzione",
+          "Funzione chiave",
+          "Uso ideale"
+        ],
+        "rows": [
+          [
+            "Cronometro online",
+            "00:00 → avanti",
+            "Giri e centesimi",
+            "Sport, test, laboratorio"
+          ],
+          [
+            "Timer online",
+            "Durata → 00:00",
+            "Preset rapidi e allarme",
+            "Cucina, pause"
+          ],
+          [
+            "Conto alla rovescia",
+            "Target → 00:00",
+            "Etichetta e barra",
+            "Presentazioni, esami"
+          ]
+        ]
+      },
+      "useCases": {
+        "title": "Casi d’uso comuni",
+        "items": [
+          {
+            "category": "Sport e palestra",
+            "tip": "Controlla i recuperi o i chilometri con il tasto Giro."
+          },
+          {
+            "category": "Studio ed esami",
+            "tip": "Cronometra simulazioni senza distrazioni dal telefono."
+          },
+          {
+            "category": "Cucina",
+            "tip": "Lo schermo resta acceso automaticamente durante la corsa."
+          }
+        ]
+      },
+      "faqTitle": "Domande frequenti",
+      "faqs": [
+        {
+          "question": "I cicli sono salvati?",
+          "answer": "Sì, localmente per la giornata corrente."
+        },
+        {
+          "question": "La pausa parte da sola?",
+          "answer": "Sì, se attivi l’opzione automatica."
+        },
+        {
+          "question": "Se vengo interrotto?",
+          "answer": "Metti in pausa o riavvia il ciclo."
+        },
+        {
+          "question": "Serve davvero la pausa?",
+          "answer": "Sì, mantiene costante la resa."
+        },
+        {
+          "question": "C’è musica pesante?",
+          "answer": "No, solo un breve segnale."
+        }
+      ]
+    }
+  },
+  "info": {
+    "about": {
+      "navLabel": "Chi siamo",
+      "breadcrumbLabel": "Chi siamo",
+      "seoTitle": "Chi siamo | thecronometro.net",
+      "seoDescription": "Scopri precisione, privacy e tecnologia dietro thecronometro.net.",
+      "h1": "Chi siamo",
+      "lead": "Strumenti di tempo veloci e senza distrazioni.",
+      "sections": [
+        {
+          "heading": "Precisione tecnica",
+          "paragraphs": [
+            "Usiamo performance.now() e requestAnimationFrame per evitare ritardi."
+          ]
+        }
+      ]
+    },
+    "contact": {
+      "navLabel": "Contatti",
+      "breadcrumbLabel": "Contatti",
+      "seoTitle": "Contatti | thecronometro.net",
+      "seoDescription": "Contatta il team di thecronometro.net.",
+      "h1": "Contatti",
+      "lead": "Scrivici per suggerimenti o segnalazioni.",
+      "sections": [
+        {
+          "heading": "Come contattarci",
+          "paragraphs": [
+            "Usa il modulo o scrivi a hola@thecronometro.net."
+          ]
+        }
+      ]
+    },
+    "privacy": {
+      "navLabel": "Privacy",
+      "breadcrumbLabel": "Privacy",
+      "seoTitle": "Privacy Policy | thecronometro.net",
+      "seoDescription": "Informativa privacy di thecronometro.net: archiviazione locale e zero tracciamento.",
+      "h1": "Privacy policy",
+      "lead": "Nessun account né cookie pubblicitari.",
+      "sections": [
+        {
+          "heading": "Dati locali",
+          "paragraphs": [
+            "Tutti i dati restano in localStorage sul tuo dispositivo."
+          ]
+        }
+      ]
+    },
+    "terms": {
+      "navLabel": "Termini",
+      "breadcrumbLabel": "Termini d’uso",
+      "seoTitle": "Termini d’uso | thecronometro.net",
+      "seoDescription": "Condizioni d’uso gratuite di thecronometro.net.",
+      "h1": "Termini d’uso",
+      "lead": "Servizio gratuito.",
+      "sections": [
+        {
+          "heading": "Limitazione di responsabilità",
+          "paragraphs": [
+            "Per gare ufficiali o sistemi critici usare strumentazione certificata."
+          ]
+        }
+      ]
+    }
+  }
+}

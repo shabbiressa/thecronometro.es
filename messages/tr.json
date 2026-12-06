@@ -1,0 +1,1051 @@
+{
+  "site": {
+    "brand": "thecronometro.net",
+    "tagline": "Tarayıcınızda hassas zaman ölçümü",
+    "homeBreadcrumb": "Ana Sayfa",
+    "skipToTool": "Kronometreye geç",
+    "languageLabel": "Dil değiştir",
+    "themeToLight": "Açık temaya geç",
+    "themeToDark": "Koyu temaya geç",
+    "updatedLabel": "Son güncelleme",
+    "authorLine": "thecronometro.net Editör Ekibi tarafından hazırlandı",
+    "aboutLinkText": "Hassasiyet yöntemimizi inceleyin",
+    "relatedToolsTitle": "Diğer ücretsiz zaman araçları",
+    "relatedToolsSubtitle": "Ders çalışma, spor veya sunumlar için en uygun aracı seçin.",
+    "footerCopyright": "© 2026 thecronometro.net. Ücretsiz çevrimiçi zaman ölçüm araçları.",
+    "footerNote": "Kayıt yok, izleme çerezi yok ve PWA olarak çevrimdışı çalışır.",
+    "offlineBadge": "Çevrimdışı mod aktif",
+    "installApp": "Uygulamayı yükle",
+    "installIosTitle": "iPhone veya iPad’e yükle",
+    "installIosStep1": "1. Safari alt çubuğundan Paylaş’a dokunun.",
+    "installIosStep2": "2. «Ana Ekrana Ekle»yi seçin.",
+    "close": "Kapat",
+    "notFoundTitle": "Sayfa bulunamadı (404)",
+    "notFoundDescription": "Aradığınız sayfa mevcut değil.",
+    "notFoundBackHome": "Kronometreye dön",
+    "menuLabel": "Menüyü aç",
+    "allToolsLabel": "Tüm araçlar"
+  },
+  "tool": {
+    "statusReady": "Hazır",
+    "statusRunning": "Çalışıyor",
+    "statusPaused": "Duraklatıldı",
+    "statusFinished": "Bitti",
+    "start": "Başlat",
+    "pause": "Duraklat",
+    "resume": "Devam et",
+    "reset": "Sıfırla",
+    "lap": "Tur",
+    "fullscreen": "Tam ekran",
+    "exitFullscreen": "Tam ekrandan çık",
+    "soundOn": "Ses açık",
+    "soundOff": "Ses kapalı",
+    "copyLaps": "Turları kopyala",
+    "copied": "Kopyalandı",
+    "exportCsv": "CSV indir",
+    "clearLaps": "Temizle",
+    "lapColIndex": "#",
+    "lapColSplit": "Tur süresi",
+    "lapColTotal": "Toplam",
+    "lapBest": "En iyi",
+    "lapWorst": "En yavaş",
+    "lapsSummaryAvg": "Ortalama",
+    "lapsEmpty": "Ara süre kaydetmek için çalışırken «Tur» düğmesine veya L tuşuna basın.",
+    "shortcutsLabel": "Klavye kısayolları",
+    "shortcutSpace": "Boşluk: başlat / duraklat",
+    "shortcutLap": "L: tur",
+    "shortcutReset": "R: sıfırla",
+    "shortcutFullscreen": "F: tam ekran",
+    "presetsLabel": "Hızlı süreler",
+    "customDurationLabel": "Özel süre",
+    "applyDuration": "Uygula",
+    "hoursShort": "sa",
+    "minutesShort": "dk",
+    "secondsShort": "sn",
+    "eventLabelPlaceholder": "İsteğe bağlı başlık (örn. Sınav, Fırın)",
+    "alarmFinished": "Süre doldu!",
+    "dismissAlarm": "Alarmı durdur",
+    "pomodoroFocus": "Odak",
+    "pomodoroShortBreak": "Kısa mola",
+    "pomodoroLongBreak": "Uzun mola",
+    "pomodoroSession": "Döngü",
+    "pomodoroCompleted": "Bugünkü Pomodoro",
+    "pomodoroAutoNext": "Sonraki aşamayı otomatik başlat",
+    "pomodoroSkip": "Aşamayı atla",
+    "studyBlock25": "25/5 Klasik",
+    "studyBlock50": "50/10 Sınav",
+    "studyBlock90": "90/20 Derin",
+    "studySubjectPlaceholder": "Ders veya konu (örn. Matematik)",
+    "studyMinutesToday": "Bugün çalışılan dakika",
+    "wakeLockActive": "Ekran açık tutuluyor"
+  },
+  "contactForm": {
+    "nameLabel": "Ad",
+    "namePlaceholder": "Adınız",
+    "emailLabel": "E-posta",
+    "emailPlaceholder": "siz@ornek.com",
+    "topicLabel": "Konu",
+    "topics": [
+      "Öneri",
+      "Hata bildirimi",
+      "İş birliği",
+      "Gizlilik"
+    ],
+    "messageLabel": "Mesaj",
+    "messagePlaceholder": "Mesajınızı cihaz ve tarayıcı bilgisiyle paylaşın.",
+    "submitLabel": "E-posta taslağı aç",
+    "copyEmailLabel": "E-postayı kopyala",
+    "emailCopied": "Kopyalandı",
+    "directEmail": "hola@thecronometro.net",
+    "successTitle": "Taslak hazır",
+    "successBody": "hola@thecronometro.net adresine gönderebilirsiniz.",
+    "errorMissing": "Lütfen adınızı ve mesajınızı girin."
+  },
+  "navLinks": [
+    {
+      "pageId": "home",
+      "label": "Kronometre"
+    },
+    {
+      "pageId": "timer",
+      "label": "Zamanlayıcı"
+    },
+    {
+      "pageId": "pomodoro",
+      "label": "Pomodoro"
+    },
+    {
+      "pageId": "study",
+      "label": "Ders"
+    },
+    {
+      "pageId": "big",
+      "label": "Büyük"
+    }
+  ],
+  "footerToolLinks": [
+    "home",
+    "timer",
+    "pomodoro",
+    "study",
+    "big",
+    "digital",
+    "countdown"
+  ],
+  "footerInfoLinks": [
+    "about",
+    "contact",
+    "privacy",
+    "terms"
+  ],
+  "tools": {
+    "home": {
+      "navLabel": "Kronometre",
+      "breadcrumbLabel": "Online kronometre",
+      "seoTitle": "Ücretsiz Online Kronometre ve Sayaç | thecronometro.net",
+      "seoDescription": "Salise hassasiyetli ücretsiz online kronometre, tur kaydı, tam ekran modu ve CSV dışa aktarma. Çevrimdışı çalışır.",
+      "h1": "Ücretsiz online kronometre",
+      "ogSubtitle": "Salise hassasiyeti · Tur kaydı · Tam ekran",
+      "appName": "Online kronometre — thecronometro.net",
+      "featureList": [
+        "performance.now() ile salise hassasiyeti",
+        "Sınırsız tur ve ara süre",
+        "CSV dışa aktarma ve kopyalama",
+        "Çevrimdışı PWA desteği"
+      ],
+      "directAnswerTitle": "Online kronometre nedir?",
+      "directAnswer": "Online kronometre, tarayıcınızda sıfırdan başlayarak geçen süreyi salise hassasiyetiyle ölçen ücretsiz dijital sayaçtır. Sekme değiştirseniz bile kayma olmadan başlatabilir, duraklatabilir, tur kaydedebilir ve CSV alabilirsiniz.",
+      "howTo": {
+        "title": "Kronometre nasıl kullanılır?",
+        "description": "Dört adımda ölçüm yapın ve kaydedin.",
+        "steps": [
+          {
+            "name": "Başlat veya Boşluk tuşuna basın",
+            "text": "Tek tıkla veya Boşluk tuşuyla sayımı başlatın."
+          },
+          {
+            "name": "Tur kaydedin",
+            "text": "Ara süreleri almak için «Tur» veya L tuşunu kullanın."
+          },
+          {
+            "name": "Tam ekrana geçin",
+            "text": "F tuşuyla rakamları büyütün."
+          },
+          {
+            "name": "Verileri dışa aktarın",
+            "text": "Panoya kopyalayın veya CSV indirin."
+          }
+        ]
+      },
+      "qaBlocks": [
+        {
+          "question": "Arka plan sekmelerinde neden geri kalmaz?",
+          "directAnswer": "Sabit aralıklar yerine her karede sistemin yüksek çözünürlüklü performance.now() saatini okur; sekme değiştirseniz de süre şaşmaz."
+        },
+        {
+          "question": "Kronometre ile zamanlayıcı farkı nedir?",
+          "directAnswer": "Kronometre 00:00:00.00’dan ileri sayar; zamanlayıcı seçilen süreden sıfıra geri sayıp alarm çalar."
+        },
+        {
+          "question": "İnternetsiz çalışır mı?",
+          "directAnswer": "Evet, sayfa yüklendikten sonra tüm hesaplama cihazınızda yerel çalışır ve PWA olarak çevrimdışı açılır."
+        }
+      ],
+      "comparison": {
+        "title": "Zaman araçları karşılaştırması",
+        "headers": [
+          "Araç",
+          "Yön",
+          "Özellik",
+          "Kullanım"
+        ],
+        "rows": [
+          [
+            "Kronometre",
+            "00:00 → ileri",
+            "Tur ve salise",
+            "Spor, test, laboratuvar"
+          ],
+          [
+            "Zamanlayıcı",
+            "Süre → 00:00",
+            "Hızlı süreler ve alarm",
+            "Mutfak, molalar"
+          ],
+          [
+            "Geri sayım",
+            "Hedef → 00:00",
+            "Başlık ve ilerleme çubuğu",
+            "Sunum, sınav"
+          ]
+        ]
+      },
+      "useCases": {
+        "title": "Kullanım alanları",
+        "items": [
+          {
+            "category": "Spor ve antrenman",
+            "tip": "Set aralarını veya koşu turlarını L tuşuyla ölçün."
+          },
+          {
+            "category": "Sınav ve ders",
+            "tip": "Deneme testlerini telefona bakmadan ölçün."
+          },
+          {
+            "category": "Mutfak",
+            "tip": "Ekran uyanık tutma özelliğiyle tarifleri takip edin."
+          },
+          {
+            "category": "Sunumlar",
+            "tip": "Konuşma sürelerini ölçüp CSV indirin."
+          }
+        ]
+      },
+      "faqTitle": "Sık sorulan sorular",
+      "faqs": [
+        {
+          "question": "Tamamen ücretsiz mi?",
+          "answer": "Evet, üyelik gerekmeden ücretsizdir."
+        },
+        {
+          "question": "Sayfayı yenilersem silinir mi?",
+          "answer": "Hayır, localStorage ile korunur."
+        },
+        {
+          "question": "Telefon ekranı kapanır mı?",
+          "answer": "Screen Wake Lock ile açık kalır."
+        },
+        {
+          "question": "Kısayollar nelerdir?",
+          "answer": "Boşluk: başlat/duraklat, L: tur, R: sıfırla, F: tam ekran."
+        },
+        {
+          "question": "Turları nasıl kaydederim?",
+          "answer": "Tablo altındaki Kopyala veya CSV indir düğmeleriyle."
+        }
+      ]
+    },
+    "big": {
+      "navLabel": "Büyük",
+      "breadcrumbLabel": "Büyük kronometre",
+      "seoTitle": "Büyük Ekran Online Kronometre | thecronometro.net",
+      "seoDescription": "Spor salonları, sınıflar ve projeksiyonlar için dev rakamlı tam ekran online kronometre.",
+      "h1": "Büyük online kronometre",
+      "ogSubtitle": "Dev rakamlar · Tam ekran · Yüksek kontrast",
+      "appName": "Büyük kronometre — thecronometro.net",
+      "featureList": [
+        "Uzaktan okunan dev rakamlar",
+        "Tek tık tam ekran",
+        "Titremeyen sabit genişlikli rakamlar",
+        "Koyu/açık tema"
+      ],
+      "directAnswerTitle": "Büyük kronometre ne işe yarar?",
+      "directAnswer": "Sınıf, spor salonu veya sahnede uzaktan kolayca okunması için dev rakamlarla tam ekran görüntü sunar.",
+      "howTo": {
+        "title": "Büyük ekran kurulumu",
+        "description": "Saniyeler içinde yansıtın.",
+        "steps": [
+          {
+            "name": "Tam ekranı açın",
+            "text": "F tuşuna basın."
+          },
+          {
+            "name": "Tema seçin",
+            "text": "Karanlık veya aydınlık ortama göre ayarlayın."
+          },
+          {
+            "name": "Klavyeden yönetin",
+            "text": "Boşluk ve L ile uzaktan kontrol edin."
+          }
+        ]
+      },
+      "qaBlocks": [
+        {
+          "question": "Rakamlar neden sağa sola oynamıyor?",
+          "directAnswer": "Tabular-nums sayesinde her rakam eşit genişliktedir."
+        },
+        {
+          "question": "Ekran uykuya geçer mi?",
+          "directAnswer": "Hayır, Wake Lock açık tutar."
+        },
+        {
+          "question": "4K TV’de net mi?",
+          "directAnswer": "Evet, tüm ekranlara ölçeklenir."
+        }
+      ],
+      "comparison": {
+        "title": "Zaman araçları karşılaştırması",
+        "headers": [
+          "Araç",
+          "Yön",
+          "Özellik",
+          "Kullanım"
+        ],
+        "rows": [
+          [
+            "Kronometre",
+            "00:00 → ileri",
+            "Tur ve salise",
+            "Spor, test, laboratuvar"
+          ],
+          [
+            "Zamanlayıcı",
+            "Süre → 00:00",
+            "Hızlı süreler ve alarm",
+            "Mutfak, molalar"
+          ],
+          [
+            "Geri sayım",
+            "Hedef → 00:00",
+            "Başlık ve ilerleme çubuğu",
+            "Sunum, sınav"
+          ]
+        ]
+      },
+      "useCases": {
+        "title": "Kullanım alanları",
+        "items": [
+          {
+            "category": "Spor ve antrenman",
+            "tip": "Set aralarını veya koşu turlarını L tuşuyla ölçün."
+          },
+          {
+            "category": "Sınav ve ders",
+            "tip": "Deneme testlerini telefona bakmadan ölçün."
+          },
+          {
+            "category": "Mutfak",
+            "tip": "Ekran uyanık tutma özelliğiyle tarifleri takip edin."
+          }
+        ]
+      },
+      "faqTitle": "Sık sorulan sorular",
+      "faqs": [
+        {
+          "question": "Tamamen ücretsiz mi?",
+          "answer": "Evet, üyelik gerekmeden ücretsizdir."
+        },
+        {
+          "question": "Sayfayı yenilersem silinir mi?",
+          "answer": "Hayır, localStorage ile korunur."
+        },
+        {
+          "question": "Telefon ekranı kapanır mı?",
+          "answer": "Screen Wake Lock ile açık kalır."
+        },
+        {
+          "question": "Kısayollar nelerdir?",
+          "answer": "Boşluk: başlat/duraklat, L: tur, R: sıfırla, F: tam ekran."
+        },
+        {
+          "question": "Turları nasıl kaydederim?",
+          "answer": "Tablo altındaki Kopyala veya CSV indir düğmeleriyle."
+        }
+      ]
+    },
+    "digital": {
+      "navLabel": "Dijital",
+      "breadcrumbLabel": "Dijital kronometre",
+      "seoTitle": "Saliseli Dijital Online Kronometre | thecronometro.net",
+      "seoDescription": "Salise hassasiyetli dijital kronometre; en hızlı, en yavaş, ortalama tur hesabı ve CSV dışa aktarma.",
+      "h1": "Dijital online kronometre",
+      "ogSubtitle": "0,01 sn hassasiyet · Tur istatistiği · CSV",
+      "appName": "Dijital kronometre — thecronometro.net",
+      "featureList": [
+        "Net SS:DD:SN.sl ekranı",
+        "En iyi/en yavaş/ortalama tur",
+        "Monoton tarayıcı saati",
+        "CSV indirme"
+      ],
+      "directAnswerTitle": "Dijital kronometrenin avantajı nedir?",
+      "directAnswer": "Net sayısal okuma, anlık ara süre analizi ve tek tık CSV çıktısı sunar.",
+      "howTo": {
+        "title": "Ara süre analizi",
+        "description": "Hızınızı ölçün.",
+        "steps": [
+          {
+            "name": "Başlatın",
+            "text": "Başlat’a tıklayın."
+          },
+          {
+            "name": "Tur alın",
+            "text": "L tuşuyla aralıkları kaydedin."
+          },
+          {
+            "name": "İndirin",
+            "text": "Ortalamayı görüp CSV alın."
+          }
+        ]
+      },
+      "qaBlocks": [
+        {
+          "question": "Hassasiyeti nedir?",
+          "directAnswer": "Milisaniye altı doğrulukla çalışır."
+        },
+        {
+          "question": "Ara süre ve toplam farkı?",
+          "directAnswer": "Ara süre son turu, toplam başlangıçtan itibaren geçen süreyi gösterir."
+        },
+        {
+          "question": "Teknik testlere uygun mu?",
+          "directAnswer": "Evet, CSV çıktısı ile idealdir."
+        }
+      ],
+      "comparison": {
+        "title": "Zaman araçları karşılaştırması",
+        "headers": [
+          "Araç",
+          "Yön",
+          "Özellik",
+          "Kullanım"
+        ],
+        "rows": [
+          [
+            "Kronometre",
+            "00:00 → ileri",
+            "Tur ve salise",
+            "Spor, test, laboratuvar"
+          ],
+          [
+            "Zamanlayıcı",
+            "Süre → 00:00",
+            "Hızlı süreler ve alarm",
+            "Mutfak, molalar"
+          ],
+          [
+            "Geri sayım",
+            "Hedef → 00:00",
+            "Başlık ve ilerleme çubuğu",
+            "Sunum, sınav"
+          ]
+        ]
+      },
+      "useCases": {
+        "title": "Kullanım alanları",
+        "items": [
+          {
+            "category": "Spor ve antrenman",
+            "tip": "Set aralarını veya koşu turlarını L tuşuyla ölçün."
+          },
+          {
+            "category": "Sınav ve ders",
+            "tip": "Deneme testlerini telefona bakmadan ölçün."
+          },
+          {
+            "category": "Mutfak",
+            "tip": "Ekran uyanık tutma özelliğiyle tarifleri takip edin."
+          }
+        ]
+      },
+      "faqTitle": "Sık sorulan sorular",
+      "faqs": [
+        {
+          "question": "Tamamen ücretsiz mi?",
+          "answer": "Evet, üyelik gerekmeden ücretsizdir."
+        },
+        {
+          "question": "Sayfayı yenilersem silinir mi?",
+          "answer": "Hayır, localStorage ile korunur."
+        },
+        {
+          "question": "Telefon ekranı kapanır mı?",
+          "answer": "Screen Wake Lock ile açık kalır."
+        },
+        {
+          "question": "Kısayollar nelerdir?",
+          "answer": "Boşluk: başlat/duraklat, L: tur, R: sıfırla, F: tam ekran."
+        },
+        {
+          "question": "Turları nasıl kaydederim?",
+          "answer": "Tablo altındaki Kopyala veya CSV indir düğmeleriyle."
+        }
+      ]
+    },
+    "timer": {
+      "navLabel": "Zamanlayıcı",
+      "breadcrumbLabel": "Online zamanlayıcı",
+      "seoTitle": "Alarmlı Online Zamanlayıcı Ücretsiz | thecronometro.net",
+      "seoDescription": "Sesli alarmlı, hızlı seçenekli (5, 10, 25, 45, 60 dk), özel girişli ve sekme başlıklı ücretsiz online zamanlayıcı.",
+      "h1": "Alarmlı online zamanlayıcı",
+      "ogSubtitle": "Hızlı süreler · Özel giriş · Web Audio alarm",
+      "appName": "Online zamanlayıcı — thecronometro.net",
+      "featureList": [
+        "5, 10, 25, 45, 60 dk kısayollar",
+        "Özel saat/dakika/saniye",
+        "Dosya indirmeden Web Audio alarmı",
+        "Sekme başlığında kalan süre"
+      ],
+      "directAnswerTitle": "Online zamanlayıcı nedir?",
+      "directAnswer": "Belirlediğiniz süreden geriye sayarak süre dolduğunda sesli ve görsel uyarı veren ücretsiz sayaçtır.",
+      "howTo": {
+        "title": "Zamanlayıcı nasıl kurulur?",
+        "description": "İki dokunuşta hazır.",
+        "steps": [
+          {
+            "name": "Süre seçin",
+            "text": "Hazır dakikalardan seçin veya manuel girin."
+          },
+          {
+            "name": "Sesi kontrol edin",
+            "text": "Alarm için ses düğmesini açık bırakın."
+          },
+          {
+            "name": "Başlatın",
+            "text": "Kalan süre tarayıcı sekmesinde görünür."
+          }
+        ]
+      },
+      "qaBlocks": [
+        {
+          "question": "Ses dosyası olmadan nasıl çalıyor?",
+          "directAnswer": "Web Audio API sesi anlık olarak tarayıcıda üretir."
+        },
+        {
+          "question": "Başka sekmedeyken görülür mü?",
+          "directAnswer": "Evet, sekme başlığında canlı güncellenir."
+        },
+        {
+          "question": "Arka planda şaşar mı?",
+          "directAnswer": "Hayır, bitiş zamanı sistem saatine göre denetlenir."
+        }
+      ],
+      "comparison": {
+        "title": "Zaman araçları karşılaştırması",
+        "headers": [
+          "Araç",
+          "Yön",
+          "Özellik",
+          "Kullanım"
+        ],
+        "rows": [
+          [
+            "Kronometre",
+            "00:00 → ileri",
+            "Tur ve salise",
+            "Spor, test, laboratuvar"
+          ],
+          [
+            "Zamanlayıcı",
+            "Süre → 00:00",
+            "Hızlı süreler ve alarm",
+            "Mutfak, molalar"
+          ],
+          [
+            "Geri sayım",
+            "Hedef → 00:00",
+            "Başlık ve ilerleme çubuğu",
+            "Sunum, sınav"
+          ]
+        ]
+      },
+      "useCases": {
+        "title": "Kullanım alanları",
+        "items": [
+          {
+            "category": "Spor ve antrenman",
+            "tip": "Set aralarını veya koşu turlarını L tuşuyla ölçün."
+          },
+          {
+            "category": "Sınav ve ders",
+            "tip": "Deneme testlerini telefona bakmadan ölçün."
+          },
+          {
+            "category": "Mutfak",
+            "tip": "Ekran uyanık tutma özelliğiyle tarifleri takip edin."
+          },
+          {
+            "category": "Sunumlar",
+            "tip": "Konuşma sürelerini ölçüp CSV indirin."
+          }
+        ]
+      },
+      "faqTitle": "Sık sorulan sorular",
+      "faqs": [
+        {
+          "question": "En fazla ne kadar süre ayarlanır?",
+          "answer": "99 saat 59 dakika 59 saniye."
+        },
+        {
+          "question": "Bilgisayar uyursa çalar mı?",
+          "answer": "Hayır, cihaz uyanık kalmalıdır."
+        },
+        {
+          "question": "Alarm nasıl susturulur?",
+          "answer": "«Alarmı durdur» veya Sıfırla ile."
+        },
+        {
+          "question": "Duraklatabilir miyim?",
+          "answer": "Evet, istediğiniz an."
+        },
+        {
+          "question": "Telefonda çalışır mı?",
+          "answer": "Evet, sessiz anahtarını kapalı tutun."
+        }
+      ]
+    },
+    "countdown": {
+      "navLabel": "Geri sayım",
+      "breadcrumbLabel": "Geri sayım",
+      "seoTitle": "Etiketli Online Geri Sayım Sayacı | thecronometro.net",
+      "seoDescription": "Etkinlik başlıklı, ilerleme çubuklu ve tam ekran modlu ücretsiz geri sayım aracı.",
+      "h1": "Online geri sayım sayacı",
+      "ogSubtitle": "Etkinlik başlığı · İlerleme çubuğu · Alarm",
+      "appName": "Geri sayım — thecronometro.net",
+      "featureList": [
+        "Düzenlenebilir etkinlik başlığı",
+        "Görsel ilerleme çubuğu",
+        "Temiz tam ekran",
+        "Çevrimdışı çalışma"
+      ],
+      "directAnswerTitle": "Geri sayım sayacı ne sağlar?",
+      "directAnswer": "Etkinlik başlığı ve ilerleme çubuğu ile sunum, sınav ve yayınlarda kalan süreyi net gösterir.",
+      "howTo": {
+        "title": "Geri sayım başlatma",
+        "description": "İzleyiciler için net görünüm.",
+        "steps": [
+          {
+            "name": "Başlık yazın",
+            "text": "Örn. Mola veya Soru-Cevap."
+          },
+          {
+            "name": "Süreyi seçin",
+            "text": "Hazır veya özel süre girin."
+          },
+          {
+            "name": "Tam ekran yapın",
+            "text": "F tuşuyla paylaşın."
+          }
+        ]
+      },
+      "qaBlocks": [
+        {
+          "question": "Zamanlayıcıdan farkı nedir?",
+          "directAnswer": "Ortak ekranlar için başlık ve ilerleme çubuğu sunar."
+        },
+        {
+          "question": "OBS veya Zoom ile uyumlu mu?",
+          "directAnswer": "Evet, sade koyu temasıyla uygundur."
+        },
+        {
+          "question": "Çubuk doğru ilerler mi?",
+          "directAnswer": "Evet, sistem saatinden hesaplanır."
+        }
+      ],
+      "comparison": {
+        "title": "Zaman araçları karşılaştırması",
+        "headers": [
+          "Araç",
+          "Yön",
+          "Özellik",
+          "Kullanım"
+        ],
+        "rows": [
+          [
+            "Kronometre",
+            "00:00 → ileri",
+            "Tur ve salise",
+            "Spor, test, laboratuvar"
+          ],
+          [
+            "Zamanlayıcı",
+            "Süre → 00:00",
+            "Hızlı süreler ve alarm",
+            "Mutfak, molalar"
+          ],
+          [
+            "Geri sayım",
+            "Hedef → 00:00",
+            "Başlık ve ilerleme çubuğu",
+            "Sunum, sınav"
+          ]
+        ]
+      },
+      "useCases": {
+        "title": "Kullanım alanları",
+        "items": [
+          {
+            "category": "Spor ve antrenman",
+            "tip": "Set aralarını veya koşu turlarını L tuşuyla ölçün."
+          },
+          {
+            "category": "Sınav ve ders",
+            "tip": "Deneme testlerini telefona bakmadan ölçün."
+          },
+          {
+            "category": "Mutfak",
+            "tip": "Ekran uyanık tutma özelliğiyle tarifleri takip edin."
+          }
+        ]
+      },
+      "faqTitle": "Sık sorulan sorular",
+      "faqs": [
+        {
+          "question": "En fazla ne kadar süre ayarlanır?",
+          "answer": "99 saat 59 dakika 59 saniye."
+        },
+        {
+          "question": "Bilgisayar uyursa çalar mı?",
+          "answer": "Hayır, cihaz uyanık kalmalıdır."
+        },
+        {
+          "question": "Alarm nasıl susturulur?",
+          "answer": "«Alarmı durdur» veya Sıfırla ile."
+        },
+        {
+          "question": "Duraklatabilir miyim?",
+          "answer": "Evet, istediğiniz an."
+        },
+        {
+          "question": "Telefonda çalışır mı?",
+          "answer": "Evet, sessiz anahtarını kapalı tutun."
+        }
+      ]
+    },
+    "pomodoro": {
+      "navLabel": "Pomodoro",
+      "breadcrumbLabel": "Pomodoro sayacı",
+      "seoTitle": "Ücretsiz Online Pomodoro Sayacı 25/5 | thecronometro.net",
+      "seoDescription": "25 dakika odak, 5 dakika kısa mola ve 4 döngüde bir 15 dakika uzun mola sunan ücretsiz Pomodoro sayacı.",
+      "h1": "Online Pomodoro sayacı",
+      "ogSubtitle": "25 / 5 / 15 döngü · Günlük sayaç",
+      "appName": "Pomodoro sayacı — thecronometro.net",
+      "featureList": [
+        "Klasik 25/5/15 döngüleri",
+        "4 döngü ve günlük sayaç",
+        "Otomatik geçiş seçeneği",
+        "Yumuşak uyarı sesi"
+      ],
+      "directAnswerTitle": "Pomodoro sayacı nedir?",
+      "directAnswer": "25 dakika odaklanma ve 5 dakika mola döngüsüyle, her 4 turda bir 15 dakika uzun mola vererek verimliliği koruyan aralık sayacıdır.",
+      "howTo": {
+        "title": "Pomodoro tekniği nasıl uygulanır?",
+        "description": "Dört basit adımda odaklanın.",
+        "steps": [
+          {
+            "name": "Tek görev seçin",
+            "text": "25 dakika için net hedef belirleyin."
+          },
+          {
+            "name": "Odağı başlatın",
+            "text": "Uyarı gelene kadar çalışın."
+          },
+          {
+            "name": "5 dakika mola verin",
+            "text": "Ekrandan uzaklaşın."
+          },
+          {
+            "name": "4 turda uzun mola",
+            "text": "15 dakika dinlenin."
+          }
+        ]
+      },
+      "qaBlocks": [
+        {
+          "question": "25/5/15 kuralı nedir?",
+          "directAnswer": "4 adet 25 dk odak + 5 dk mola ardından 15 dk uzun mola yapılır."
+        },
+        {
+          "question": "Ertelemeyi neden azaltır?",
+          "directAnswer": "25 dakikalık kısa hedef başlamayı kolaylaştırır."
+        },
+        {
+          "question": "Daha uzun blok var mı?",
+          "directAnswer": "Ders sayacımızda 50/10 ve 90/20 seçenekleri bulunur."
+        }
+      ],
+      "comparison": {
+        "title": "Zaman araçları karşılaştırması",
+        "headers": [
+          "Araç",
+          "Yön",
+          "Özellik",
+          "Kullanım"
+        ],
+        "rows": [
+          [
+            "Kronometre",
+            "00:00 → ileri",
+            "Tur ve salise",
+            "Spor, test, laboratuvar"
+          ],
+          [
+            "Zamanlayıcı",
+            "Süre → 00:00",
+            "Hızlı süreler ve alarm",
+            "Mutfak, molalar"
+          ],
+          [
+            "Geri sayım",
+            "Hedef → 00:00",
+            "Başlık ve ilerleme çubuğu",
+            "Sunum, sınav"
+          ]
+        ]
+      },
+      "useCases": {
+        "title": "Kullanım alanları",
+        "items": [
+          {
+            "category": "Spor ve antrenman",
+            "tip": "Set aralarını veya koşu turlarını L tuşuyla ölçün."
+          },
+          {
+            "category": "Sınav ve ders",
+            "tip": "Deneme testlerini telefona bakmadan ölçün."
+          },
+          {
+            "category": "Mutfak",
+            "tip": "Ekran uyanık tutma özelliğiyle tarifleri takip edin."
+          }
+        ]
+      },
+      "faqTitle": "Sık sorulan sorular",
+      "faqs": [
+        {
+          "question": "Günlük sayım kaydedilir mi?",
+          "answer": "Evet, tarayıcınızda yerel saklanır."
+        },
+        {
+          "question": "Mola otomatik başlar mı?",
+          "answer": "İsterseniz kutucuğu işaretleyebilirsiniz."
+        },
+        {
+          "question": "Bölünürsem ne yapayım?",
+          "answer": "Duraklatın veya döngüyü sıfırlayın."
+        },
+        {
+          "question": "Mola şart mı?",
+          "answer": "Evet, zihinsel tazelik sağlar."
+        },
+        {
+          "question": "Ağır ses dosyası var mı?",
+          "answer": "Hayır, yalnızca kısa bir ton çalar."
+        }
+      ]
+    },
+    "study": {
+      "navLabel": "Ders",
+      "breadcrumbLabel": "Ders sayacı",
+      "seoTitle": "Ders Çalışma Sayacı (25/5, 50/10, 90/20) | thecronometro.net",
+      "seoDescription": "YKS, KPSS ve üniversite için 25/5, 50/10, 90/20 bloklu, ders adlı ve günlük çalışma dakikası takipçili ücretsiz sayaç.",
+      "h1": "Online ders çalışma sayacı",
+      "ogSubtitle": "25/5 · 50/10 · 90/20 blok · Günlük dakika",
+      "appName": "Ders sayacı — thecronometro.net",
+      "featureList": [
+        "25/5, 50/10, 90/20 şablonları",
+        "Ders/konu etiketi",
+        "Günlük çalışılan dakika sayacı",
+        "Göz yormayan koyu tema"
+      ],
+      "directAnswerTitle": "Ders çalışma sayacı nedir?",
+      "directAnswer": "Yapılandırılmış bloklar, ders adı ve günlük net çalışma dakikası takibini dikkat dağıtıcı olmadan tek ekranda sunar.",
+      "howTo": {
+        "title": "Çalışma düzeni kurun",
+        "description": "Verimli etüt blokları.",
+        "steps": [
+          {
+            "name": "Dersi yazın",
+            "text": "Çalışacağınız konuyu girin."
+          },
+          {
+            "name": "Blok seçin",
+            "text": "25/5, 50/10 veya 90/20 seçin."
+          },
+          {
+            "name": "Dakika biriktirin",
+            "text": "Biten bloklar günlüğe eklenir."
+          }
+        ]
+      },
+      "qaBlocks": [
+        {
+          "question": "25/5 mi 50/10 mu?",
+          "directAnswer": "Başlangıçta 25/5, uzun denemelerde 50/10 idealdir."
+        },
+        {
+          "question": "Neden telefon saati yerine bu araç?",
+          "directAnswer": "Bildirimler dikkati dağıtır."
+        },
+        {
+          "question": "Veriler nerede saklanır?",
+          "directAnswer": "Yalnızca cihazınızdaki localStorage’da."
+        }
+      ],
+      "comparison": {
+        "title": "Zaman araçları karşılaştırması",
+        "headers": [
+          "Araç",
+          "Yön",
+          "Özellik",
+          "Kullanım"
+        ],
+        "rows": [
+          [
+            "Kronometre",
+            "00:00 → ileri",
+            "Tur ve salise",
+            "Spor, test, laboratuvar"
+          ],
+          [
+            "Zamanlayıcı",
+            "Süre → 00:00",
+            "Hızlı süreler ve alarm",
+            "Mutfak, molalar"
+          ],
+          [
+            "Geri sayım",
+            "Hedef → 00:00",
+            "Başlık ve ilerleme çubuğu",
+            "Sunum, sınav"
+          ]
+        ]
+      },
+      "useCases": {
+        "title": "Kullanım alanları",
+        "items": [
+          {
+            "category": "Spor ve antrenman",
+            "tip": "Set aralarını veya koşu turlarını L tuşuyla ölçün."
+          },
+          {
+            "category": "Sınav ve ders",
+            "tip": "Deneme testlerini telefona bakmadan ölçün."
+          },
+          {
+            "category": "Mutfak",
+            "tip": "Ekran uyanık tutma özelliğiyle tarifleri takip edin."
+          }
+        ]
+      },
+      "faqTitle": "Sık sorulan sorular",
+      "faqs": [
+        {
+          "question": "Günlük sayım kaydedilir mi?",
+          "answer": "Evet, tarayıcınızda yerel saklanır."
+        },
+        {
+          "question": "Mola otomatik başlar mı?",
+          "answer": "İsterseniz kutucuğu işaretleyebilirsiniz."
+        },
+        {
+          "question": "Bölünürsem ne yapayım?",
+          "answer": "Duraklatın veya döngüyü sıfırlayın."
+        },
+        {
+          "question": "Mola şart mı?",
+          "answer": "Evet, zihinsel tazelik sağlar."
+        },
+        {
+          "question": "Ağır ses dosyası var mı?",
+          "answer": "Hayır, yalnızca kısa bir ton çalar."
+        }
+      ]
+    }
+  },
+  "info": {
+    "about": {
+      "navLabel": "Hakkımızda",
+      "breadcrumbLabel": "Hakkımızda",
+      "seoTitle": "Hakkımızda | thecronometro.net",
+      "seoDescription": "thecronometro.net hassasiyet ve gizlilik yaklaşımı.",
+      "h1": "thecronometro.net Hakkında",
+      "lead": "Hızlı ve sade zaman araçları.",
+      "sections": [
+        {
+          "heading": "Teknik yaklaşım",
+          "paragraphs": [
+            "performance.now() ve requestAnimationFrame kullanır, verilerinizi cihazınızda tutar."
+          ]
+        }
+      ]
+    },
+    "contact": {
+      "navLabel": "İletişim",
+      "breadcrumbLabel": "İletişim",
+      "seoTitle": "İletişim | thecronometro.net",
+      "seoDescription": "thecronometro.net ile iletişime geçin.",
+      "h1": "İletişim",
+      "lead": "Öneri ve bildirimleriniz için yazın.",
+      "sections": [
+        {
+          "heading": "Ulaşım",
+          "paragraphs": [
+            "hola@thecronometro.net adresine yazabilirsiniz."
+          ]
+        }
+      ]
+    },
+    "privacy": {
+      "navLabel": "Gizlilik",
+      "breadcrumbLabel": "Gizlilik",
+      "seoTitle": "Gizlilik Politikası | thecronometro.net",
+      "seoDescription": "Takip çerezi olmadan yerel gizlilik.",
+      "h1": "Gizlilik politikası",
+      "lead": "Üyelik ve izleme yok.",
+      "sections": [
+        {
+          "heading": "Yerel veri",
+          "paragraphs": [
+            "Tüm bilgiler yalnızca tarayıcı hafızasında tutulur."
+          ]
+        }
+      ]
+    },
+    "terms": {
+      "navLabel": "Koşullar",
+      "breadcrumbLabel": "Kullanım koşulları",
+      "seoTitle": "Kullanım Koşulları | thecronometro.net",
+      "seoDescription": "thecronometro.net kullanım koşulları.",
+      "h1": "Kullanım koşulları",
+      "lead": "Herkes için ücretsiz.",
+      "sections": [
+        {
+          "heading": "Sorumluluk",
+          "paragraphs": [
+            "Resmi müsabakalar için onaylı donanım kullanınız."
+          ]
+        }
+      ]
+    }
+  }
+}

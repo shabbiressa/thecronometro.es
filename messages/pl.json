@@ -1,0 +1,1051 @@
+{
+  "site": {
+    "brand": "thecronometro.net",
+    "tagline": "Dokładny pomiar czasu w przeglądarce",
+    "homeBreadcrumb": "Start",
+    "skipToTool": "Przejdź do stopera",
+    "languageLabel": "Zmień język",
+    "themeToLight": "Jasny motyw",
+    "themeToDark": "Ciemny motyw",
+    "updatedLabel": "Ostatnia aktualizacja",
+    "authorLine": "Opracowane przez Zespół Redakcyjny thecronometro.net",
+    "aboutLinkText": "Poznaj naszą metodę pomiaru",
+    "relatedToolsTitle": "Inne darmowe narzędzia czasu",
+    "relatedToolsSubtitle": "Wybierz zegar do nauki, treningu lub prezentacji.",
+    "footerCopyright": "© 2026 thecronometro.net. Darmowe narzędzia czasu online.",
+    "footerNote": "Bez rejestracji, bez ciasteczek śledzących, działa offline jako PWA.",
+    "offlineBadge": "Tryb offline aktywny",
+    "installApp": "Zainstaluj aplikację",
+    "installIosTitle": "Instalacja na iPhone / iPad",
+    "installIosStep1": "1. Dotknij Udostępnij w Safari.",
+    "installIosStep2": "2. Wybierz «Do ekranu początkowego».",
+    "close": "Zamknij",
+    "notFoundTitle": "Nie znaleziono strony (404)",
+    "notFoundDescription": "Podany adres nie istnieje.",
+    "notFoundBackHome": "Powrót do stopera online",
+    "menuLabel": "Otwórz menu",
+    "allToolsLabel": "Wszystkie narzędzia"
+  },
+  "tool": {
+    "statusReady": "Gotowy",
+    "statusRunning": "Działa",
+    "statusPaused": "Wstrzymany",
+    "statusFinished": "Zakończono",
+    "start": "Start",
+    "pause": "Pauza",
+    "resume": "Wznów",
+    "reset": "Resetuj",
+    "lap": "Okrążenie",
+    "fullscreen": "Pełny ekran",
+    "exitFullscreen": "Wyjdź z pełnego ekranu",
+    "soundOn": "Dźwięk wł.",
+    "soundOff": "Dźwięk wył.",
+    "copyLaps": "Kopiuj czasy",
+    "copied": "Skopiowano",
+    "exportCsv": "Eksportuj CSV",
+    "clearLaps": "Wyczyść",
+    "lapColIndex": "#",
+    "lapColSplit": "Międzyczas",
+    "lapColTotal": "Łącznie",
+    "lapBest": "Najlepszy",
+    "lapWorst": "Najwolniejszy",
+    "lapsSummaryAvg": "Średnia",
+    "lapsEmpty": "Kliknij «Okrążenie» lub naciśnij L podczas pracy stopera, aby zapisać międzyczas.",
+    "shortcutsLabel": "Skróty klawiszowe",
+    "shortcutSpace": "Spacja: start / pauza",
+    "shortcutLap": "L: okrążenie",
+    "shortcutReset": "R: reset",
+    "shortcutFullscreen": "F: pełny ekran",
+    "presetsLabel": "Szybkie czasy",
+    "customDurationLabel": "Własny czas",
+    "applyDuration": "Ustaw",
+    "hoursShort": "godz",
+    "minutesShort": "min",
+    "secondsShort": "s",
+    "eventLabelPlaceholder": "Opcjonalna etykieta (np. Egzamin, Przerwa)",
+    "alarmFinished": "Czas minął!",
+    "dismissAlarm": "Wyłącz alarm",
+    "pomodoroFocus": "Skupienie",
+    "pomodoroShortBreak": "Krótka przerwa",
+    "pomodoroLongBreak": "Długa przerwa",
+    "pomodoroSession": "Cykl",
+    "pomodoroCompleted": "Pomodoro dziś",
+    "pomodoroAutoNext": "Automatycznie uruchom następną fazę",
+    "pomodoroSkip": "Pomiń fazę",
+    "studyBlock25": "25/5 Klasyczny",
+    "studyBlock50": "50/10 Egzaminy",
+    "studyBlock90": "90/20 Głęboki",
+    "studySubjectPlaceholder": "Przedmiot lub temat",
+    "studyMinutesToday": "Minuty nauki dziś",
+    "wakeLockActive": "Ekran pozostaje włączony"
+  },
+  "contactForm": {
+    "nameLabel": "Imię",
+    "namePlaceholder": "Twoje imię",
+    "emailLabel": "Email",
+    "emailPlaceholder": "ty@przyklad.pl",
+    "topicLabel": "Temat",
+    "topics": [
+      "Sugestia",
+      "Błąd techniczny",
+      "Współpraca",
+      "Prywatność"
+    ],
+    "messageLabel": "Wiadomość",
+    "messagePlaceholder": "Opisz sprawę oraz podaj model urządzenia i przeglądarkę.",
+    "submitLabel": "Otwórz w programie pocztowym",
+    "copyEmailLabel": "Kopiuj email",
+    "emailCopied": "Skopiowano",
+    "directEmail": "hola@thecronometro.net",
+    "successTitle": "Szkic gotowy",
+    "successBody": "Wyślij wiadomość na hola@thecronometro.net.",
+    "errorMissing": "Wpisz imię oraz wiadomość."
+  },
+  "navLinks": [
+    {
+      "pageId": "home",
+      "label": "Stoper"
+    },
+    {
+      "pageId": "timer",
+      "label": "Minutnik"
+    },
+    {
+      "pageId": "pomodoro",
+      "label": "Pomodoro"
+    },
+    {
+      "pageId": "study",
+      "label": "Nauka"
+    },
+    {
+      "pageId": "big",
+      "label": "Duży"
+    }
+  ],
+  "footerToolLinks": [
+    "home",
+    "timer",
+    "pomodoro",
+    "study",
+    "big",
+    "digital",
+    "countdown"
+  ],
+  "footerInfoLinks": [
+    "about",
+    "contact",
+    "privacy",
+    "terms"
+  ],
+  "tools": {
+    "home": {
+      "navLabel": "Stoper",
+      "breadcrumbLabel": "Stoper online",
+      "seoTitle": "Stoper Online Darmowy i Dokładny | thecronometro.net",
+      "seoDescription": "Darmowy stoper online z setnymi sekundy, międzyczasami, trybem pełnoekranowym i eksportem CSV. Działa offline.",
+      "h1": "Darmowy stoper online",
+      "ogSubtitle": "Setne sekundy · Międzyczasy · Pełny ekran",
+      "appName": "Stoper online — thecronometro.net",
+      "featureList": [
+        "Dokładność do setnych sekundy przez performance.now()",
+        "Nieograniczone okrążenia",
+        "Eksport CSV",
+        "Praca offline jako PWA"
+      ],
+      "directAnswerTitle": "Czym jest stoper online?",
+      "directAnswer": "Stoper online to darmowy cyfrowy zegar w przeglądarce mierzący czas od zera z dokładnością do setnych sekundy, z zapisem okrążeń i eksportem CSV bez gubienia sekund w tle.",
+      "howTo": {
+        "title": "Jak używać stopera online",
+        "description": "Cztery proste kroki.",
+        "steps": [
+          {
+            "name": "Naciśnij Start lub Spację",
+            "text": "Uruchom pomiar od razu."
+          },
+          {
+            "name": "Zapisuj okrążenia",
+            "text": "Kliknij Okrążenie lub L."
+          },
+          {
+            "name": "Włącz pełny ekran",
+            "text": "Naciśnij F."
+          },
+          {
+            "name": "Eksportuj wyniki",
+            "text": "Skopiuj lub pobierz CSV."
+          }
+        ]
+      },
+      "qaBlocks": [
+        {
+          "question": "Dlaczego nie opóźnia się w tle?",
+          "directAnswer": "Odczytuje zegar monotoniczny performance.now() zamiast prostych interwałów."
+        },
+        {
+          "question": "Różnica między stoperem a minutnikiem?",
+          "directAnswer": "Stoper liczy w górę, a minutnik odlicza w dół do zera."
+        },
+        {
+          "question": "Czy działa bez internetu?",
+          "directAnswer": "Tak, po załadowaniu działa lokalnie i jako PWA."
+        }
+      ],
+      "comparison": {
+        "title": "Porównanie narzędzi",
+        "headers": [
+          "Narzędzie",
+          "Kierunek",
+          "Funkcja",
+          "Zastosowanie"
+        ],
+        "rows": [
+          [
+            "Stoper online",
+            "00:00 → w górę",
+            "Międzyczasy i setne",
+            "Sport, testy"
+          ],
+          [
+            "Minutnik",
+            "Czas → 00:00",
+            "Presety i alarm",
+            "Kuchnia, przerwy"
+          ],
+          [
+            "Odliczanie",
+            "Cel → 00:00",
+            "Etykieta i pasek",
+            "Prezentacje"
+          ]
+        ]
+      },
+      "useCases": {
+        "title": "Zastosowania",
+        "items": [
+          {
+            "category": "Sport",
+            "tip": "Mierz przerwy między seriami i kolejne kilometry."
+          },
+          {
+            "category": "Nauka",
+            "tip": "Kontroluj czas próbnych testów."
+          },
+          {
+            "category": "Kuchnia",
+            "tip": "Ekran nie gaśnie automatycznie podczas pomiaru."
+          },
+          {
+            "category": "Wystąpienia",
+            "tip": "Wyświetlaj na projektorze i pobierz CSV."
+          }
+        ]
+      },
+      "faqTitle": "Częste pytania",
+      "faqs": [
+        {
+          "question": "Czy jest darmowy?",
+          "answer": "Tak, całkowicie bez opłat i rejestracji."
+        },
+        {
+          "question": "Co po odświeżeniu karty?",
+          "answer": "Stan zostaje przywrócony z localStorage."
+        },
+        {
+          "question": "Czy ekran wygasa?",
+          "answer": "Nie, aktywny jest Screen Wake Lock."
+        },
+        {
+          "question": "Skróty klawiszowe?",
+          "answer": "Spacja, L, R oraz F."
+        },
+        {
+          "question": "Jak zapisać czasy?",
+          "answer": "Przyciskiem Kopiuj lub Eksportuj CSV."
+        }
+      ]
+    },
+    "big": {
+      "navLabel": "Duży",
+      "breadcrumbLabel": "Duży stoper",
+      "seoTitle": "Duży Stoper Online Pełny Ekran | thecronometro.net",
+      "seoDescription": "Stoper online z wielkimi cyframi na cały ekran do siłowni, klas i projektorów.",
+      "h1": "Duży stoper online",
+      "ogSubtitle": "Wielkie cyfry · Pełny ekran · Wysoki kontrast",
+      "appName": "Duży stoper — thecronometro.net",
+      "featureList": [
+        "Ogromne czytelne cyfry",
+        "Pełny ekran jednym kliknięciem",
+        "Cyfry tabelaryczne bez drgania",
+        "Motyw ciemny i jasny"
+      ],
+      "directAnswerTitle": "Do czego służy duży stoper?",
+      "directAnswer": "Wyświetla wielkie, wyraźne cyfry widoczne z daleka w sali lub na siłowni.",
+      "howTo": {
+        "title": "Uruchamianie dużego widoku",
+        "description": "Szybka konfiguracja.",
+        "steps": [
+          {
+            "name": "Włącz pełny ekran",
+            "text": "Naciśnij F."
+          },
+          {
+            "name": "Dobierz kontrast",
+            "text": "Ciemny lub jasny motyw."
+          },
+          {
+            "name": "Steruj klawiaturą",
+            "text": "Spacja i L."
+          }
+        ]
+      },
+      "qaBlocks": [
+        {
+          "question": "Dlaczego cyfry nie drgają?",
+          "directAnswer": "Dzięki tabular-nums każda cyfra ma stałą szerokość."
+        },
+        {
+          "question": "Czy ekran zostaje włączony?",
+          "directAnswer": "Tak, przez Screen Wake Lock."
+        },
+        {
+          "question": "Czy skaluje się na TV?",
+          "directAnswer": "Tak, od telefonu po 4K."
+        }
+      ],
+      "comparison": {
+        "title": "Porównanie narzędzi",
+        "headers": [
+          "Narzędzie",
+          "Kierunek",
+          "Funkcja",
+          "Zastosowanie"
+        ],
+        "rows": [
+          [
+            "Stoper online",
+            "00:00 → w górę",
+            "Międzyczasy i setne",
+            "Sport, testy"
+          ],
+          [
+            "Minutnik",
+            "Czas → 00:00",
+            "Presety i alarm",
+            "Kuchnia, przerwy"
+          ],
+          [
+            "Odliczanie",
+            "Cel → 00:00",
+            "Etykieta i pasek",
+            "Prezentacje"
+          ]
+        ]
+      },
+      "useCases": {
+        "title": "Zastosowania",
+        "items": [
+          {
+            "category": "Sport",
+            "tip": "Mierz przerwy między seriami i kolejne kilometry."
+          },
+          {
+            "category": "Nauka",
+            "tip": "Kontroluj czas próbnych testów."
+          },
+          {
+            "category": "Kuchnia",
+            "tip": "Ekran nie gaśnie automatycznie podczas pomiaru."
+          }
+        ]
+      },
+      "faqTitle": "Pytania o duży stoper",
+      "faqs": [
+        {
+          "question": "Czy jest darmowy?",
+          "answer": "Tak, całkowicie bez opłat i rejestracji."
+        },
+        {
+          "question": "Co po odświeżeniu karty?",
+          "answer": "Stan zostaje przywrócony z localStorage."
+        },
+        {
+          "question": "Czy ekran wygasa?",
+          "answer": "Nie, aktywny jest Screen Wake Lock."
+        },
+        {
+          "question": "Skróty klawiszowe?",
+          "answer": "Spacja, L, R oraz F."
+        },
+        {
+          "question": "Jak zapisać czasy?",
+          "answer": "Przyciskiem Kopiuj lub Eksportuj CSV."
+        }
+      ]
+    },
+    "digital": {
+      "navLabel": "Cyfrowy",
+      "breadcrumbLabel": "Cyfrowy stoper",
+      "seoTitle": "Cyfrowy Stoper Online z Setnymi | thecronometro.net",
+      "seoDescription": "Dokładny stoper cyfrowy z setnymi sekundy, analizą okrążeń i eksportem CSV.",
+      "h1": "Cyfrowy stoper online",
+      "ogSubtitle": "0,01 s · Analiza okrążeń · CSV",
+      "appName": "Cyfrowy stoper — thecronometro.net",
+      "featureList": [
+        "Czytelny format GG:MM:SS.cc",
+        "Najlepszy/najwolniejszy/średni czas",
+        "Zegar monotoniczny",
+        "Eksport CSV"
+      ],
+      "directAnswerTitle": "Co wyróżnia stoper cyfrowy?",
+      "directAnswer": "Precyzyjny odczyt liczbowy i automatyczna statystyka międzyczasów.",
+      "howTo": {
+        "title": "Analiza międzyczasów",
+        "description": "Porównuj tempo.",
+        "steps": [
+          {
+            "name": "Start",
+            "text": "Kliknij Start."
+          },
+          {
+            "name": "Zapisz okrążenia",
+            "text": "Naciśnij L."
+          },
+          {
+            "name": "Sprawdź średnią",
+            "text": "Pobierz plik CSV."
+          }
+        ]
+      },
+      "qaBlocks": [
+        {
+          "question": "Jaka jest dokładność?",
+          "directAnswer": "Submilisekundowa dzięki performance.now()."
+        },
+        {
+          "question": "Międzyczas a łączny?",
+          "directAnswer": "Międzyczas to ostatnie okrążenie."
+        },
+        {
+          "question": "Do testów technicznych?",
+          "directAnswer": "Tak, z eksportem CSV."
+        }
+      ],
+      "comparison": {
+        "title": "Porównanie narzędzi",
+        "headers": [
+          "Narzędzie",
+          "Kierunek",
+          "Funkcja",
+          "Zastosowanie"
+        ],
+        "rows": [
+          [
+            "Stoper online",
+            "00:00 → w górę",
+            "Międzyczasy i setne",
+            "Sport, testy"
+          ],
+          [
+            "Minutnik",
+            "Czas → 00:00",
+            "Presety i alarm",
+            "Kuchnia, przerwy"
+          ],
+          [
+            "Odliczanie",
+            "Cel → 00:00",
+            "Etykieta i pasek",
+            "Prezentacje"
+          ]
+        ]
+      },
+      "useCases": {
+        "title": "Zastosowania",
+        "items": [
+          {
+            "category": "Sport",
+            "tip": "Mierz przerwy między seriami i kolejne kilometry."
+          },
+          {
+            "category": "Nauka",
+            "tip": "Kontroluj czas próbnych testów."
+          },
+          {
+            "category": "Kuchnia",
+            "tip": "Ekran nie gaśnie automatycznie podczas pomiaru."
+          }
+        ]
+      },
+      "faqTitle": "Pytania o stoper cyfrowy",
+      "faqs": [
+        {
+          "question": "Czy jest darmowy?",
+          "answer": "Tak, całkowicie bez opłat i rejestracji."
+        },
+        {
+          "question": "Co po odświeżeniu karty?",
+          "answer": "Stan zostaje przywrócony z localStorage."
+        },
+        {
+          "question": "Czy ekran wygasa?",
+          "answer": "Nie, aktywny jest Screen Wake Lock."
+        },
+        {
+          "question": "Skróty klawiszowe?",
+          "answer": "Spacja, L, R oraz F."
+        },
+        {
+          "question": "Jak zapisać czasy?",
+          "answer": "Przyciskiem Kopiuj lub Eksportuj CSV."
+        }
+      ]
+    },
+    "timer": {
+      "navLabel": "Minutnik",
+      "breadcrumbLabel": "Minutnik online",
+      "seoTitle": "Minutnik Online z Alarmem Za Darmo | thecronometro.net",
+      "seoDescription": "Darmowy minutnik online z alarmem Web Audio, szybkimi przyciskami (5, 10, 25, 45, 60 min) i czasem w karcie przeglądarki.",
+      "h1": "Minutnik online z alarmem",
+      "ogSubtitle": "Szybkie czasy · Własny czas · Alarm",
+      "appName": "Minutnik online — thecronometro.net",
+      "featureList": [
+        "Przyciski 5, 10, 25, 45, 60 min",
+        "Własne godziny/minuty/sekundy",
+        "Alarm Web Audio bez plików",
+        "Czas w tytule karty"
+      ],
+      "directAnswerTitle": "Czym jest minutnik online?",
+      "directAnswer": "Odlicza wybrany czas do zera i uruchamia sygnał dźwiękowy oraz wizualny.",
+      "howTo": {
+        "title": "Jak ustawić minutnik",
+        "description": "Gotowy w kilka sekund.",
+        "steps": [
+          {
+            "name": "Wybierz czas",
+            "text": "Kliknij preset lub wpisz własny."
+          },
+          {
+            "name": "Sprawdź dźwięk",
+            "text": "Włącz ikonę głośnika."
+          },
+          {
+            "name": "Start",
+            "text": "Czas widać na karcie."
+          }
+        ]
+      },
+      "qaBlocks": [
+        {
+          "question": "Jak działa dźwięk bez MP3?",
+          "directAnswer": "Web Audio API generuje sygnał na bieżąco."
+        },
+        {
+          "question": "Widać z innej karty?",
+          "directAnswer": "Tak, w tytule karty."
+        },
+        {
+          "question": "Czy jest dokładny?",
+          "directAnswer": "Tak, porównywany z zegarem systemu."
+        }
+      ],
+      "comparison": {
+        "title": "Porównanie narzędzi",
+        "headers": [
+          "Narzędzie",
+          "Kierunek",
+          "Funkcja",
+          "Zastosowanie"
+        ],
+        "rows": [
+          [
+            "Stoper online",
+            "00:00 → w górę",
+            "Międzyczasy i setne",
+            "Sport, testy"
+          ],
+          [
+            "Minutnik",
+            "Czas → 00:00",
+            "Presety i alarm",
+            "Kuchnia, przerwy"
+          ],
+          [
+            "Odliczanie",
+            "Cel → 00:00",
+            "Etykieta i pasek",
+            "Prezentacje"
+          ]
+        ]
+      },
+      "useCases": {
+        "title": "Zastosowania",
+        "items": [
+          {
+            "category": "Sport",
+            "tip": "Mierz przerwy między seriami i kolejne kilometry."
+          },
+          {
+            "category": "Nauka",
+            "tip": "Kontroluj czas próbnych testów."
+          },
+          {
+            "category": "Kuchnia",
+            "tip": "Ekran nie gaśnie automatycznie podczas pomiaru."
+          },
+          {
+            "category": "Wystąpienia",
+            "tip": "Wyświetlaj na projektorze i pobierz CSV."
+          }
+        ]
+      },
+      "faqTitle": "Pytania o minutnik",
+      "faqs": [
+        {
+          "question": "Maksymalny czas?",
+          "answer": "99 godzin 59 minut 59 sekund."
+        },
+        {
+          "question": "Czy zadzwoni w uśpieniu?",
+          "answer": "Nie, komputer musi być aktywny."
+        },
+        {
+          "question": "Jak wyłączyć alarm?",
+          "answer": "Kliknij Wyłącz alarm lub Resetuj."
+        },
+        {
+          "question": "Czy jest pauza?",
+          "answer": "Tak, w dowolnym momencie."
+        },
+        {
+          "question": "Działa na telefonie?",
+          "answer": "Tak, wyłącz fizyczny tryb cichy."
+        }
+      ]
+    },
+    "countdown": {
+      "navLabel": "Odliczanie",
+      "breadcrumbLabel": "Odliczanie",
+      "seoTitle": "Odliczanie Online z Etykietą | thecronometro.net",
+      "seoDescription": "Konfigurowalne odliczanie z nazwą wydarzenia, paskiem postępu i trybem pełnoekranowym.",
+      "h1": "Odliczanie czasu online",
+      "ogSubtitle": "Nazwa wydarzenia · Pasek postępu · Alarm",
+      "appName": "Odliczanie — thecronometro.net",
+      "featureList": [
+        "Edytowalna etykieta",
+        "Pasek postępu",
+        "Czysty pełny ekran",
+        "Praca offline"
+      ],
+      "directAnswerTitle": "Kiedy wybrać odliczanie?",
+      "directAnswer": "Gdy chcesz pokazać nazwę wydarzenia i pasek postępu podczas prezentacji lub przerw.",
+      "howTo": {
+        "title": "Ustawienie odliczania",
+        "description": "Przejrzyste dla odbiorców.",
+        "steps": [
+          {
+            "name": "Wpisz etykietę",
+            "text": "Np. Przerwa lub Start za…"
+          },
+          {
+            "name": "Ustaw czas",
+            "text": "Preset lub własny."
+          },
+          {
+            "name": "Pełny ekran",
+            "text": "Naciśnij F."
+          }
+        ]
+      },
+      "qaBlocks": [
+        {
+          "question": "Różnica od minutnika?",
+          "directAnswer": "Dodaje tytuł i pasek postępu."
+        },
+        {
+          "question": "Do OBS i Zoom?",
+          "directAnswer": "Tak, ciemny interfejs bez okienek."
+        },
+        {
+          "question": "Czy pasek jest dokładny?",
+          "directAnswer": "Tak, liczony od czasu systemowego."
+        }
+      ],
+      "comparison": {
+        "title": "Porównanie narzędzi",
+        "headers": [
+          "Narzędzie",
+          "Kierunek",
+          "Funkcja",
+          "Zastosowanie"
+        ],
+        "rows": [
+          [
+            "Stoper online",
+            "00:00 → w górę",
+            "Międzyczasy i setne",
+            "Sport, testy"
+          ],
+          [
+            "Minutnik",
+            "Czas → 00:00",
+            "Presety i alarm",
+            "Kuchnia, przerwy"
+          ],
+          [
+            "Odliczanie",
+            "Cel → 00:00",
+            "Etykieta i pasek",
+            "Prezentacje"
+          ]
+        ]
+      },
+      "useCases": {
+        "title": "Zastosowania",
+        "items": [
+          {
+            "category": "Sport",
+            "tip": "Mierz przerwy między seriami i kolejne kilometry."
+          },
+          {
+            "category": "Nauka",
+            "tip": "Kontroluj czas próbnych testów."
+          },
+          {
+            "category": "Kuchnia",
+            "tip": "Ekran nie gaśnie automatycznie podczas pomiaru."
+          }
+        ]
+      },
+      "faqTitle": "Pytania o odliczanie",
+      "faqs": [
+        {
+          "question": "Maksymalny czas?",
+          "answer": "99 godzin 59 minut 59 sekund."
+        },
+        {
+          "question": "Czy zadzwoni w uśpieniu?",
+          "answer": "Nie, komputer musi być aktywny."
+        },
+        {
+          "question": "Jak wyłączyć alarm?",
+          "answer": "Kliknij Wyłącz alarm lub Resetuj."
+        },
+        {
+          "question": "Czy jest pauza?",
+          "answer": "Tak, w dowolnym momencie."
+        },
+        {
+          "question": "Działa na telefonie?",
+          "answer": "Tak, wyłącz fizyczny tryb cichy."
+        }
+      ]
+    },
+    "pomodoro": {
+      "navLabel": "Pomodoro",
+      "breadcrumbLabel": "Minutnik Pomodoro",
+      "seoTitle": "Minutnik Pomodoro Online 25/5 | thecronometro.net",
+      "seoDescription": "Darmowy minutnik Pomodoro: 25 min skupienia, 5 min przerwy i 15 min długiej przerwy po 4 cyklach.",
+      "h1": "Minutnik Pomodoro online",
+      "ogSubtitle": "Cykle 25 / 5 / 15 · Licznik dzienny",
+      "appName": "Minutnik Pomodoro — thecronometro.net",
+      "featureList": [
+        "Cykle 25/5/15",
+        "Licznik 4 rund i suma dnia",
+        "Opcja auto-przejścia",
+        "Delikatny dzwonek"
+      ],
+      "directAnswerTitle": "Czym jest minutnik Pomodoro?",
+      "directAnswer": "Łączy 25-minutowe bloki pracy z 5-minutowymi przerwami i 15-minutowym odpoczynkiem co 4 cykle.",
+      "howTo": {
+        "title": "Metoda Pomodoro krok po kroku",
+        "description": "Skuteczne skupienie.",
+        "steps": [
+          {
+            "name": "Wybierz zadanie",
+            "text": "Jedno konkretne zadanie."
+          },
+          {
+            "name": "Uruchom Skupienie",
+            "text": "25 minut bez przerw."
+          },
+          {
+            "name": "5 min przerwy",
+            "text": "Odpocznij od ekranu."
+          },
+          {
+            "name": "Długa przerwa po 4 cyklach",
+            "text": "15 minut regeneracji."
+          }
+        ]
+      },
+      "qaBlocks": [
+        {
+          "question": "Zasada 25/5/15?",
+          "directAnswer": "Cztery bloki po 25 min z przerwami 5 min i jedną 15 min."
+        },
+        {
+          "question": "Dlaczego działa?",
+          "directAnswer": "Łatwiej zacząć krótką sesję."
+        },
+        {
+          "question": "Dłuższe bloki?",
+          "directAnswer": "Dostępne w minutniku do nauki (50/10, 90/20)."
+        }
+      ],
+      "comparison": {
+        "title": "Porównanie narzędzi",
+        "headers": [
+          "Narzędzie",
+          "Kierunek",
+          "Funkcja",
+          "Zastosowanie"
+        ],
+        "rows": [
+          [
+            "Stoper online",
+            "00:00 → w górę",
+            "Międzyczasy i setne",
+            "Sport, testy"
+          ],
+          [
+            "Minutnik",
+            "Czas → 00:00",
+            "Presety i alarm",
+            "Kuchnia, przerwy"
+          ],
+          [
+            "Odliczanie",
+            "Cel → 00:00",
+            "Etykieta i pasek",
+            "Prezentacje"
+          ]
+        ]
+      },
+      "useCases": {
+        "title": "Zastosowania",
+        "items": [
+          {
+            "category": "Sport",
+            "tip": "Mierz przerwy między seriami i kolejne kilometry."
+          },
+          {
+            "category": "Nauka",
+            "tip": "Kontroluj czas próbnych testów."
+          },
+          {
+            "category": "Kuchnia",
+            "tip": "Ekran nie gaśnie automatycznie podczas pomiaru."
+          }
+        ]
+      },
+      "faqTitle": "Pytania o Pomodoro",
+      "faqs": [
+        {
+          "question": "Zapisuje liczbę cykli?",
+          "answer": "Tak, lokalnie w przeglądarce."
+        },
+        {
+          "question": "Przerwa rusza sama?",
+          "answer": "Tak, po zaznaczeniu opcji."
+        },
+        {
+          "question": "Gdy ktoś przerwie?",
+          "answer": "Wstrzymaj lub zresetuj."
+        },
+        {
+          "question": "Czy przerwy są ważne?",
+          "answer": "Tak, chronią przed zmęczeniem."
+        },
+        {
+          "question": "Czy gra muzyka?",
+          "answer": "Nie, tylko krótki sygnał."
+        }
+      ]
+    },
+    "study": {
+      "navLabel": "Nauka",
+      "breadcrumbLabel": "Minutnik do nauki",
+      "seoTitle": "Minutnik do Nauki (25/5, 50/10, 90/20) | thecronometro.net",
+      "seoDescription": "Darmowy minutnik do nauki z blokami 25/5, 50/10, 90/20, polem przedmiotu i dziennym licznikiem minut.",
+      "h1": "Minutnik do nauki online",
+      "ogSubtitle": "Bloki 25/5 · 50/10 · 90/20 · Minuty dziś",
+      "appName": "Minutnik do nauki — thecronometro.net",
+      "featureList": [
+        "Szablony 25/5, 50/10, 90/20",
+        "Pole na przedmiot",
+        "Dzienna suma minut nauki",
+        "Ciemny motyw"
+      ],
+      "directAnswerTitle": "Co daje minutnik do nauki?",
+      "directAnswer": "Strukturyzuje naukę w blokach i zlicza realne minuty skupienia bez rozpraszaczy.",
+      "howTo": {
+        "title": "Planowanie nauki",
+        "description": "Prosty rytm bez telefonu.",
+        "steps": [
+          {
+            "name": "Wpisz przedmiot",
+            "text": "Określ materiał."
+          },
+          {
+            "name": "Wybierz blok",
+            "text": "25/5, 50/10 lub 90/20."
+          },
+          {
+            "name": "Zbieraj minuty",
+            "text": "Każdy blok dodaje się do dzisiejszej sumy."
+          }
+        ]
+      },
+      "qaBlocks": [
+        {
+          "question": "25/5 czy 50/10?",
+          "directAnswer": "25/5 na start, 50/10 do dłuższych zadań."
+        },
+        {
+          "question": "Dlaczego nie telefon?",
+          "directAnswer": "Powiadomienia rozbijają uwagę."
+        },
+        {
+          "question": "Gdzie są zapisane minuty?",
+          "directAnswer": "Wyłącznie w pamięci przeglądarki."
+        }
+      ],
+      "comparison": {
+        "title": "Porównanie narzędzi",
+        "headers": [
+          "Narzędzie",
+          "Kierunek",
+          "Funkcja",
+          "Zastosowanie"
+        ],
+        "rows": [
+          [
+            "Stoper online",
+            "00:00 → w górę",
+            "Międzyczasy i setne",
+            "Sport, testy"
+          ],
+          [
+            "Minutnik",
+            "Czas → 00:00",
+            "Presety i alarm",
+            "Kuchnia, przerwy"
+          ],
+          [
+            "Odliczanie",
+            "Cel → 00:00",
+            "Etykieta i pasek",
+            "Prezentacje"
+          ]
+        ]
+      },
+      "useCases": {
+        "title": "Zastosowania",
+        "items": [
+          {
+            "category": "Sport",
+            "tip": "Mierz przerwy między seriami i kolejne kilometry."
+          },
+          {
+            "category": "Nauka",
+            "tip": "Kontroluj czas próbnych testów."
+          },
+          {
+            "category": "Kuchnia",
+            "tip": "Ekran nie gaśnie automatycznie podczas pomiaru."
+          }
+        ]
+      },
+      "faqTitle": "Pytania o minutnik do nauki",
+      "faqs": [
+        {
+          "question": "Zapisuje liczbę cykli?",
+          "answer": "Tak, lokalnie w przeglądarce."
+        },
+        {
+          "question": "Przerwa rusza sama?",
+          "answer": "Tak, po zaznaczeniu opcji."
+        },
+        {
+          "question": "Gdy ktoś przerwie?",
+          "answer": "Wstrzymaj lub zresetuj."
+        },
+        {
+          "question": "Czy przerwy są ważne?",
+          "answer": "Tak, chronią przed zmęczeniem."
+        },
+        {
+          "question": "Czy gra muzyka?",
+          "answer": "Nie, tylko krótki sygnał."
+        }
+      ]
+    }
+  },
+  "info": {
+    "about": {
+      "navLabel": "O nas",
+      "breadcrumbLabel": "O nas",
+      "seoTitle": "O nas | thecronometro.net",
+      "seoDescription": "Dokładność i prywatność w thecronometro.net.",
+      "h1": "O thecronometro.net",
+      "lead": "Szybkie narzędzia czasu.",
+      "sections": [
+        {
+          "heading": "Dokładność",
+          "paragraphs": [
+            "Oparcie na performance.now() gwarantuje brak opóźnień."
+          ]
+        }
+      ]
+    },
+    "contact": {
+      "navLabel": "Kontakt",
+      "breadcrumbLabel": "Kontakt",
+      "seoTitle": "Kontakt | thecronometro.net",
+      "seoDescription": "Kontakt z thecronometro.net.",
+      "h1": "Kontakt",
+      "lead": "Napisz do nas.",
+      "sections": [
+        {
+          "heading": "Kontakt",
+          "paragraphs": [
+            "hola@thecronometro.net"
+          ]
+        }
+      ]
+    },
+    "privacy": {
+      "navLabel": "Prywatność",
+      "breadcrumbLabel": "Prywatność",
+      "seoTitle": "Polityka prywatności | thecronometro.net",
+      "seoDescription": "Brak ciasteczek śledzących.",
+      "h1": "Polityka prywatności",
+      "lead": "Dane zostają na Twoim urządzeniu.",
+      "sections": [
+        {
+          "heading": "LocalStorage",
+          "paragraphs": [
+            "Nie wysyłamy Twoich czasów na serwer."
+          ]
+        }
+      ]
+    },
+    "terms": {
+      "navLabel": "Regulamin",
+      "breadcrumbLabel": "Regulamin",
+      "seoTitle": "Regulamin | thecronometro.net",
+      "seoDescription": "Warunki korzystania z thecronometro.net.",
+      "h1": "Regulamin",
+      "lead": "Darmowy dostęp dla wszystkich.",
+      "sections": [
+        {
+          "heading": "Zastrzeżenia",
+          "paragraphs": [
+            "Do oficjalnych zawodów użyj certyfikowanego sprzętu."
+          ]
+        }
+      ]
+    }
+  }
+}

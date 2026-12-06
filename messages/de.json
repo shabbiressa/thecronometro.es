@@ -1,0 +1,1052 @@
+{
+  "site": {
+    "brand": "thecronometro.net",
+    "tagline": "Präzise Zeitmessung direkt im Browser",
+    "homeBreadcrumb": "Startseite",
+    "skipToTool": "Zur Stoppuhr springen",
+    "languageLabel": "Sprache wählen",
+    "themeToLight": "Zum hellen Design wechseln",
+    "themeToDark": "Zum dunklen Design wechseln",
+    "updatedLabel": "Zuletzt aktualisiert",
+    "authorLine": "Erstellt und geprüft vom Redaktionsteam von thecronometro.net",
+    "aboutLinkText": "Mehr über unsere Präzision erfahren",
+    "relatedToolsTitle": "Weitere kostenlose Zeit-Tools",
+    "relatedToolsSubtitle": "Wählen Sie das passende Werkzeug für Training, Studium oder Präsentationen.",
+    "footerCopyright": "© 2026 thecronometro.net. Kostenlose Online-Zeitmessung.",
+    "footerNote": "Ohne Registrierung, ohne Tracking-Cookies und offline als PWA nutzbar.",
+    "offlineBadge": "Offline-Modus aktiv",
+    "installApp": "App installieren",
+    "installIosTitle": "Auf iPhone oder iPad installieren",
+    "installIosStep1": "1. Tippen Sie in Safari auf Teilen.",
+    "installIosStep2": "2. Wählen Sie «Zum Home-Bildschirm».",
+    "close": "Schließen",
+    "notFoundTitle": "Seite nicht gefunden (404)",
+    "notFoundDescription": "Die angeforderte Adresse existiert nicht.",
+    "notFoundBackHome": "Zurück zur Online-Stoppuhr",
+    "menuLabel": "Menü öffnen",
+    "allToolsLabel": "Alle Werkzeuge"
+  },
+  "tool": {
+    "statusReady": "Bereit",
+    "statusRunning": "Läuft",
+    "statusPaused": "Pausiert",
+    "statusFinished": "Fertig",
+    "start": "Starten",
+    "pause": "Pause",
+    "resume": "Fortsetzen",
+    "reset": "Zurücksetzen",
+    "lap": "Runde",
+    "fullscreen": "Vollbild",
+    "exitFullscreen": "Vollbild beenden",
+    "soundOn": "Ton an",
+    "soundOff": "Ton aus",
+    "copyLaps": "Runden kopieren",
+    "copied": "Kopiert",
+    "exportCsv": "CSV exportieren",
+    "clearLaps": "Runden löschen",
+    "lapColIndex": "#",
+    "lapColSplit": "Zwischenzeit",
+    "lapColTotal": "Gesamt",
+    "lapBest": "Beste",
+    "lapWorst": "Langsamste",
+    "lapsSummaryAvg": "Durchschnitt",
+    "lapsEmpty": "Klicken Sie auf «Runde» oder drücken Sie L, um Zwischenzeiten zu speichern.",
+    "shortcutsLabel": "Tastenkürzel",
+    "shortcutSpace": "Leertaste: Start / Pause",
+    "shortcutLap": "L: Runde",
+    "shortcutReset": "R: Reset",
+    "shortcutFullscreen": "F: Vollbild",
+    "presetsLabel": "Schnellwahl",
+    "customDurationLabel": "Eigene Zeit",
+    "applyDuration": "Übernehmen",
+    "hoursShort": "Std",
+    "minutesShort": "Min",
+    "secondsShort": "Sek",
+    "eventLabelPlaceholder": "Optionaler Titel (z. B. Prüfung, Pause)",
+    "alarmFinished": "Zeit abgelaufen!",
+    "dismissAlarm": "Alarm stoppen",
+    "pomodoroFocus": "Fokus",
+    "pomodoroShortBreak": "Kurze Pause",
+    "pomodoroLongBreak": "Lange Pause",
+    "pomodoroSession": "Zyklus",
+    "pomodoroCompleted": "Pomodoros heute",
+    "pomodoroAutoNext": "Nächste Phase automatisch starten",
+    "pomodoroSkip": "Phase überspringen",
+    "studyBlock25": "25/5 Klassisch",
+    "studyBlock50": "50/10 Intensiv",
+    "studyBlock90": "90/20 Tiefenarbeit",
+    "studySubjectPlaceholder": "Fach oder Thema (z. B. Mathe, Jura)",
+    "studyMinutesToday": "Lernminuten heute",
+    "wakeLockActive": "Bildschirm bleibt aktiv"
+  },
+  "contactForm": {
+    "nameLabel": "Name",
+    "namePlaceholder": "Ihr Name",
+    "emailLabel": "E-Mail",
+    "emailPlaceholder": "sie@beispiel.de",
+    "topicLabel": "Thema",
+    "topics": [
+      "Funktionswunsch",
+      "Fehler melden",
+      "Kooperation",
+      "Datenschutz"
+    ],
+    "messageLabel": "Nachricht",
+    "messagePlaceholder": "Beschreiben Sie Ihr Anliegen oder nennen Sie Gerät und Browser.",
+    "submitLabel": "Im E-Mail-Programm öffnen",
+    "copyEmailLabel": "E-Mail kopieren",
+    "emailCopied": "Kopiert",
+    "directEmail": "hola@thecronometro.net",
+    "successTitle": "Entwurf vorbereitet",
+    "successBody": "Senden Sie Ihre Nachricht an hola@thecronometro.net.",
+    "errorMissing": "Bitte geben Sie Namen und Nachricht ein."
+  },
+  "navLinks": [
+    {
+      "pageId": "home",
+      "label": "Stoppuhr"
+    },
+    {
+      "pageId": "timer",
+      "label": "Timer"
+    },
+    {
+      "pageId": "pomodoro",
+      "label": "Pomodoro"
+    },
+    {
+      "pageId": "study",
+      "label": "Lernen"
+    },
+    {
+      "pageId": "big",
+      "label": "Groß"
+    }
+  ],
+  "footerToolLinks": [
+    "home",
+    "timer",
+    "pomodoro",
+    "study",
+    "big",
+    "digital",
+    "countdown"
+  ],
+  "footerInfoLinks": [
+    "about",
+    "contact",
+    "privacy",
+    "terms"
+  ],
+  "tools": {
+    "home": {
+      "navLabel": "Stoppuhr",
+      "breadcrumbLabel": "Online-Stoppuhr",
+      "seoTitle": "Online-Stoppuhr Kostenlos & Präzise | thecronometro.net",
+      "seoDescription": "Kostenlose Online-Stoppuhr mit Hundertstelsekunden, Rundenzeiten, Vollbild und Tastenkürzeln. Funktioniert auch offline am PC und Handy.",
+      "h1": "Kostenlose Online-Stoppuhr",
+      "ogSubtitle": "Hundertstelsekunden · Rundenzeiten · Vollbildmodus",
+      "appName": "Online-Stoppuhr — thecronometro.net",
+      "featureList": [
+        "Hundertstel-Genauigkeit per performance.now()",
+        "Unbegrenzte Runden mit Zwischen- und Gesamtzeit",
+        "CSV-Export und Zwischenablage",
+        "Offline-fähig als PWA"
+      ],
+      "directAnswerTitle": "Was ist diese Online-Stoppuhr?",
+      "directAnswer": "Eine Online-Stoppuhr ist ein kostenloser digitaler Zeitmesser im Browser, der verstrichene Zeit ab null auf die Hundertstelsekunde genau misst. Sie können sofort starten, pausieren, Runden erfassen und Ergebnisse als CSV exportieren — ohne Installation und ohne Zeitverlust beim Tabwechsel.",
+      "howTo": {
+        "title": "So verwenden Sie die Online-Stoppuhr",
+        "description": "Zeit messen, Runden speichern und Daten exportieren.",
+        "steps": [
+          {
+            "name": "Starten klicken oder Leertaste drücken",
+            "text": "Starten Sie die Zeitmessung mit einem Klick oder der Leertaste."
+          },
+          {
+            "name": "Runden erfassen",
+            "text": "Drücken Sie «Runde» oder L, um Zwischenzeiten festzuhalten."
+          },
+          {
+            "name": "Vollbild aktivieren",
+            "text": "Mit F vergrößern Sie die Anzeige auf den gesamten Bildschirm."
+          },
+          {
+            "name": "Ergebnisse exportieren",
+            "text": "Kopieren Sie Ihre Runden oder laden Sie eine CSV-Datei herunter."
+          }
+        ]
+      },
+      "qaBlocks": [
+        {
+          "question": "Wie bleibt die Stoppuhr im Hintergrund exakt?",
+          "directAnswer": "Statt ungenauer Timer-Intervalle nutzt die Uhr den hochauflösenden Systemtakt performance.now() bei jedem Bildaufbau. Selbst beim Minimieren oder Tabwechsel geht keine Sekunde verloren."
+        },
+        {
+          "question": "Was ist der Unterschied zwischen Stoppuhr und Timer?",
+          "directAnswer": "Eine Stoppuhr zählt von 00:00:00.00 aufwärts, um eine Dauer zu messen. Ein Timer zählt von einer gewählten Zeit rückwärts bis null und gibt ein Signal aus."
+        },
+        {
+          "question": "Funktioniert das Tool auch ohne Internet?",
+          "directAnswer": "Ja. Nach dem Laden läuft die gesamte Zeitberechnung lokal auf Ihrem Gerät und funktioniert als PWA auch im Flugmodus."
+        }
+      ],
+      "comparison": {
+        "title": "Vergleich der Zeit-Werkzeuge",
+        "headers": [
+          "Werkzeug",
+          "Richtung",
+          "Kernfunktion",
+          "Ideal für"
+        ],
+        "rows": [
+          [
+            "Online-Stoppuhr",
+            "00:00 → vorwärts",
+            "Rundenzeiten & Hundertstel",
+            "Sport, Labor, Tests"
+          ],
+          [
+            "Online-Timer",
+            "Dauer → 00:00",
+            "Schnellwahl & Signalton",
+            "Küche, Pausen, Spiele"
+          ],
+          [
+            "Countdown",
+            "Ziel → 00:00",
+            "Titel & Fortschrittsbalken",
+            "Vorträge, Prüfungen"
+          ]
+        ]
+      },
+      "useCases": {
+        "title": "Typische Einsatzbereiche",
+        "items": [
+          {
+            "category": "Sport & Fitness",
+            "tip": "Messen Sie Satzpausen oder Kilometerzeiten per Runden-Taste."
+          },
+          {
+            "category": "Studium & Prüfungen",
+            "tip": "Stoppen Sie Probeaufgaben ohne Ablenkung durch Smartphone-Nachrichten."
+          },
+          {
+            "category": "Küche & Kaffee",
+            "tip": "Screen Wake Lock hält das Display während des Kochens aktiv."
+          },
+          {
+            "category": "Vorträge & Unterricht",
+            "tip": "Projizieren Sie die Zeit groß an die Wand und exportieren Sie Zeiten per CSV."
+          }
+        ]
+      },
+      "faqTitle": "Häufige Fragen zur Online-Stoppuhr",
+      "faqs": [
+        {
+          "question": "Ist die Nutzung komplett kostenlos?",
+          "answer": "Ja, alle Funktionen sind gratis und ohne Registrierung nutzbar."
+        },
+        {
+          "question": "Bleiben Zeiten beim Neuladen erhalten?",
+          "answer": "Ja, der aktuelle Stand und alle Runden werden lokal im Browser gespeichert."
+        },
+        {
+          "question": "Schaltet sich der Handy-Bildschirm aus?",
+          "answer": "Während die Uhr läuft, hält die Screen Wake Lock API unterstützte Displays wach."
+        },
+        {
+          "question": "Welche Tastenkürzel gibt es?",
+          "answer": "Leertaste für Start/Pause, L für Runde, R für Zurücksetzen und F für Vollbild."
+        },
+        {
+          "question": "Wie exportiere ich Runden?",
+          "answer": "Über «Runden kopieren» oder «CSV exportieren» direkt unter der Tabelle."
+        }
+      ]
+    },
+    "big": {
+      "navLabel": "Groß",
+      "breadcrumbLabel": "Große Stoppuhr",
+      "seoTitle": "Große Online-Stoppuhr im Vollbild | thecronometro.net",
+      "seoDescription": "Große Online-Stoppuhr mit riesigen Ziffern im Vollbildmodus für Fitnessstudios, Klassenräume und Projektoren.",
+      "h1": "Große Online-Stoppuhr",
+      "ogSubtitle": "Riesige Ziffern · Vollbild · Hoher Kontrast",
+      "appName": "Große Stoppuhr — thecronometro.net",
+      "featureList": [
+        "Extra große kontrastreiche Ziffern",
+        "Ein-Klick-Vollbild (Taste F)",
+        "Tabellarische Zahlen ohne Zittern",
+        "Dunkel- und Hellmodus"
+      ],
+      "directAnswerTitle": "Wofür eignet sich die große Stoppuhr?",
+      "directAnswer": "Sie zeigt die Zeit in besonders großen, kontrastreichen Ziffern für Klassenräume, Sporthallen und Präsentationen an und verhindert das Abdunkeln des Bildschirms.",
+      "howTo": {
+        "title": "Großanzeige einrichten",
+        "description": "In drei Schritten optimal sichtbar projizieren.",
+        "steps": [
+          {
+            "name": "Vollbild starten",
+            "text": "Drücken Sie F oder klicken Sie auf Vollbild."
+          },
+          {
+            "name": "Kontrast wählen",
+            "text": "Dunkelmodus für dunkle Räume, Hellmodus bei Tageslicht."
+          },
+          {
+            "name": "Per Tastatur steuern",
+            "text": "Leertaste und L funktionieren auch aus der Distanz."
+          }
+        ]
+      },
+      "qaBlocks": [
+        {
+          "question": "Warum wackeln die Zahlen nicht?",
+          "directAnswer": "Tabellarische Ziffern geben jeder Zahl dieselbe Breite, sodass Hundertstel ruhig lesbar bleiben."
+        },
+        {
+          "question": "Bleibt das Display wach?",
+          "directAnswer": "Ja, dank Screen Wake Lock API während des Laufs."
+        },
+        {
+          "question": "Skaliert es auf 4K-Monitoren?",
+          "directAnswer": "Ja, von 360px-Smartphones bis zu großen Beamern."
+        }
+      ],
+      "comparison": {
+        "title": "Vergleich der Zeit-Werkzeuge",
+        "headers": [
+          "Werkzeug",
+          "Richtung",
+          "Kernfunktion",
+          "Ideal für"
+        ],
+        "rows": [
+          [
+            "Online-Stoppuhr",
+            "00:00 → vorwärts",
+            "Rundenzeiten & Hundertstel",
+            "Sport, Labor, Tests"
+          ],
+          [
+            "Online-Timer",
+            "Dauer → 00:00",
+            "Schnellwahl & Signalton",
+            "Küche, Pausen, Spiele"
+          ],
+          [
+            "Countdown",
+            "Ziel → 00:00",
+            "Titel & Fortschrittsbalken",
+            "Vorträge, Prüfungen"
+          ]
+        ]
+      },
+      "useCases": {
+        "title": "Typische Einsatzbereiche",
+        "items": [
+          {
+            "category": "Sport & Fitness",
+            "tip": "Messen Sie Satzpausen oder Kilometerzeiten per Runden-Taste."
+          },
+          {
+            "category": "Studium & Prüfungen",
+            "tip": "Stoppen Sie Probeaufgaben ohne Ablenkung durch Smartphone-Nachrichten."
+          },
+          {
+            "category": "Küche & Kaffee",
+            "tip": "Screen Wake Lock hält das Display während des Kochens aktiv."
+          }
+        ]
+      },
+      "faqTitle": "Fragen zur großen Stoppuhr",
+      "faqs": [
+        {
+          "question": "Ist die Nutzung komplett kostenlos?",
+          "answer": "Ja, alle Funktionen sind gratis und ohne Registrierung nutzbar."
+        },
+        {
+          "question": "Bleiben Zeiten beim Neuladen erhalten?",
+          "answer": "Ja, der aktuelle Stand und alle Runden werden lokal im Browser gespeichert."
+        },
+        {
+          "question": "Schaltet sich der Handy-Bildschirm aus?",
+          "answer": "Während die Uhr läuft, hält die Screen Wake Lock API unterstützte Displays wach."
+        },
+        {
+          "question": "Welche Tastenkürzel gibt es?",
+          "answer": "Leertaste für Start/Pause, L für Runde, R für Zurücksetzen und F für Vollbild."
+        },
+        {
+          "question": "Wie exportiere ich Runden?",
+          "answer": "Über «Runden kopieren» oder «CSV exportieren» direkt unter der Tabelle."
+        }
+      ]
+    },
+    "digital": {
+      "navLabel": "Digital",
+      "breadcrumbLabel": "Digitale Stoppuhr",
+      "seoTitle": "Digitale Online-Stoppuhr mit Hundertstel | thecronometro.net",
+      "seoDescription": "Präzise digitale Online-Stoppuhr mit Hundertstelsekunden, automatischer Rundenanalyse (Beste, Langsamste, Schnitt) und CSV-Export.",
+      "h1": "Digitale Online-Stoppuhr",
+      "ogSubtitle": "0,01 s Auflösung · Rundenstatistik · CSV-Export",
+      "appName": "Digitale Stoppuhr — thecronometro.net",
+      "featureList": [
+        "Klare HH:MM:SS.cc Digitalanzeige",
+        "Automatische Best- und Schnittzeit",
+        "Monotone Browser-Uhr",
+        "CSV-Export"
+      ],
+      "directAnswerTitle": "Was bietet eine digitale Online-Stoppuhr?",
+      "directAnswer": "Sie stellt Stunden, Minuten, Sekunden und Hundertstel eindeutig dar und berechnet automatisch Zwischenzeit, Gesamtzeit, Durchschnitt sowie schnellste und langsamste Runde.",
+      "howTo": {
+        "title": "Digital messen und auswerten",
+        "description": "Erfassen Sie konstante Intervalle.",
+        "steps": [
+          {
+            "name": "Messung starten",
+            "text": "Starten Sie die digitale Anzeige."
+          },
+          {
+            "name": "Zwischenzeiten setzen",
+            "text": "Mit L jede Etappe erfassen."
+          },
+          {
+            "name": "Statistik prüfen",
+            "text": "Beste, langsamste und mittlere Zeit direkt ablesen."
+          }
+        ]
+      },
+      "qaBlocks": [
+        {
+          "question": "Wie genau misst die digitale Stoppuhr?",
+          "directAnswer": "performance.now() liefert submillisekundengenaue Differenzen, aktualisiert mit der Bildwiederholrate."
+        },
+        {
+          "question": "Unterschied Zwischenzeit vs. Gesamtzeit?",
+          "directAnswer": "Die Zwischenzeit zeigt nur die aktuelle Runde, die Gesamtzeit alles seit dem Start."
+        },
+        {
+          "question": "Für Labor oder QA nutzbar?",
+          "directAnswer": "Ja, inklusive sofortigem CSV-Download."
+        }
+      ],
+      "comparison": {
+        "title": "Vergleich der Zeit-Werkzeuge",
+        "headers": [
+          "Werkzeug",
+          "Richtung",
+          "Kernfunktion",
+          "Ideal für"
+        ],
+        "rows": [
+          [
+            "Online-Stoppuhr",
+            "00:00 → vorwärts",
+            "Rundenzeiten & Hundertstel",
+            "Sport, Labor, Tests"
+          ],
+          [
+            "Online-Timer",
+            "Dauer → 00:00",
+            "Schnellwahl & Signalton",
+            "Küche, Pausen, Spiele"
+          ],
+          [
+            "Countdown",
+            "Ziel → 00:00",
+            "Titel & Fortschrittsbalken",
+            "Vorträge, Prüfungen"
+          ]
+        ]
+      },
+      "useCases": {
+        "title": "Typische Einsatzbereiche",
+        "items": [
+          {
+            "category": "Sport & Fitness",
+            "tip": "Messen Sie Satzpausen oder Kilometerzeiten per Runden-Taste."
+          },
+          {
+            "category": "Studium & Prüfungen",
+            "tip": "Stoppen Sie Probeaufgaben ohne Ablenkung durch Smartphone-Nachrichten."
+          },
+          {
+            "category": "Küche & Kaffee",
+            "tip": "Screen Wake Lock hält das Display während des Kochens aktiv."
+          }
+        ]
+      },
+      "faqTitle": "Fragen zur digitalen Stoppuhr",
+      "faqs": [
+        {
+          "question": "Ist die Nutzung komplett kostenlos?",
+          "answer": "Ja, alle Funktionen sind gratis und ohne Registrierung nutzbar."
+        },
+        {
+          "question": "Bleiben Zeiten beim Neuladen erhalten?",
+          "answer": "Ja, der aktuelle Stand und alle Runden werden lokal im Browser gespeichert."
+        },
+        {
+          "question": "Schaltet sich der Handy-Bildschirm aus?",
+          "answer": "Während die Uhr läuft, hält die Screen Wake Lock API unterstützte Displays wach."
+        },
+        {
+          "question": "Welche Tastenkürzel gibt es?",
+          "answer": "Leertaste für Start/Pause, L für Runde, R für Zurücksetzen und F für Vollbild."
+        },
+        {
+          "question": "Wie exportiere ich Runden?",
+          "answer": "Über «Runden kopieren» oder «CSV exportieren» direkt unter der Tabelle."
+        }
+      ]
+    },
+    "timer": {
+      "navLabel": "Timer",
+      "breadcrumbLabel": "Online-Timer",
+      "seoTitle": "Online-Timer Kostenlos mit Alarm | thecronometro.net",
+      "seoDescription": "Kostenloser Online-Timer mit Signalton, Schnellwahl (5, 10, 25, 45, 60 Min.), eigener Zeiteingabe und Restzeit im Browser-Tab.",
+      "h1": "Online-Timer mit Alarm",
+      "ogSubtitle": "Schnellwahl · Eigene Zeit · Web-Audio-Alarm",
+      "appName": "Online-Timer — thecronometro.net",
+      "featureList": [
+        "Schnellwahl 5, 10, 25, 45, 60 Minuten",
+        "Freie Eingabe Std/Min/Sek",
+        "Web-Audio-Alarm ohne Audiodateien",
+        "Live-Anzeige im Tab-Titel"
+      ],
+      "directAnswerTitle": "Was ist ein Online-Timer?",
+      "directAnswer": "Ein Online-Timer zählt eine festgelegte Dauer rückwärts bis null und meldet sich per Ton und visueller Meldung — ideal für Küche, Pausen und Zeitboxing.",
+      "howTo": {
+        "title": "Timer schnell einstellen",
+        "description": "In Sekunden startklar.",
+        "steps": [
+          {
+            "name": "Dauer wählen",
+            "text": "Wählen Sie einen Preset oder geben Sie Std/Min/Sek ein."
+          },
+          {
+            "name": "Ton prüfen",
+            "text": "Lassen Sie den Ton für den Endalarm aktiv."
+          },
+          {
+            "name": "Starten",
+            "text": "Die Restzeit bleibt auch beim Tabwechsel im Titel sichtbar."
+          }
+        ]
+      },
+      "qaBlocks": [
+        {
+          "question": "Wie ertönt der Alarm ohne Downloads?",
+          "directAnswer": "Die Web Audio API erzeugt den Signalton direkt im Browser — auch offline."
+        },
+        {
+          "question": "Sehe ich die Restzeit in anderen Tabs?",
+          "directAnswer": "Ja, der Dokumenttitel wird laufend aktualisiert."
+        },
+        {
+          "question": "Läuft er im Hintergrund genau?",
+          "directAnswer": "Ja, die Zielzeit wird gegen die Systemuhr geprüft."
+        }
+      ],
+      "comparison": {
+        "title": "Vergleich der Zeit-Werkzeuge",
+        "headers": [
+          "Werkzeug",
+          "Richtung",
+          "Kernfunktion",
+          "Ideal für"
+        ],
+        "rows": [
+          [
+            "Online-Stoppuhr",
+            "00:00 → vorwärts",
+            "Rundenzeiten & Hundertstel",
+            "Sport, Labor, Tests"
+          ],
+          [
+            "Online-Timer",
+            "Dauer → 00:00",
+            "Schnellwahl & Signalton",
+            "Küche, Pausen, Spiele"
+          ],
+          [
+            "Countdown",
+            "Ziel → 00:00",
+            "Titel & Fortschrittsbalken",
+            "Vorträge, Prüfungen"
+          ]
+        ]
+      },
+      "useCases": {
+        "title": "Typische Einsatzbereiche",
+        "items": [
+          {
+            "category": "Sport & Fitness",
+            "tip": "Messen Sie Satzpausen oder Kilometerzeiten per Runden-Taste."
+          },
+          {
+            "category": "Studium & Prüfungen",
+            "tip": "Stoppen Sie Probeaufgaben ohne Ablenkung durch Smartphone-Nachrichten."
+          },
+          {
+            "category": "Küche & Kaffee",
+            "tip": "Screen Wake Lock hält das Display während des Kochens aktiv."
+          },
+          {
+            "category": "Vorträge & Unterricht",
+            "tip": "Projizieren Sie die Zeit groß an die Wand und exportieren Sie Zeiten per CSV."
+          }
+        ]
+      },
+      "faqTitle": "Fragen zum Online-Timer",
+      "faqs": [
+        {
+          "question": "Wie lang darf der Timer maximal sein?",
+          "answer": "Bis zu 99 Stunden, 59 Minuten und 59 Sekunden."
+        },
+        {
+          "question": "Klingelt er im Ruhezustand des PCs?",
+          "answer": "Nein, Browser können keinen schlafenden Rechner wecken."
+        },
+        {
+          "question": "Wie stoppe ich den Alarm?",
+          "answer": "Klicken Sie auf «Alarm stoppen» oder Zurücksetzen."
+        },
+        {
+          "question": "Kann ich pausieren?",
+          "answer": "Ja, jederzeit pausieren und fortsetzen."
+        },
+        {
+          "question": "Funktioniert es am Smartphone?",
+          "answer": "Ja, achten Sie nur darauf, dass der Stummschalter aus ist."
+        }
+      ]
+    },
+    "countdown": {
+      "navLabel": "Countdown",
+      "breadcrumbLabel": "Countdown-Timer",
+      "seoTitle": "Countdown Online Kostenlos mit Titel | thecronometro.net",
+      "seoDescription": "Anpassbarer Online-Countdown mit Aktivitätstitel, Fortschrittsbalken, Vollbild und Alarm. Ideal für Vorträge, Unterricht und Streams.",
+      "h1": "Online-Countdown-Timer",
+      "ogSubtitle": "Eigener Titel · Fortschrittsbalken · Alarm",
+      "appName": "Countdown-Timer — thecronometro.net",
+      "featureList": [
+        "Editierbarer Titel über der Uhr",
+        "Fortschrittsbalken in Echtzeit",
+        "Vollbild ohne Störungen",
+        "Offline-fähig"
+      ],
+      "directAnswerTitle": "Wann lohnt sich der Countdown-Timer?",
+      "directAnswer": "Er visualisiert die verbleibende Zeit bis zu einem Zielzeitpunkt mit sichtbarem Titel und Fortschrittsbalken — perfekt für Bühnen, Workshops, Prüfungen und Livestreams.",
+      "howTo": {
+        "title": "Countdown einrichten",
+        "description": "Klar lesbar für Publikum und Teams.",
+        "steps": [
+          {
+            "name": "Titel eintragen",
+            "text": "Geben Sie z. B. «Kaffeepause» oder «Fragerunde» ein."
+          },
+          {
+            "name": "Zeit festlegen",
+            "text": "Preset wählen oder eigene Dauer eingeben."
+          },
+          {
+            "name": "Vollbild nutzen",
+            "text": "Ohne Ablenkung auf Beamer oder Stream zeigen."
+          }
+        ]
+      },
+      "qaBlocks": [
+        {
+          "question": "Unterschied zum normalen Timer?",
+          "directAnswer": "Der Countdown hebt Titel und Fortschrittsbalken für geteilte Bildschirme hervor."
+        },
+        {
+          "question": "Für OBS oder Videokonferenzen geeignet?",
+          "directAnswer": "Ja, das ruhige dunkle Design lässt sich sauber einbinden."
+        },
+        {
+          "question": "Bleibt der Balken synchron?",
+          "directAnswer": "Ja, berechnet gegen die Systemzeit."
+        }
+      ],
+      "comparison": {
+        "title": "Vergleich der Zeit-Werkzeuge",
+        "headers": [
+          "Werkzeug",
+          "Richtung",
+          "Kernfunktion",
+          "Ideal für"
+        ],
+        "rows": [
+          [
+            "Online-Stoppuhr",
+            "00:00 → vorwärts",
+            "Rundenzeiten & Hundertstel",
+            "Sport, Labor, Tests"
+          ],
+          [
+            "Online-Timer",
+            "Dauer → 00:00",
+            "Schnellwahl & Signalton",
+            "Küche, Pausen, Spiele"
+          ],
+          [
+            "Countdown",
+            "Ziel → 00:00",
+            "Titel & Fortschrittsbalken",
+            "Vorträge, Prüfungen"
+          ]
+        ]
+      },
+      "useCases": {
+        "title": "Typische Einsatzbereiche",
+        "items": [
+          {
+            "category": "Sport & Fitness",
+            "tip": "Messen Sie Satzpausen oder Kilometerzeiten per Runden-Taste."
+          },
+          {
+            "category": "Studium & Prüfungen",
+            "tip": "Stoppen Sie Probeaufgaben ohne Ablenkung durch Smartphone-Nachrichten."
+          },
+          {
+            "category": "Küche & Kaffee",
+            "tip": "Screen Wake Lock hält das Display während des Kochens aktiv."
+          }
+        ]
+      },
+      "faqTitle": "Fragen zum Countdown",
+      "faqs": [
+        {
+          "question": "Wie lang darf der Timer maximal sein?",
+          "answer": "Bis zu 99 Stunden, 59 Minuten und 59 Sekunden."
+        },
+        {
+          "question": "Klingelt er im Ruhezustand des PCs?",
+          "answer": "Nein, Browser können keinen schlafenden Rechner wecken."
+        },
+        {
+          "question": "Wie stoppe ich den Alarm?",
+          "answer": "Klicken Sie auf «Alarm stoppen» oder Zurücksetzen."
+        },
+        {
+          "question": "Kann ich pausieren?",
+          "answer": "Ja, jederzeit pausieren und fortsetzen."
+        },
+        {
+          "question": "Funktioniert es am Smartphone?",
+          "answer": "Ja, achten Sie nur darauf, dass der Stummschalter aus ist."
+        }
+      ]
+    },
+    "pomodoro": {
+      "navLabel": "Pomodoro",
+      "breadcrumbLabel": "Pomodoro-Timer",
+      "seoTitle": "Pomodoro-Timer Online 25/5 Kostenlos | thecronometro.net",
+      "seoDescription": "Kostenloser Online-Pomodoro-Timer mit 25 Min. Fokus, 5 Min. Pause und 15 Min. langer Pause nach 4 Zyklen.",
+      "h1": "Online-Pomodoro-Timer",
+      "ogSubtitle": "25 / 5 / 15 Zyklen · Tageszähler · Fokusmodus",
+      "appName": "Pomodoro-Timer — thecronometro.net",
+      "featureList": [
+        "25/5/15-Rhythmus integriert",
+        "4-Runden-Anzeige & Tageszähler",
+        "Optionaler Auto-Start der nächsten Phase",
+        "Sanfter Signalton"
+      ],
+      "directAnswerTitle": "Was ist ein Pomodoro-Timer?",
+      "directAnswer": "Ein Intervall-Timer nach der Pomodoro-Technik: 25 Minuten konzentrierte Arbeit wechseln sich mit 5 Minuten Pause ab; nach vier Runden folgt eine 15-minütige Erholungspause.",
+      "howTo": {
+        "title": "Pomodoro-Methode anwenden",
+        "description": "Fokussiert arbeiten in vier Schritten.",
+        "steps": [
+          {
+            "name": "Eine Aufgabe wählen",
+            "text": "Legen Sie ein klares Ziel für 25 Minuten fest."
+          },
+          {
+            "name": "Fokus starten",
+            "text": "Arbeiten Sie bis zum Signal ohne Unterbrechung."
+          },
+          {
+            "name": "5 Minuten pausieren",
+            "text": "Kurz aufstehen und Augen entspannen."
+          },
+          {
+            "name": "Nach 4 Zyklen lange Pause",
+            "text": "15 Minuten regenerieren vor der nächsten Runde."
+          }
+        ]
+      },
+      "qaBlocks": [
+        {
+          "question": "Wie funktioniert die 25/5/15-Regel?",
+          "directAnswer": "Vier Fokusblöcke à 25 Minuten mit 5-Minuten-Pausen führen zu einer 15-minütigen langen Pause."
+        },
+        {
+          "question": "Warum hilft das gegen Aufschieberitis?",
+          "directAnswer": "25 Minuten wirken überschaubar und senken die Einstiegshürde."
+        },
+        {
+          "question": "Gibt es längere Blöcke?",
+          "directAnswer": "Ja, im Lerntimer finden Sie auch 50/10 und 90/20."
+        }
+      ],
+      "comparison": {
+        "title": "Vergleich der Zeit-Werkzeuge",
+        "headers": [
+          "Werkzeug",
+          "Richtung",
+          "Kernfunktion",
+          "Ideal für"
+        ],
+        "rows": [
+          [
+            "Online-Stoppuhr",
+            "00:00 → vorwärts",
+            "Rundenzeiten & Hundertstel",
+            "Sport, Labor, Tests"
+          ],
+          [
+            "Online-Timer",
+            "Dauer → 00:00",
+            "Schnellwahl & Signalton",
+            "Küche, Pausen, Spiele"
+          ],
+          [
+            "Countdown",
+            "Ziel → 00:00",
+            "Titel & Fortschrittsbalken",
+            "Vorträge, Prüfungen"
+          ]
+        ]
+      },
+      "useCases": {
+        "title": "Typische Einsatzbereiche",
+        "items": [
+          {
+            "category": "Sport & Fitness",
+            "tip": "Messen Sie Satzpausen oder Kilometerzeiten per Runden-Taste."
+          },
+          {
+            "category": "Studium & Prüfungen",
+            "tip": "Stoppen Sie Probeaufgaben ohne Ablenkung durch Smartphone-Nachrichten."
+          },
+          {
+            "category": "Küche & Kaffee",
+            "tip": "Screen Wake Lock hält das Display während des Kochens aktiv."
+          }
+        ]
+      },
+      "faqTitle": "Fragen zum Pomodoro-Timer",
+      "faqs": [
+        {
+          "question": "Werden abgeschlossene Pomodoros gespeichert?",
+          "answer": "Ja, der Tageszähler bleibt lokal im Browser erhalten."
+        },
+        {
+          "question": "Kann die Pause automatisch starten?",
+          "answer": "Ja, aktivieren Sie die Checkbox unter den Tasten."
+        },
+        {
+          "question": "Was tun bei Störungen?",
+          "answer": "Pausieren oder den Zyklus neu beginnen."
+        },
+        {
+          "question": "Muss man die Pause machen?",
+          "answer": "Ja, sie verhindert Konzentrationsabfall."
+        },
+        {
+          "question": "Läuft Hintergrundmusik?",
+          "answer": "Nein, nur ein dezenter Signalton beim Phasenwechsel."
+        }
+      ]
+    },
+    "study": {
+      "navLabel": "Lernen",
+      "breadcrumbLabel": "Lerntimer",
+      "seoTitle": "Lerntimer Online (25/5, 50/10, 90/20) | thecronometro.net",
+      "seoDescription": "Kostenloser Lerntimer für Schule, Uni und Examen mit 25/5-, 50/10- und 90/20-Blöcken, Fach-Eingabe und Tagesminuten-Zähler.",
+      "h1": "Online-Lerntimer",
+      "ogSubtitle": "25/5 · 50/10 · 90/20 Blöcke · Lernminuten heute",
+      "appName": "Lerntimer — thecronometro.net",
+      "featureList": [
+        "Lernblöcke 25/5, 50/10, 90/20",
+        "Eingabefeld für Fach/Thema",
+        "Lokaler Zähler für heutige Lernminuten",
+        "Augenschonender Dunkelmodus"
+      ],
+      "directAnswerTitle": "Was bringt ein spezieller Lerntimer?",
+      "directAnswer": "Er kombiniert strukturierte Lernintervalle (25/5, 50/10, 90/20) mit einem Fach-Feld und einem lokalen Tageszähler Ihrer Netto-Lernzeit ohne Ablenkung durch soziale Medien.",
+      "howTo": {
+        "title": "Lerntag strukturieren",
+        "description": "Messbare Lerneinheiten ohne Handy-Ablenkung.",
+        "steps": [
+          {
+            "name": "Fach eintragen",
+            "text": "Notieren Sie Ihr aktuelles Lernziel."
+          },
+          {
+            "name": "Rhythmus wählen",
+            "text": "25/5, 50/10 oder 90/20 anklicken."
+          },
+          {
+            "name": "Minuten sammeln",
+            "text": "Jeder fertige Block wird automatisch heute addiert."
+          }
+        ]
+      },
+      "qaBlocks": [
+        {
+          "question": "25/5 oder 50/10 zum Lernen?",
+          "directAnswer": "25/5 erleichtert den Einstieg, 50/10 eignet sich für Klausuren und längere Texte."
+        },
+        {
+          "question": "Warum nicht die Handy-Uhr nutzen?",
+          "directAnswer": "Push-Mitteilungen am Smartphone unterbrechen sofort das Arbeitsgedächtnis."
+        },
+        {
+          "question": "Wo liegen meine Lernminuten?",
+          "directAnswer": "Ausschließlich lokal im Browser-Speicher."
+        }
+      ],
+      "comparison": {
+        "title": "Vergleich der Zeit-Werkzeuge",
+        "headers": [
+          "Werkzeug",
+          "Richtung",
+          "Kernfunktion",
+          "Ideal für"
+        ],
+        "rows": [
+          [
+            "Online-Stoppuhr",
+            "00:00 → vorwärts",
+            "Rundenzeiten & Hundertstel",
+            "Sport, Labor, Tests"
+          ],
+          [
+            "Online-Timer",
+            "Dauer → 00:00",
+            "Schnellwahl & Signalton",
+            "Küche, Pausen, Spiele"
+          ],
+          [
+            "Countdown",
+            "Ziel → 00:00",
+            "Titel & Fortschrittsbalken",
+            "Vorträge, Prüfungen"
+          ]
+        ]
+      },
+      "useCases": {
+        "title": "Typische Einsatzbereiche",
+        "items": [
+          {
+            "category": "Sport & Fitness",
+            "tip": "Messen Sie Satzpausen oder Kilometerzeiten per Runden-Taste."
+          },
+          {
+            "category": "Studium & Prüfungen",
+            "tip": "Stoppen Sie Probeaufgaben ohne Ablenkung durch Smartphone-Nachrichten."
+          },
+          {
+            "category": "Küche & Kaffee",
+            "tip": "Screen Wake Lock hält das Display während des Kochens aktiv."
+          }
+        ]
+      },
+      "faqTitle": "Fragen zum Lerntimer",
+      "faqs": [
+        {
+          "question": "Werden abgeschlossene Pomodoros gespeichert?",
+          "answer": "Ja, der Tageszähler bleibt lokal im Browser erhalten."
+        },
+        {
+          "question": "Kann die Pause automatisch starten?",
+          "answer": "Ja, aktivieren Sie die Checkbox unter den Tasten."
+        },
+        {
+          "question": "Was tun bei Störungen?",
+          "answer": "Pausieren oder den Zyklus neu beginnen."
+        },
+        {
+          "question": "Muss man die Pause machen?",
+          "answer": "Ja, sie verhindert Konzentrationsabfall."
+        },
+        {
+          "question": "Läuft Hintergrundmusik?",
+          "answer": "Nein, nur ein dezenter Signalton beim Phasenwechsel."
+        }
+      ]
+    }
+  },
+  "info": {
+    "about": {
+      "navLabel": "Über uns",
+      "breadcrumbLabel": "Über uns",
+      "seoTitle": "Über thecronometro.net",
+      "seoDescription": "Erfahren Sie mehr über die Präzision, den Datenschutz und die Technik hinter thecronometro.net.",
+      "h1": "Über thecronometro.net",
+      "lead": "Schnelle, genaue und ablenkungsfreie Zeit-Tools.",
+      "sections": [
+        {
+          "heading": "Technische Präzision",
+          "paragraphs": [
+            "Unsere Zeitmessung basiert auf performance.now() und requestAnimationFrame ohne Drift im Hintergrund.",
+            "Alle Einstellungen bleiben lokal auf Ihrem Gerät."
+          ]
+        }
+      ]
+    },
+    "contact": {
+      "navLabel": "Kontakt",
+      "breadcrumbLabel": "Kontakt",
+      "seoTitle": "Kontakt | thecronometro.net",
+      "seoDescription": "Kontaktieren Sie das Team von thecronometro.net.",
+      "h1": "Kontakt",
+      "lead": "Feedback oder Fehlerhinweis? Schreiben Sie uns.",
+      "sections": [
+        {
+          "heading": "Kontaktaufnahme",
+          "paragraphs": [
+            "Schreiben Sie an hola@thecronometro.net oder nutzen Sie das Formular."
+          ]
+        }
+      ]
+    },
+    "privacy": {
+      "navLabel": "Datenschutz",
+      "breadcrumbLabel": "Datenschutz",
+      "seoTitle": "Datenschutz | thecronometro.net",
+      "seoDescription": "Datenschutzhinweise von thecronometro.net: DSGVO-konform, ohne Tracking-Cookies.",
+      "h1": "Datenschutzerklärung",
+      "lead": "Datenschutz durch Technikgestaltung.",
+      "sections": [
+        {
+          "heading": "Lokale Speicherung",
+          "paragraphs": [
+            "Uhrstände, Runden und Designwahl werden nur im localStorage Ihres Browsers gespeichert."
+          ]
+        }
+      ]
+    },
+    "terms": {
+      "navLabel": "Nutzungsbedingungen",
+      "breadcrumbLabel": "Nutzungsbedingungen",
+      "seoTitle": "Nutzungsbedingungen | thecronometro.net",
+      "seoDescription": "Kostenlose Nutzungsbedingungen für thecronometro.net.",
+      "h1": "Nutzungsbedingungen",
+      "lead": "Kostenlose Nutzung für alle.",
+      "sections": [
+        {
+          "heading": "Haftungshinweis",
+          "paragraphs": [
+            "Für offizielle Wettkämpfe oder sicherheitskritische Systeme nutzen Sie bitte zertifizierte Hardware."
+          ]
+        }
+      ]
+    }
+  }
+}

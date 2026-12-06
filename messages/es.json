@@ -1,0 +1,1120 @@
+{
+  "site": {
+    "brand": "thecronometro.net",
+    "tagline": "Medición de tiempo exacta en tu navegador",
+    "homeBreadcrumb": "Inicio",
+    "skipToTool": "Ir al cronómetro",
+    "languageLabel": "Cambiar idioma",
+    "themeToLight": "Cambiar a tema claro",
+    "themeToDark": "Cambiar a tema oscuro",
+    "updatedLabel": "Última actualización",
+    "authorLine": "Redactado y revisado por el Equipo Editorial de thecronometro.net",
+    "aboutLinkText": "Conoce nuestra metodología y precisión",
+    "relatedToolsTitle": "Otras herramientas de tiempo gratuitas",
+    "relatedToolsSubtitle": "Elige el instrumento más adecuado para estudiar, entrenar o controlar presentaciones.",
+    "footerCopyright": "© 2026 thecronometro.net. Herramienta gratuita en línea.",
+    "footerNote": "Sin registro, sin cookies de rastreo y compatible sin conexión como PWA.",
+    "offlineBadge": "Modo sin conexión activo",
+    "installApp": "Instalar app",
+    "installIosTitle": "Instalar en iPhone o iPad",
+    "installIosStep1": "1. Pulsa el botón Compartir en la barra inferior de Safari.",
+    "installIosStep2": "2. Desliza hacia abajo y elige «Añadir a pantalla de inicio».",
+    "close": "Cerrar",
+    "notFoundTitle": "Página no encontrada (404)",
+    "notFoundDescription": "La dirección solicitada no existe o ha cambiado. Puedes volver al cronómetro online principal.",
+    "notFoundBackHome": "Volver al cronómetro online",
+    "menuLabel": "Abrir menú",
+    "allToolsLabel": "Todas las herramientas"
+  },
+  "tool": {
+    "statusReady": "Listo",
+    "statusRunning": "En marcha",
+    "statusPaused": "En pausa",
+    "statusFinished": "Finalizado",
+    "start": "Iniciar",
+    "pause": "Pausar",
+    "resume": "Reanudar",
+    "reset": "Reiniciar",
+    "lap": "Vuelta",
+    "fullscreen": "Pantalla completa",
+    "exitFullscreen": "Salir de pantalla completa",
+    "soundOn": "Sonido activado",
+    "soundOff": "Sonido desactivado",
+    "copyLaps": "Copiar vueltas",
+    "copied": "Copiado",
+    "exportCsv": "Exportar CSV",
+    "clearLaps": "Borrar vueltas",
+    "lapColIndex": "#",
+    "lapColSplit": "Parcial",
+    "lapColTotal": "Total",
+    "lapBest": "Mejor",
+    "lapWorst": "Más lenta",
+    "lapsSummaryAvg": "Media",
+    "lapsEmpty": "Pulsa «Vuelta» o la tecla L mientras corre el cronómetro para registrar parciales.",
+    "shortcutsLabel": "Atajos de teclado",
+    "shortcutSpace": "Espacio: iniciar / pausar",
+    "shortcutLap": "L: marcar vuelta",
+    "shortcutReset": "R: reiniciar",
+    "shortcutFullscreen": "F: pantalla completa",
+    "presetsLabel": "Ajustes rápidos",
+    "customDurationLabel": "Tiempo personalizado",
+    "applyDuration": "Aplicar",
+    "hoursShort": "h",
+    "minutesShort": "min",
+    "secondsShort": "s",
+    "eventLabelPlaceholder": "Etiqueta opcional (ej. Examen, Horno, Ponencia)",
+    "alarmFinished": "¡Tiempo completado!",
+    "dismissAlarm": "Detener aviso",
+    "pomodoroFocus": "Enfoque",
+    "pomodoroShortBreak": "Descanso corto",
+    "pomodoroLongBreak": "Descanso largo",
+    "pomodoroSession": "Ciclo",
+    "pomodoroCompleted": "Pomodoros hoy",
+    "pomodoroAutoNext": "Inicio automático del siguiente bloque",
+    "pomodoroSkip": "Saltar fase",
+    "studyBlock25": "25/5 Clásico",
+    "studyBlock50": "50/10 Oposiciones",
+    "studyBlock90": "90/20 Profundo",
+    "studySubjectPlaceholder": "Asignatura o tema (ej. Derecho Civil, Inglés)",
+    "studyMinutesToday": "Minutos estudiados hoy",
+    "wakeLockActive": "Pantalla activa"
+  },
+  "contactForm": {
+    "nameLabel": "Nombre",
+    "namePlaceholder": "Tu nombre",
+    "emailLabel": "Correo electrónico",
+    "emailPlaceholder": "tu@correo.es",
+    "topicLabel": "Motivo de la consulta",
+    "topics": [
+      "Sugerencia de nueva función",
+      "Aviso de error técnico",
+      "Colaboración o prensa",
+      "Privacidad y datos"
+    ],
+    "messageLabel": "Mensaje",
+    "messagePlaceholder": "Cuéntanos cómo podemos mejorar el cronómetro o en qué dispositivo has encontrado un problema.",
+    "submitLabel": "Abrir mensaje en mi correo",
+    "copyEmailLabel": "Copiar correo de contacto",
+    "emailCopied": "Correo copiado",
+    "directEmail": "hola@thecronometro.net",
+    "successTitle": "Cliente de correo preparado",
+    "successBody": "Se ha generado el borrador con tus datos para enviarlo a hola@thecronometro.net. También puedes copiar la dirección directamente.",
+    "errorMissing": "Por favor, completa tu nombre y el mensaje antes de continuar."
+  },
+  "navLinks": [
+    {
+      "pageId": "home",
+      "label": "Cronómetro"
+    },
+    {
+      "pageId": "timer",
+      "label": "Temporizador"
+    },
+    {
+      "pageId": "pomodoro",
+      "label": "Pomodoro"
+    },
+    {
+      "pageId": "study",
+      "label": "Estudio"
+    },
+    {
+      "pageId": "big",
+      "label": "Grande"
+    }
+  ],
+  "footerToolLinks": [
+    "home",
+    "timer",
+    "pomodoro",
+    "study",
+    "big",
+    "digital",
+    "countdown"
+  ],
+  "footerInfoLinks": [
+    "about",
+    "contact",
+    "privacy",
+    "terms"
+  ],
+  "tools": {
+    "home": {
+      "navLabel": "Cronómetro",
+      "breadcrumbLabel": "Cronómetro online",
+      "seoTitle": "Cronómetro Online Gratis y Preciso | thecronometro.net",
+      "seoDescription": "Cronómetro online gratis con centésimas, vueltas parciales, pantalla completa y atajos de teclado. Funciona sin conexión en ordenador y móvil.",
+      "h1": "Cronómetro online gratis",
+      "ogSubtitle": "Precisión de centésimas · Vueltas · Modo pantalla completa",
+      "appName": "Cronómetro Online thecronometro.net",
+      "featureList": [
+        "Medición con centésimas de segundo mediante performance.now()",
+        "Registro ilimitado de vueltas con parcial y tiempo total",
+        "Resaltado automático de mejor y peor vuelta",
+        "Atajos de teclado y modo pantalla completa",
+        "Persistencia local tras recargar y funcionamiento offline"
+      ],
+      "directAnswerTitle": "¿Qué es este cronómetro online?",
+      "directAnswer": "Un cronómetro online es un reloj digital gratuito que mide el tiempo transcurrido desde cero con precisión de centésimas de segundo directamente en tu navegador. Permite iniciar, pausar, reanudar y registrar vueltas parciales al instante en ordenador o móvil, sin descargas ni pérdida de datos si cambias de pestaña.",
+      "howTo": {
+        "title": "Cómo usar el cronómetro online paso a paso",
+        "description": "Guía rápida para medir tiempos, registrar parciales y exportar tus marcas.",
+        "steps": [
+          {
+            "name": "Pulsa Iniciar o la barra espaciadora",
+            "text": "Haz clic en «Iniciar» o presiona Espacio en el ordenador para comenzar a contar al instante."
+          },
+          {
+            "name": "Registra vueltas parciales",
+            "text": "Pulsa «Vuelta» o la tecla L para guardar cada tramo sin detener la cuenta principal."
+          },
+          {
+            "name": "Pausa, reanuda o amplía a pantalla completa",
+            "text": "Usa «Pausar» para congelar la marca o activa la pantalla completa (tecla F) para verlo a distancia."
+          },
+          {
+            "name": "Copia o exporta tus resultados",
+            "text": "Descarga tus tiempos en formato CSV o cópialos al portapapeles para pegarlos en una hoja de cálculo."
+          }
+        ]
+      },
+      "qaBlocks": [
+        {
+          "question": "¿Cómo funciona un cronómetro online sin retrasos?",
+          "directAnswer": "En lugar de sumar milisegundos con temporizadores imprecisos que se congelan en segundo plano, este cronómetro compara la marca temporal de alta resolución del sistema (performance.now) en cada fotograma. Aunque minimices el navegador o cambies de pestaña, el tiempo mostrado sigue siendo exacto.",
+          "detail": "Además, guardamos el instante de inicio en el almacenamiento local del navegador para que la medición continúe intacta incluso si recargas la página por accidente."
+        },
+        {
+          "question": "¿Cuál es la diferencia entre cronómetro y temporizador?",
+          "directAnswer": "Un cronómetro cuenta el tiempo hacia adelante partiendo de 00:00:00.00 para saber cuánto dura una actividad. En cambio, un temporizador parte de una duración fijada de antemano y resta segundos hasta llegar a cero, momento en el que emite una alarma sonora.",
+          "detail": "Usa el cronómetro para carreras, series deportivas o control de tareas abiertas, y el temporizador cuando necesites un límite cerrado."
+        },
+        {
+          "question": "¿Funciona el cronómetro virtual si me quedo sin internet?",
+          "directAnswer": "Sí. Una vez cargada la página, todo el cálculo del cronómetro en línea se ejecuta localmente en tu dispositivo sin depender del servidor. Si lo instalas como aplicación web progresiva (PWA), podrás abrirlo desde tu móvil o escritorio incluso en modo avión.",
+          "detail": "Tus vueltas y el estado en curso permanecen en tu dispositivo y nunca se envían a servidores externos."
+        }
+      ],
+      "comparison": {
+        "title": "Comparativa: cronómetro vs. temporizador vs. cuenta regresiva",
+        "headers": [
+          "Herramienta",
+          "Dirección",
+          "Función clave",
+          "Uso recomendado"
+        ],
+        "rows": [
+          [
+            "Cronómetro online",
+            "00:00 → adelante",
+            "Vueltas parciales y centésimas",
+            "Deporte, laboratorio, pruebas de tiempo"
+          ],
+          [
+            "Temporizador",
+            "Duración → 00:00",
+            "Alarma sonora y ajustes rápidos",
+            "Cocina, descansos, juegos de mesa"
+          ],
+          [
+            "Cuenta regresiva",
+            "Objetivo → 00:00",
+            "Etiqueta personalizada y progreso",
+            "Presentaciones, exámenes, dinámicas"
+          ]
+        ]
+      },
+      "useCases": {
+        "title": "Usos habituales del cronómetro online",
+        "items": [
+          {
+            "category": "Deporte y gimnasio",
+            "tip": "Mide descansos entre series o tiempos por kilómetro usando el botón de vuelta para comparar cada parcial."
+          },
+          {
+            "category": "Estudio y oposiciones",
+            "tip": "Controla cuánto tardas en resolver un test completo o un supuesto práctico sin mirar el reloj de pared."
+          },
+          {
+            "category": "Cocina y repostería",
+            "tip": "Vigila infusiones, fermentaciones o tiempos de cocción con pantalla siempre activa para que el móvil no se bloquee."
+          },
+          {
+            "category": "Presentaciones y clases",
+            "tip": "Proyecta el cronómetro en el aula o sala de reuniones y exporta los tiempos de cada turno en CSV."
+          }
+        ]
+      },
+      "faqTitle": "Preguntas frecuentes sobre el cronómetro online",
+      "faqs": [
+        {
+          "question": "¿El cronómetro online es totalmente gratuito?",
+          "answer": "Sí, todas las funciones del cronómetro, registro de vueltas, exportación CSV y pantalla completa son gratuitas y sin límites de uso ni cuentas."
+        },
+        {
+          "question": "¿Qué ocurre si cierro o recargo la pestaña por error?",
+          "answer": "El estado del cronómetro y todas tus vueltas se guardan automáticamente en tu navegador. Al volver a abrir la página, la marca continuará exactamente donde iba."
+        },
+        {
+          "question": "¿Se apaga la pantalla del móvil mientras está en marcha?",
+          "answer": "Mientras el cronómetro esté corriendo, activamos la API Screen Wake Lock en los navegadores compatibles para mantener la pantalla encendida."
+        },
+        {
+          "question": "¿Qué atajos de teclado puedo usar en el ordenador?",
+          "answer": "Pulsa Espacio para iniciar o pausar, la tecla L para marcar una vuelta, la tecla R para reiniciar y la tecla F para entrar o salir de pantalla completa."
+        },
+        {
+          "question": "¿Cómo puedo descargar mis tiempos de vuelta?",
+          "answer": "Debajo de la tabla de parciales dispones de los botones «Copiar vueltas» para pegarlo en texto y «Exportar CSV» para abrirlo en Excel o Google Sheets."
+        }
+      ]
+    },
+    "big": {
+      "navLabel": "Grande",
+      "breadcrumbLabel": "Cronómetro grande",
+      "seoTitle": "Cronómetro Online Grande Pantalla Completa | thecronometro.net",
+      "seoDescription": "Cronómetro online grande con números gigantes en pantalla completa. Ideal para proyectores, aulas, gimnasios y competiciones. Gratis y sin anuncios invasivos.",
+      "h1": "Cronómetro online grande",
+      "ogSubtitle": "Dígitos gigantes · Lectura a distancia · Pantalla completa",
+      "appName": "Cronómetro Grande thecronometro.net",
+      "featureList": [
+        "Tipografía gigante de alto contraste legible a varios metros",
+        "Modo pantalla completa con un solo clic o tecla F",
+        "Dígitos tabulares que no vibran al cambiar de número",
+        "Tema oscuro y claro adaptado a aulas y gimnasios"
+      ],
+      "directAnswerTitle": "¿Para qué sirve un cronómetro online grande?",
+      "directAnswer": "Un cronómetro online grande muestra el tiempo con dígitos de gran tamaño y alto contraste pensados para leerse desde el otro extremo de un aula, un gimnasio o un escenario. Con un clic activa la pantalla completa y evita que el monitor o móvil entre en reposo.",
+      "howTo": {
+        "title": "Cómo proyectar el cronómetro grande",
+        "description": "Prepara tu pantalla o proyector en segundos con máxima legibilidad.",
+        "steps": [
+          {
+            "name": "Activa la pantalla completa",
+            "text": "Haz clic en «Pantalla completa» o pulsa la tecla F para ocultar las barras del navegador."
+          },
+          {
+            "name": "Elige el tema adecuado para la sala",
+            "text": "Usa el modo oscuro en salas con poca luz y el claro si proyectas en espacios muy iluminados."
+          },
+          {
+            "name": "Controla el tiempo a distancia con el teclado",
+            "text": "Inicia y pausa con la barra espaciadora y registra parciales con la tecla L sin buscar botones con el ratón."
+          }
+        ]
+      },
+      "qaBlocks": [
+        {
+          "question": "¿Por qué no bailan los números en este cronómetro gigante?",
+          "directAnswer": "Utilizamos numerales tabulares (tabular-nums) con ancho fijo por dígito, de modo que el «1» y el «8» ocupan exactamente el mismo espacio horizontal. Así evitas el molesto temblor lateral al contar centésimas en pantallas grandes.",
+          "detail": "Esta estabilidad visual reduce la fatiga ocular cuando todo un grupo sigue la cuenta en un proyector."
+        },
+        {
+          "question": "¿Cómo evitar que la pantalla se apague durante una prueba larga?",
+          "directAnswer": "Cuando pulsas Iniciar, el cronómetro solicita al navegador el bloqueo de reposo mediante Screen Wake Lock API. Mientras la pestaña siga visible, ni la tablet ni el ordenador atenuarán la pantalla.",
+          "detail": "Al pausar o reiniciar el contador, el permiso se libera automáticamente para ahorrar batería."
+        },
+        {
+          "question": "¿Se adapta bien a televisores y pizarras digitales?",
+          "directAnswer": "Sí, la tipografía se escala dinámicamente mediante unidades proporcionales al ancho de ventana, aprovechando desde un móvil de 360 píxeles hasta una pantalla 4K de conferencia.",
+          "detail": "Los botones conservan un tamaño amplio para poder usarse también en pantallas táctiles de aula."
+        }
+      ],
+      "comparison": {
+        "title": "Cronómetro grande frente a otras vistas",
+        "headers": [
+          "Modo",
+          "Tamaño de dígitos",
+          "Vueltas en pantalla",
+          "Escenario ideal"
+        ],
+        "rows": [
+          [
+            "Cronómetro grande",
+            "Máximo (pantalla completa)",
+            "Compactas bajo los controles",
+            "Gimnasios, aulas, exámenes"
+          ],
+          [
+            "Cronómetro estándar",
+            "Equilibrado",
+            "Tabla completa visible",
+            "Uso diario y análisis de vueltas"
+          ],
+          [
+            "Cronómetro digital",
+            "Alta precisión técnica",
+            "Estadísticas de mejor/media",
+            "Pruebas técnicas y cronometraje"
+          ]
+        ]
+      },
+      "useCases": {
+        "title": "Dónde destaca el cronómetro gigante",
+        "items": [
+          {
+            "category": "Entrenamientos en grupo y CrossFit",
+            "tip": "Proyecta la pantalla en una televisión del box para que todo el grupo vea el tiempo sin preguntar."
+          },
+          {
+            "category": "Exámenes y simulacros en clase",
+            "tip": "Mantén la calma del alumnado mostrando cuánto tiempo lleva la prueba en un formato limpio."
+          },
+          {
+            "category": "Ensayos teatrales y rodajes",
+            "tip": "Mide escenas completas con lectura instantánea desde la mesa de control."
+          }
+        ]
+      },
+      "faqTitle": "Preguntas frecuentes sobre el cronómetro grande",
+      "faqs": [
+        {
+          "question": "¿Cómo salgo del modo pantalla completa?",
+          "answer": "Pulsa la tecla Esc, la tecla F o haz clic en el botón «Salir de pantalla completa» situado junto a los controles."
+        },
+        {
+          "question": "¿Puedo ver las vueltas mientras está en pantalla completa?",
+          "answer": "Sí, las marcas de vuelta aparecen justo debajo de los botones principales dentro de la propia vista ampliada."
+        },
+        {
+          "question": "¿Consume muchos recursos en ordenadores antiguos de aula?",
+          "answer": "No. La interfaz no carga librerías pesadas ni animaciones complejas; funciona fluida incluso en portátiles básicos o tablets antiguas."
+        },
+        {
+          "question": "¿Funciona en horizontal en el móvil?",
+          "answer": "Sí, al girar el teléfono a horizontal los dígitos se amplían automáticamente para aprovechar todo el ancho."
+        },
+        {
+          "question": "¿Puedo silenciar el sonido en un examen?",
+          "answer": "Por defecto el cronómetro no emite sonidos molestos y puedes comprobar el botón de silencio antes de empezar."
+        }
+      ]
+    },
+    "digital": {
+      "navLabel": "Digital",
+      "breadcrumbLabel": "Cronómetro digital",
+      "seoTitle": "Cronómetro Digital Online con Centésimas | thecronometro.net",
+      "seoDescription": "Cronómetro digital online exacto hasta las centésimas de segundo. Registra parciales, calcula la media por vuelta y exporta tus marcas gratis.",
+      "h1": "Cronómetro digital online",
+      "ogSubtitle": "Centésimas exactas · Estadísticas de vuelta · Exportación CSV",
+      "appName": "Cronómetro Digital thecronometro.net",
+      "featureList": [
+        "Lectura digital HH:MM:SS.cc con dígito fijo",
+        "Cálculo de vuelta más rápida, más lenta y media",
+        "Sincronización por reloj monotónico de navegador",
+        "Exportación directa a CSV y portapapeles"
+      ],
+      "directAnswerTitle": "¿Qué distingue a un cronómetro digital online?",
+      "directAnswer": "Un cronómetro digital online representa el tiempo en formato numérico exacto (horas, minutos, segundos y centésimas) sin agujas que interpretar. Incorpora análisis automático de vueltas —parcial, acumulado, media, mejor y peor marca— para cronometrar procesos técnicos, deporte o productividad.",
+      "howTo": {
+        "title": "Cómo sacar partido al cronómetro digital",
+        "description": "Registra parciales precisos y obtén métricas de rendimiento al instante.",
+        "steps": [
+          {
+            "name": "Arranca la medición digital",
+            "text": "Pulsa Iniciar para ver avanzar los segundos y centésimas en tiempo real a 60 fotogramas por segundo."
+          },
+          {
+            "name": "Captura cada segmento con Vuelta",
+            "text": "Cada pulsación calcula automáticamente la diferencia respecto al parcial anterior."
+          },
+          {
+            "name": "Revisa la mejor vuelta y la media",
+            "text": "La tabla destaca visualmente tu parcial más rápido y el más lento con etiquetas claras."
+          }
+        ]
+      },
+      "qaBlocks": [
+        {
+          "question": "¿Qué precisión tiene un cronómetro digital en el navegador?",
+          "directAnswer": "El motor interno usa performance.now(), una referencia monotónica de alta resolución independiente de los ajustes horarios del sistema. La pantalla muestra centésimas de segundo (0,01 s) sincronizadas con requestAnimationFrame.",
+          "detail": "Aunque la tasa de refresco de una pantalla estándar es de 60 Hz (aprox. 16,6 ms), la marca registrada al pulsar un botón se calcula con exactitud submilisegundo."
+        },
+        {
+          "question": "¿Qué diferencia hay entre tiempo parcial y tiempo total?",
+          "directAnswer": "El tiempo parcial (split) mide únicamente la duración de la vuelta actual desde la pulsación anterior. El tiempo total (acumulado) muestra el tiempo global transcurrido desde que pulsaste Iniciar por primera vez.",
+          "detail": "En pruebas de atletismo o natación, el parcial sirve para vigilar el ritmo constante y el total para confirmar la marca final."
+        },
+        {
+          "question": "¿Se puede usar como cronómetro de laboratorio o taller?",
+          "directAnswer": "Sí, resulta muy práctico para medir tiempos de reacción, ciclos de montaje, calibraciones o pruebas de rendimiento en software, especialmente gracias a la exportación CSV inmediata.",
+          "detail": "Para mediciones legales u oficiales de competición federada se requiere siempre hardware homologado con células fotoeléctricas."
+        }
+      ],
+      "comparison": {
+        "title": "Precisión y características por instrumento",
+        "headers": [
+          "Característica",
+          "Cronómetro digital",
+          "Temporizador",
+          "Pomodoro"
+        ],
+        "rows": [
+          [
+            "Resolución visual",
+            "Centésimas (0,01 s)",
+            "Segundos (1 s)",
+            "Segundos (1 s)"
+          ],
+          [
+            "Registro de vueltas",
+            "Sí, ilimitadas",
+            "No aplica",
+            "Contador de ciclos"
+          ],
+          [
+            "Exportación CSV",
+            "Incluida",
+            "No necesaria",
+            "Resumen diario local"
+          ],
+          [
+            "Aviso acústico final",
+            "Opcional en clics",
+            "Alarma al llegar a 0",
+            "Cambio de bloque"
+          ]
+        ]
+      },
+      "useCases": {
+        "title": "Aplicaciones del cronómetro digital",
+        "items": [
+          {
+            "category": "Atletismo y natación",
+            "tip": "Anota cada serie o largo con la tecla L y detecta en qué tramo empieza a caer el ritmo."
+          },
+          {
+            "category": "Control de procesos y QA",
+            "tip": "Mide tiempos de carga, flujos de trabajo o tiempos de ciclo en planta y descarga la tabla en CSV."
+          },
+          {
+            "category": "Speedcubing y retos mentales",
+            "tip": "Practica resoluciones rápidas usando Espacio para detener la marca al instante."
+          }
+        ]
+      },
+      "faqTitle": "Preguntas frecuentes sobre el cronómetro digital",
+      "faqs": [
+        {
+          "question": "¿Cómo se calcula la vuelta más rápida y la más lenta?",
+          "answer": "Cuando tienes dos o más vueltas registradas, comparamos el tiempo parcial de cada una y marcamos automáticamente la mínima como «Mejor» y la máxima como «Más lenta»."
+        },
+        {
+          "question": "¿Cuántas vueltas puedo guardar?",
+          "answer": "No hay un límite fijo de vueltas; puedes registrar decenas o cientos de parciales en una misma sesión y desplazarte por la lista sin ralentizaciones."
+        },
+        {
+          "question": "¿El reloj del ordenador afecta al cronómetro si cambia la hora?",
+          "answer": "Mientras la pestaña está abierta utilizamos un reloj monotónico que no retrocede ni salta si el sistema ajusta la hora por red."
+        },
+        {
+          "question": "¿Qué formato tiene el archivo CSV exportado?",
+          "answer": "Incluye columnas con el número de vuelta, duración parcial, tiempo acumulado y formato legible en milisegundos para analizarlo fácilmente."
+        },
+        {
+          "question": "¿Funciona en Linux, macOS, Windows, iOS y Android?",
+          "answer": "Sí, funciona en cualquier navegador moderno sin plugins ni extensiones."
+        }
+      ]
+    },
+    "timer": {
+      "navLabel": "Temporizador",
+      "breadcrumbLabel": "Temporizador online",
+      "seoTitle": "Temporizador Online Gratis con Alarma | thecronometro.net",
+      "seoDescription": "Temporizador online gratuito con alarma sonora, tiempos preestablecidos (5, 10, 25, 45, 60 min) y ajuste personalizado. Funciona en ordenador y móvil.",
+      "h1": "Temporizador online con alarma",
+      "ogSubtitle": "Ajustes rápidos · Entrada personalizada · Aviso sonoro integrado",
+      "appName": "Temporizador Online thecronometro.net",
+      "featureList": [
+        "Accesos rápidos de 5, 10, 25, 45 y 60 minutos",
+        "Configuración manual de horas, minutos y segundos",
+        "Alarma generada con Web Audio API sin descargar archivos",
+        "Actualización en vivo en el título de la pestaña"
+      ],
+      "directAnswerTitle": "¿Qué es un temporizador online?",
+      "directAnswer": "Un temporizador online es una herramienta gratuita de cuenta atrás que te avisa con una alarma cuando se agota el tiempo que has fijado. Incluye accesos rápidos de 5, 10, 25, 45 y 60 minutos, entrada manual de horas, minutos y segundos, y muestra el tiempo restante en la pestaña del navegador.",
+      "howTo": {
+        "title": "Cómo programar el temporizador online",
+        "description": "Configura tu cuenta atrás en dos toques y recibe el aviso al terminar.",
+        "steps": [
+          {
+            "name": "Elige un ajuste rápido o introduce tu tiempo",
+            "text": "Pulsa uno de los botones de minutos (5, 10, 25, 45 o 60) o escribe horas, minutos y segundos a medida."
+          },
+          {
+            "name": "Comprueba que el sonido está activo",
+            "text": "Asegúrate de tener el botón de sonido activado si quieres escuchar la señal acústica al llegar a cero."
+          },
+          {
+            "name": "Pulsa Iniciar y trabaja tranquilo",
+            "text": "Puedes cambiar de pestaña: el tiempo restante seguirá viéndose en el título de la ventana del navegador."
+          }
+        ]
+      },
+      "qaBlocks": [
+        {
+          "question": "¿Cómo suena la alarma si no descarga archivos de audio?",
+          "directAnswer": "La señal sonora se sintetiza directamente en tu dispositivo mediante la Web Audio API del navegador en el instante en que termina la cuenta. Esto evita descargas previas, reduce el consumo de datos y garantiza que el aviso funcione incluso sin conexión.",
+          "detail": "Si prefieres silencio absoluto en una biblioteca u oficina, desactiva el sonido con un clic y confía en el aviso visual."
+        },
+        {
+          "question": "¿Puedo ver cuánto tiempo queda sin volver a la pestaña?",
+          "directAnswer": "Sí. Mientras el temporizador está activo, actualizamos el título de la pestaña del navegador con los minutos y segundos restantes. Así puedes consultar el reloj de reojo mientras lees un documento o redactas un correo.",
+          "detail": "Al detenerse o reiniciarse, el título vuelve a su texto original automáticamente."
+        },
+        {
+          "question": "¿Qué precisión mantiene si dejo el navegador en segundo plano?",
+          "directAnswer": "Al pulsar Iniciar calculamos la hora exacta de finalización y la comparamos en cada comprobación con el reloj actual. Aunque el sistema reduzca la frecuencia de actualización en segundo plano, la alarma salta en el segundo exacto al volver o cumplirse el plazo.",
+          "detail": "También guardamos el vencimiento en localStorage por si recargas la página."
+        }
+      ],
+      "comparison": {
+        "title": "Cuándo elegir el temporizador frente a otras herramientas",
+        "headers": [
+          "Necesidad",
+          "Herramienta ideal",
+          "Motivo principal",
+          "Alternativa"
+        ],
+        "rows": [
+          [
+            "Cocinar o hacer descansos",
+            "Temporizador",
+            "Botones rápidos y alarma al 00:00",
+            "Cuenta regresiva"
+          ],
+          [
+            "Estudiar por bloques 25/5",
+            "Cronómetro Pomodoro",
+            "Alterna trabajo y pausa automáticamente",
+            "Cronómetro de estudio"
+          ],
+          [
+            "Medir una carrera",
+            "Cronómetro online",
+            "Cuenta desde cero con vueltas",
+            "Cronómetro digital"
+          ]
+        ]
+      },
+      "useCases": {
+        "title": "Ideas prácticas para el temporizador",
+        "items": [
+          {
+            "category": "Cocina diaria",
+            "tip": "Usa 10 min para pasta al dente o 25 min para horneados cortos con sonido claro desde la encimera."
+          },
+          {
+            "category": "Reuniones puntuales",
+            "tip": "Fija 15 o 25 minutos para reuniones diarias de equipo y evita que las llamadas se alarguen."
+          },
+          {
+            "category": "Descansos de pantalla (regla 20-20-20)",
+            "tip": "Programa bloques de 20 minutos para levantar la vista del ordenador y descansar los ojos."
+          },
+          {
+            "category": "Juegos y turnos",
+            "tip": "Limita cada turno a 1 o 3 minutos en partidas de mesa o debates rápidos."
+          }
+        ]
+      },
+      "faqTitle": "Preguntas frecuentes sobre el temporizador",
+      "faqs": [
+        {
+          "question": "¿Cuál es la duración máxima que puedo programar?",
+          "answer": "Puedes configurar hasta 99 horas, 59 minutos y 59 segundos desde los campos de entrada manual."
+        },
+        {
+          "question": "¿Sonará la alarma si el ordenador está en suspensión?",
+          "answer": "Ninguna página web puede despertar un ordenador suspendido; para avisos largos mantén el dispositivo encendido o evita que entre en reposo."
+        },
+        {
+          "question": "¿Se detiene la alarma sola o debo apagarla?",
+          "answer": "Emite una secuencia clara de tonos y muestra un botón visible de «Detener aviso» para silenciarla al instante."
+        },
+        {
+          "question": "¿Puedo pausar el temporizador y seguir después?",
+          "answer": "Sí, pulsa «Pausar» en cualquier momento para congelar el tiempo restante y «Reanudar» cuando quieras continuar."
+        },
+        {
+          "question": "¿Funciona en iPhone y Android sin instalar nada?",
+          "answer": "Sí, solo recuerda no activar el interruptor físico de silencio si deseas oír la alarma acústica en el móvil."
+        }
+      ]
+    },
+    "countdown": {
+      "navLabel": "Cuenta regresiva",
+      "breadcrumbLabel": "Cuenta regresiva",
+      "seoTitle": "Cuenta Regresiva Online Gratis con Etiqueta | thecronometro.net",
+      "seoDescription": "Cuenta regresiva online personalizable con nombre de actividad, barra de progreso visual y alarma al llegar a cero. Perfecta para charlas, clases y tareas.",
+      "h1": "Cuenta regresiva online",
+      "ogSubtitle": "Etiqueta personalizada · Progreso visual · Alarma integrada",
+      "appName": "Cuenta Regresiva thecronometro.net",
+      "featureList": [
+        "Campo de etiqueta visible para identificar la actividad",
+        "Barra de progreso proporcional al tiempo restante",
+        "Modos rápidos y personalización al segundo",
+        "Pantalla completa y alarma opcional"
+      ],
+      "directAnswerTitle": "¿Qué aporta una cuenta regresiva online?",
+      "directAnswer": "Una cuenta regresiva online muestra de forma visual cuánto tiempo falta hasta finalizar un plazo concreto. A diferencia de un cronómetro ascendente, ofrece una referencia clara con barra de progreso y etiqueta de evento para exámenes, ponencias, descansos de taller o actividades cronometradas.",
+      "howTo": {
+        "title": "Cómo lanzar una cuenta regresiva en segundos",
+        "description": "Personaliza el nombre del evento y proyecta el tiempo restante con claridad.",
+        "steps": [
+          {
+            "name": "Escribe una etiqueta opcional",
+            "text": "Añade el nombre de la prueba, descanso o turno para que quien mire la pantalla sepa qué se está midiendo."
+          },
+          {
+            "name": "Selecciona la duración",
+            "text": "Elige un preset rápido o ajusta horas, minutos y segundos manualmente."
+          },
+          {
+            "name": "Inicia y amplía si lo necesitas",
+            "text": "Pulsa Iniciar y, si estás ante un público, activa la pantalla completa para evitar distracciones."
+          }
+        ]
+      },
+      "qaBlocks": [
+        {
+          "question": "¿Qué diferencia hay entre temporizador y cuenta regresiva?",
+          "directAnswer": "En la práctica ambos descuentan tiempo desde una cifra inicial hasta cero. Solemos hablar de temporizador en usos domésticos o técnicos cortos, y de cuenta regresiva cuando queremos visualizar el progreso hacia un hito, como el cierre de un examen o el inicio de una charla.",
+          "detail": "Esta vista añade etiqueta editable y barra de avance visual para contextos compartidos."
+        },
+        {
+          "question": "¿Para qué sirve añadir una etiqueta a la cuenta atrás?",
+          "directAnswer": "En aulas, talleres o videoconferencias compartidas, una etiqueta como «Descanso café» o «Turno de preguntas» evita que los asistentes pregunten qué marca el reloj al incorporarse tarde.",
+          "detail": "La etiqueta se guarda localmente junto con la cuenta activa."
+        },
+        {
+          "question": "¿Puedo usar la cuenta regresiva en streaming o OBS?",
+          "directAnswer": "Sí, gracias al fondo oscuro limpio y al modo pantalla completa puedes capturar la ventana del navegador directamente como fuente en retransmisiones o presentaciones.",
+          "detail": "Al no mostrar barras molestas ni anuncios emergentes, la escena queda sobria y profesional."
+        }
+      ],
+      "comparison": {
+        "title": "Comparativa de modos de tiempo inverso",
+        "headers": [
+          "Vista",
+          "Orientación",
+          "Elemento extra",
+          "Ideal para"
+        ],
+        "rows": [
+          [
+            "Cuenta regresiva",
+            "Hacia 00:00",
+            "Etiqueta de evento y barra",
+            "Ponencias, clases, directos"
+          ],
+          [
+            "Temporizador",
+            "Hacia 00:00",
+            "Presets rápidos directos",
+            "Cocina y tareas cotidianas"
+          ],
+          [
+            "Pomodoro",
+            "Ciclos 25/5/15",
+            "Contador de sesiones",
+            "Trabajo enfocado y estudio"
+          ]
+        ]
+      },
+      "useCases": {
+        "title": "Ejemplos reales de cuenta regresiva",
+        "items": [
+          {
+            "category": "Congresos y pitch decks",
+            "tip": "Coloca un portátil frente al ponente en pantalla completa para que cierre su intervención a tiempo."
+          },
+          {
+            "category": "Dinámicas de clase y talleres",
+            "tip": "Asigna 10 minutos por ejercicio grupal con etiqueta visible en la pizarra digital."
+          },
+          {
+            "category": "Retransmisiones en directo",
+            "tip": "Usa «Empezamos pronto» durante los 5 minutos previos al inicio del directo."
+          }
+        ]
+      },
+      "faqTitle": "Preguntas frecuentes sobre la cuenta regresiva",
+      "faqs": [
+        {
+          "question": "¿Puedo editar el tiempo si aún no he empezado?",
+          "answer": "Sí, mientras esté en pausa o detenido puedes elegir otro ajuste rápido o cambiar las cifras manualmente."
+        },
+        {
+          "question": "¿Se mantiene el progreso si cambio de pestaña?",
+          "answer": "Sí, tanto la barra de progreso como los segundos restantes se recalculan al instante según el reloj del sistema."
+        },
+        {
+          "question": "¿Tiene publicidad emergente que tape los números?",
+          "answer": "No. No mostramos ventanas emergentes ni anuncios que interfieran con la lectura de la cuenta."
+        },
+        {
+          "question": "¿Puedo usarla sin sonido en una conferencia?",
+          "answer": "Sí, basta con desactivar el icono de altavoz para que al llegar a cero solo avise de forma visual."
+        },
+        {
+          "question": "¿Funciona offline después de abrirla una vez?",
+          "answer": "Sí, el servicio de caché PWA permite usar la cuenta regresiva aunque falle el wifi del evento."
+        }
+      ]
+    },
+    "pomodoro": {
+      "navLabel": "Pomodoro",
+      "breadcrumbLabel": "Cronómetro Pomodoro",
+      "seoTitle": "Cronómetro Pomodoro Online 25/5 Gratis | thecronometro.net",
+      "seoDescription": "Cronómetro Pomodoro online gratuito con ciclos automáticos de 25 min de enfoque, 5 min de descanso y pausa larga de 15 min. Mejora tu concentración sin distracciones.",
+      "h1": "Cronómetro Pomodoro online",
+      "ogSubtitle": "Ciclos 25 / 5 / 15 · Contador de sesiones · Cero distracciones",
+      "appName": "Cronómetro Pomodoro thecronometro.net",
+      "featureList": [
+        "Ciclos clásicos de 25 min de trabajo, 5 min de pausa y 15 min de descanso largo",
+        "Registro automático de los 4 bloques por ronda y total diario",
+        "Opción de transición automática entre fases",
+        "Aviso sonoro suave y título dinámico en la pestaña"
+      ],
+      "directAnswerTitle": "¿Qué es un cronómetro Pomodoro?",
+      "directAnswer": "Un cronómetro Pomodoro es un temporizador por intervalos diseñado para aplicar el método Pomodoro: alterna bloques de 25 minutos de concentración sin interrupciones con pausas cortas de 5 minutos, y añade un descanso largo de 15 minutos cada cuatro ciclos completados para mantener el rendimiento mental.",
+      "howTo": {
+        "title": "Cómo hacer el método Pomodoro paso a paso",
+        "description": "Aplica la técnica de Francesco Cirillo en cuatro pasos sencillos.",
+        "steps": [
+          {
+            "name": "Elige una única tarea concreta",
+            "text": "Define qué quieres avanzar durante los próximos 25 minutos y silencia notificaciones externas."
+          },
+          {
+            "name": "Inicia el primer bloque de enfoque",
+            "text": "Pulsa Iniciar en el modo Enfoque (25 min) y trabaja únicamente en esa tarea hasta oír la señal."
+          },
+          {
+            "name": "Toma el descanso corto de 5 minutos",
+            "text": "Cuando suene el aviso, levántate de la silla, bebe agua o estira la vista durante 5 minutos."
+          },
+          {
+            "name": "Repite 4 ciclos y haz la pausa larga",
+            "text": "Al completar el cuarto bloque, la herramienta activa el descanso largo de 15 minutos antes de reiniciar la ronda."
+          }
+        ]
+      },
+      "qaBlocks": [
+        {
+          "question": "¿Cómo funciona la regla 25/5/15 del método Pomodoro?",
+          "directAnswer": "La técnica divide el trabajo en intervalos fijos llamados pomodoros de 25 minutos seguidos de 5 minutos de pausa. Tras completar cuatro pomodoros seguidos (100 minutos de enfoque neto), realizas un descanso largo de 15 a 30 minutos para consolidar lo aprendido y evitar el agotamiento.",
+          "detail": "En nuestra herramienta puedes pasar automáticamente al descanso o saltarlo manualmente cuando termines una idea."
+        },
+        {
+          "question": "¿Por qué funciona mejor que estudiar varias horas del tirón?",
+          "directAnswer": "Saber que el esfuerzo dura solo 25 minutos reduce la resistencia mental a empezar (procrastinación), mientras que las pausas programadas obligan al cerebro a desconectar brevemente antes de que caiga la atención sostenida.",
+          "detail": "Registrar cuántos pomodoros completas al día también aporta una medida realista de tu ritmo de trabajo."
+        },
+        {
+          "question": "¿Puedo ajustar los minutos si prefiero sesiones de 50/10?",
+          "directAnswer": "Sí, si necesitas bloques más largos para programación o estudio de oposiciones, puedes usar los selectores rápidos o probar nuestro cronómetro específico para estudiar con bloques de 50 y 90 minutos.",
+          "detail": "Lo importante no es el número exacto, sino respetar la alternancia entre foco total y descanso sin pantallas."
+        }
+      ],
+      "comparison": {
+        "title": "Técnica Pomodoro frente a otras formas de estudiar",
+        "headers": [
+          "Método",
+          "Bloque trabajo",
+          "Descanso",
+          "Recomendado para"
+        ],
+        "rows": [
+          [
+            "Pomodoro clásico",
+            "25 min",
+            "5 min (15 min cada 4)",
+            "Tareas difíciles de arrancar, lectura, repaso"
+          ],
+          [
+            "Bloque 50/10",
+            "50 min",
+            "10 min",
+            "Oposiciones, redacción, ejercicios largos"
+          ],
+          [
+            "Ciclo ultradiano 90/20",
+            "90 min",
+            "20 min",
+            "Programación, diseño, investigación"
+          ]
+        ]
+      },
+      "useCases": {
+        "title": "Cuándo usar el cronómetro Pomodoro",
+        "items": [
+          {
+            "category": "Preparación de exámenes y apuntes",
+            "tip": "Dedica 2 pomodoros a resumir un tema y otros 2 a repasar tarjetas o tests de práctica."
+          },
+          {
+            "category": "Teletrabajo y correo acumulado",
+            "tip": "Asigna un único bloque de 25 minutos por la mañana para vaciar la bandeja de entrada sin pasarte de tiempo."
+          },
+          {
+            "category": "Programación y escritura",
+            "tip": "Usa las pausas de 5 minutos para dejar reposar un fallo difícil; a menudo la solución aparece al volver."
+          }
+        ]
+      },
+      "faqTitle": "Preguntas frecuentes sobre el cronómetro Pomodoro",
+      "faqs": [
+        {
+          "question": "¿Se guarda el contador de pomodoros completados hoy?",
+          "answer": "Sí, guardamos localmente tus ciclos completados en el día actual para que veas tu progreso aunque cierres la pestaña."
+        },
+        {
+          "question": "¿Qué hago si me interrumpen a mitad de un pomodoro?",
+          "answer": "Si la interrupción es breve y puedes aplazarla, anótala y sigue. Si tienes que detenerte del todo, pausa o reinicia ese ciclo y empieza uno limpio."
+        },
+        {
+          "question": "¿Es obligatorio hacer el descanso de 5 minutos?",
+          "answer": "Es muy recomendable. Saltarse siempre la pausa convierte el método en una maratón y reduce el rendimiento en los ciclos tercero y cuarto."
+        },
+        {
+          "question": "¿Puedo activar que el descanso empiece solo al acabar los 25 minutos?",
+          "answer": "Sí, tienes una casilla de «Inicio automático del siguiente bloque» justo bajo los controles."
+        },
+        {
+          "question": "¿Tiene música o sonidos de fondo pesados?",
+          "answer": "No. Mantenemos la web ligera para cargar en menos de un segundo y solo reproducimos un aviso breve al cambiar de fase."
+        }
+      ]
+    },
+    "study": {
+      "navLabel": "Estudio",
+      "breadcrumbLabel": "Cronómetro de estudio",
+      "seoTitle": "Cronómetro para Estudiar y Oposiciones | thecronometro.net",
+      "seoDescription": "Cronómetro para estudiar gratis con bloques 25/5, 50/10 y 90/20, nombre de asignatura y registro diario de minutos estudiados. Ideal para universidad y oposiciones.",
+      "h1": "Cronómetro para estudiar",
+      "ogSubtitle": "Bloques 25/5 · 50/10 · 90/20 · Registro diario local",
+      "appName": "Cronómetro de Estudio thecronometro.net",
+      "featureList": [
+        "Modos de estudio 25/5, 50/10 y 90/20 en un clic",
+        "Campo para anotar la asignatura o tema actual",
+        "Contador automático de minutos reales estudiados hoy",
+        "Interfaz limpia y tema oscuro para estudiar de noche"
+      ],
+      "directAnswerTitle": "¿Qué es un cronómetro para estudiar?",
+      "directAnswer": "Un cronómetro para estudiar es un temporizador pensado para sesiones académicas y oposiciones que combina bloques de estudio estructurados (25/5, 50/10 o 90/20 minutos), una etiqueta para tu asignatura y un contador automático de los minutos reales que acumulas en el día sin distracciones ni redes sociales.",
+      "howTo": {
+        "title": "Cómo organizar tu jornada con el cronómetro de estudio",
+        "description": "Estructura tus horas de biblioteca o escritorio de forma medible.",
+        "steps": [
+          {
+            "name": "Anota la asignatura o tema",
+            "text": "Escribe el bloque del temario que vas a trabajar para fijar un objetivo claro antes de pulsar Iniciar."
+          },
+          {
+            "name": "Escoge el ritmo de bloque",
+            "text": "Usa 25/5 para repaso ágil, 50/10 para sesiones estándar de oposición o 90/20 para estudio profundo."
+          },
+          {
+            "name": "Suma minutos reales de estudio",
+            "text": "Cada bloque completado se suma automáticamente a tu total de minutos estudiados hoy en este dispositivo."
+          }
+        ]
+      },
+      "qaBlocks": [
+        {
+          "question": "¿Es mejor estudiar con bloques 25/5 o 50/10?",
+          "directAnswer": "El bloque 25/5 ayuda a vencer la pereza inicial o trabajar asignaturas densas, mientras que el 50/10 encaja mejor en exámenes tipo tema y oposiciones donde necesitas más tiempo para entrar en contexto sin cortar un desarrollo a medias.",
+          "detail": "Puedes cambiar de plantilla entre la mañana y la tarde según tu nivel de cansancio."
+        },
+        {
+          "question": "¿Por qué conviene separar el reloj del teléfono móvil?",
+          "directAnswer": "Cada vez que desbloqueas el móvil para mirar la hora ves notificaciones y mensajes que rompen la memoria de trabajo. Usar un cronómetro dedicado en el ordenador o a pantalla completa en el móvil reduce esas fugas de atención.",
+          "detail": "Nuestro tema oscuro evita deslumbramientos si estudias por la noche o en salas con poca luz."
+        },
+        {
+          "question": "¿Dónde se guardan mis minutos estudiados hoy?",
+          "directAnswer": "Todos los datos se almacenan únicamente en el localStorage de tu navegador, asociados a la fecha actual. No necesitas crear cuenta ni compartes tus hábitos de estudio con terceros.",
+          "detail": "Al cambiar de día, el contador diario se reinicia automáticamente a cero para empezar una nueva jornada."
+        }
+      ],
+      "comparison": {
+        "title": "Guía rápida de bloques de estudio",
+        "headers": [
+          "Bloque",
+          "Estudio",
+          "Descanso",
+          "Cuándo elegirlo"
+        ],
+        "rows": [
+          [
+            "25/5 Clásico",
+            "25 min",
+            "5 min",
+            "Vocabulario, tarjetas Anki, arranque difícil"
+          ],
+          [
+            "50/10 Oposiciones",
+            "50 min",
+            "10 min",
+            "Cante de temas, casos prácticos, lectura larga"
+          ],
+          [
+            "90/20 Profundo",
+            "90 min",
+            "20 min",
+            "Simulacros completos, problemas complejos"
+          ]
+        ]
+      },
+      "useCases": {
+        "title": "Consejos para estudiantes y opositores",
+        "items": [
+          {
+            "category": "Oposiciones y universidad",
+            "tip": "Encadena cuatro bloques de 50/10 por la mañana para completar 200 minutos netos de estudio medido."
+          },
+          {
+            "category": "Biblioteca y aulas silenciosas",
+            "tip": "Desactiva el sonido con un clic y deja la pantalla visible junto al libro para respetar el silencio."
+          },
+          {
+            "category": "Simulacros de examen",
+            "tip": "Alterna entre este temporizador por bloques y el cronómetro online principal cuando necesites medir tiempo por pregunta."
+          }
+        ]
+      },
+      "faqTitle": "Preguntas frecuentes sobre el cronómetro de estudio",
+      "faqs": [
+        {
+          "question": "¿Cuentan los minutos si pauso a mitad de un bloque?",
+          "answer": "El contador diario suma los minutos efectivos cuando completas el bloque de estudio o cuando decides finalizar y pasar al descanso."
+        },
+        {
+          "question": "¿Funciona en tablets como iPad o Android en biblioteca?",
+          "answer": "Sí, el diseño se adapta a cualquier tamaño de pantalla y funciona incluso si la biblioteca tiene mala cobertura tras cargar la página."
+        },
+        {
+          "question": "¿Puedo silenciar las alarmas para no molestar en clase?",
+          "answer": "Sí, pulsa el icono de sonido para dejarlo en silencio; al terminar el bloque verás el aviso visual sin emitir pitidos."
+        },
+        {
+          "question": "¿Qué significa el bloque 90/20?",
+          "answer": "Se basa en los ritmos ultradianos de atención: aproximadamente 90 minutos de foco máximo seguidos de 20 minutos de recuperación real."
+        },
+        {
+          "question": "¿Necesito registrarme para llevar el conteo diario?",
+          "answer": "No. Todo funciona de forma anónima y local desde el primer segundo."
+        }
+      ]
+    }
+  },
+  "info": {
+    "about": {
+      "navLabel": "Acerca de",
+      "breadcrumbLabel": "Acerca de",
+      "seoTitle": "Acerca de thecronometro.net — Precisión y Filosofía",
+      "seoDescription": "Conoce cómo funciona thecronometro.net: precisión de centésimas con performance.now, privacidad sin rastreo, accesibilidad y soporte sin conexión.",
+      "h1": "Acerca de thecronometro.net",
+      "lead": "Creamos herramientas de tiempo rápidas, fiables y libres de distracciones para estudiantes, deportistas, docentes y profesionales en España y en todo el mundo.",
+      "sections": [
+        {
+          "heading": "Por qué construimos este cronómetro",
+          "paragraphs": [
+            "Muchas webs de cronómetros y temporizadores sobrecargan la pantalla con banners invasivos, cuentas atrás imprecisas basadas en intervalos lentos y páginas pesadas que fallan cuando se pierde la conexión.",
+            "thecronometro.net nace con el objetivo opuesto: mostrar la herramienta útil en el primer píxel de pantalla, cargar en milisegundos y ofrecer precisión real en cualquier móvil u ordenador."
+          ]
+        },
+        {
+          "heading": "Cómo garantizamos la precisión técnica",
+          "paragraphs": [
+            "Nuestro motor calcula el tiempo transcurrido mediante performance.now() sincronizado con requestAnimationFrame. Al apoyarse en el reloj monotónico del navegador en lugar de sumar milisegundos fijos, el cronómetro no acumula deriva aunque la pestaña pase a segundo plano.",
+            "Además, el estado en curso y las vueltas registradas se guardan exclusivamente en el almacenamiento local (localStorage) de tu dispositivo para sobrevivir a recargas accidentales."
+          ]
+        },
+        {
+          "heading": "Equipo editorial y compromiso de privacidad",
+          "paragraphs": [
+            "El contenido formativo y las guías de uso son elaborados y revisados por el Equipo Editorial de thecronometro.net con foco en claridad, rigor técnico y accesibilidad WCAG 2.2 AA.",
+            "No requerimos registro ni recopilamos datos personales para utilizar ninguna de nuestras herramientas."
+          ]
+        }
+      ]
+    },
+    "contact": {
+      "navLabel": "Contacto",
+      "breadcrumbLabel": "Contacto",
+      "seoTitle": "Contacto | thecronometro.net",
+      "seoDescription": "Ponte en contacto con el equipo de thecronometro.net para sugerir mejoras, reportar fallos técnicos o realizar consultas sobre privacidad.",
+      "h1": "Contacto",
+      "lead": "¿Has encontrado un error en algún navegador o quieres proponer una mejora para el cronómetro o el temporizador? Escríbenos.",
+      "sections": [
+        {
+          "heading": "Cómo contactarnos",
+          "paragraphs": [
+            "Puedes enviarnos un mensaje directo a hola@thecronometro.net usando el formulario inferior. Si reportas un fallo técnico, indícanos tu dispositivo y navegador para reproducirlo cuanto antes.",
+            "Respondemos habitualmente en un plazo de 24 a 48 horas laborables."
+          ]
+        }
+      ]
+    },
+    "privacy": {
+      "navLabel": "Privacidad",
+      "breadcrumbLabel": "Política de privacidad",
+      "seoTitle": "Política de Privacidad | thecronometro.net",
+      "seoDescription": "Información transparente sobre privacidad en thecronometro.net: sin registro de usuarios, almacenamiento únicamente local y cumplimiento RGPD.",
+      "h1": "Política de privacidad",
+      "lead": "En thecronometro.net respetamos tu privacidad por diseño. Nuestras herramientas funcionan en tu dispositivo sin necesidad de cuentas ni perfiles.",
+      "sections": [
+        {
+          "heading": "1. Datos almacenados localmente en tu dispositivo",
+          "paragraphs": [
+            "Para que el cronómetro no pierda la marca si recargas la página, guardamos en el localStorage de tu navegador el estado actual del reloj, las vueltas registradas, los minutos de estudio diarios y tu preferencia de tema (oscuro o claro).",
+            "Esta información permanece exclusivamente en tu navegador y puedes borrarla en cualquier momento pulsando Reiniciar o limpiando los datos del sitio."
+          ]
+        },
+        {
+          "heading": "2. Cookies y analítica",
+          "paragraphs": [
+            "No utilizamos cookies publicitarias ni muros de consentimiento intrusivos. Si en el futuro activamos analítica agregada respetuosa con la privacidad, nunca almacenará datos personales identificables ni se compartirá con redes de seguimiento."
+          ]
+        },
+        {
+          "heading": "3. Tus derechos (RGPD)",
+          "paragraphs": [
+            "Si nos escribes por correo electrónico para realizar una consulta, trataremos tu dirección únicamente para responderte. Puedes solicitar la eliminación de tu correo en cualquier momento escribiendo a hola@thecronometro.net."
+          ]
+        }
+      ]
+    },
+    "terms": {
+      "navLabel": "Términos",
+      "breadcrumbLabel": "Términos de uso",
+      "seoTitle": "Términos de Uso | thecronometro.net",
+      "seoDescription": "Condiciones de uso gratuitas de thecronometro.net para cronómetro online, temporizador, cuenta regresiva y modo Pomodoro.",
+      "h1": "Términos de uso",
+      "lead": "Al utilizar thecronometro.net aceptas estas condiciones básicas de uso pensadas para ofrecer un servicio libre, seguro y transparente.",
+      "sections": [
+        {
+          "heading": "1. Uso gratuito del servicio",
+          "paragraphs": [
+            "Todas las herramientas de cronometraje y temporización de thecronometro.net se ofrecen de forma gratuita para uso personal, educativo y profesional."
+          ]
+        },
+        {
+          "heading": "2. Limitación de responsabilidad",
+          "paragraphs": [
+            "Aunque empleamos APIs de alta precisión del navegador, el funcionamiento exacto depende del hardware, sistema operativo, ahorro de batería y estado del navegador del usuario. No debe emplearse como único sistema en aplicaciones críticas de seguridad o competiciones deportivas federadas que exijan cronometraje certificado."
+          ]
+        },
+        {
+          "heading": "3. Propiedad intelectual",
+          "paragraphs": [
+            "El diseño, los textos originales y la marca thecronometro.net están protegidos por la normativa aplicable. Los datos y CSV que generes con tus tiempos te pertenecen íntegramente."
+          ]
+        }
+      ]
+    }
+  }
+}

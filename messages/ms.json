@@ -1,0 +1,1051 @@
+{
+  "site": {
+    "brand": "thecronometro.net",
+    "tagline": "Pengukuran masa tepat dalam pelayar anda",
+    "homeBreadcrumb": "Utama",
+    "skipToTool": "Pergi ke jam randik",
+    "languageLabel": "Tukar bahasa",
+    "themeToLight": "Tema cerah",
+    "themeToDark": "Tema gelap",
+    "updatedLabel": "Kemas kini terakhir",
+    "authorLine": "Ditulis dan disemak oleh Pasukan Editorial thecronometro.net",
+    "aboutLinkText": "Ketahui ketepatan kami",
+    "relatedToolsTitle": "Alat masa percuma lain",
+    "relatedToolsSubtitle": "Pilih alat terbaik untuk belajar, bersukan atau pembentangan.",
+    "footerCopyright": "© 2026 thecronometro.net. Alat pengukuran masa dalam talian percuma.",
+    "footerNote": "Tiada pendaftaran, tiada kuki penjejak dan berfungsi luar talian sebagai PWA.",
+    "offlineBadge": "Mod luar talian aktif",
+    "installApp": "Pasang aplikasi",
+    "installIosTitle": "Pasang di iPhone atau iPad",
+    "installIosStep1": "1. Ketik Kongsi di bar Safari.",
+    "installIosStep2": "2. Pilih «Tambah ke Skrin Utama».",
+    "close": "Tutup",
+    "notFoundTitle": "Halaman tidak ditemui (404)",
+    "notFoundDescription": "Alamat yang diminta tidak wujud.",
+    "notFoundBackHome": "Kembali ke jam randik",
+    "menuLabel": "Buka menu",
+    "allToolsLabel": "Semua alat"
+  },
+  "tool": {
+    "statusReady": "Sedia",
+    "statusRunning": "Berjalan",
+    "statusPaused": "Dijeda",
+    "statusFinished": "Tamat",
+    "start": "Mula",
+    "pause": "Jeda",
+    "resume": "Sambung",
+    "reset": "Set semula",
+    "lap": "Pusingan",
+    "fullscreen": "Skrin penuh",
+    "exitFullscreen": "Keluar skrin penuh",
+    "soundOn": "Bunyi hidup",
+    "soundOff": "Bunyi mati",
+    "copyLaps": "Salin pusingan",
+    "copied": "Disalin",
+    "exportCsv": "Eksport CSV",
+    "clearLaps": "Padam",
+    "lapColIndex": "#",
+    "lapColSplit": "Belahan",
+    "lapColTotal": "Jumlah",
+    "lapBest": "Terpantas",
+    "lapWorst": "Terperlahan",
+    "lapsSummaryAvg": "Purata",
+    "lapsEmpty": "Tekan «Pusingan» atau kekunci L semasa berjalan untuk merekod masa.",
+    "shortcutsLabel": "Pintasan papan kekunci",
+    "shortcutSpace": "Ruang: mula / jeda",
+    "shortcutLap": "L: pusingan",
+    "shortcutReset": "R: set semula",
+    "shortcutFullscreen": "F: skrin penuh",
+    "presetsLabel": "Pratetap pantas",
+    "customDurationLabel": "Masa tersuai",
+    "applyDuration": "Gunakan",
+    "hoursShort": "j",
+    "minutesShort": "m",
+    "secondsShort": "s",
+    "eventLabelPlaceholder": "Label pilihan (cth. Peperiksaan)",
+    "alarmFinished": "Masa tamat!",
+    "dismissAlarm": "Henti penggera",
+    "pomodoroFocus": "Fokus",
+    "pomodoroShortBreak": "Rehat pendek",
+    "pomodoroLongBreak": "Rehat panjang",
+    "pomodoroSession": "Kitaran",
+    "pomodoroCompleted": "Pomodoro hari ini",
+    "pomodoroAutoNext": "Mula fasa seterusnya secara automatik",
+    "pomodoroSkip": "Langkau fasa",
+    "studyBlock25": "25/5 Klasik",
+    "studyBlock50": "50/10 Peperiksaan",
+    "studyBlock90": "90/20 Mendalam",
+    "studySubjectPlaceholder": "Subjek atau topik",
+    "studyMinutesToday": "Minit belajar hari ini",
+    "wakeLockActive": "Skrin kekal aktif"
+  },
+  "contactForm": {
+    "nameLabel": "Nama",
+    "namePlaceholder": "Nama anda",
+    "emailLabel": "E-mel",
+    "emailPlaceholder": "anda@contoh.my",
+    "topicLabel": "Topik",
+    "topics": [
+      "Cadangan",
+      "Lapor ralat",
+      "Kerjasama",
+      "Privasi"
+    ],
+    "messageLabel": "Mesej",
+    "messagePlaceholder": "Nyatakan butiran bersama peranti dan pelayar.",
+    "submitLabel": "Buka draf e-mel",
+    "copyEmailLabel": "Salin e-mel",
+    "emailCopied": "Disalin",
+    "directEmail": "hola@thecronometro.net",
+    "successTitle": "Draf sedia",
+    "successBody": "Hantar ke hola@thecronometro.net.",
+    "errorMissing": "Sila isi nama dan mesej."
+  },
+  "navLinks": [
+    {
+      "pageId": "home",
+      "label": "Jam randik"
+    },
+    {
+      "pageId": "timer",
+      "label": "Pemasa"
+    },
+    {
+      "pageId": "pomodoro",
+      "label": "Pomodoro"
+    },
+    {
+      "pageId": "study",
+      "label": "Belajar"
+    },
+    {
+      "pageId": "big",
+      "label": "Besar"
+    }
+  ],
+  "footerToolLinks": [
+    "home",
+    "timer",
+    "pomodoro",
+    "study",
+    "big",
+    "digital",
+    "countdown"
+  ],
+  "footerInfoLinks": [
+    "about",
+    "contact",
+    "privacy",
+    "terms"
+  ],
+  "tools": {
+    "home": {
+      "navLabel": "Jam randik",
+      "breadcrumbLabel": "Jam randik dalam talian",
+      "seoTitle": "Jam Randik Dalam Talian Percuma | thecronometro.net",
+      "seoDescription": "Jam randik dalam talian percuma dengan perseratus saat, pusingan, skrin penuh dan eksport CSV. Berfungsi luar talian.",
+      "h1": "Jam randik dalam talian percuma",
+      "ogSubtitle": "Perseratus saat · Pusingan · Skrin penuh",
+      "appName": "Jam randik dalam talian — thecronometro.net",
+      "featureList": [
+        "Ketepatan 0.01 saat melalui performance.now()",
+        "Pusingan tanpa had",
+        "Eksport CSV",
+        "Sokongan luar talian PWA"
+      ],
+      "directAnswerTitle": "Apakah jam randik dalam talian ini?",
+      "directAnswer": "Alat digital percuma di pelayar yang mengira masa dari sifar hingga perseratus saat dengan rekod pusingan dan eksport CSV tanpa kehilangan masa apabila menukar tab.",
+      "howTo": {
+        "title": "Cara guna jam randik",
+        "description": "Empat langkah mudah.",
+        "steps": [
+          {
+            "name": "Tekan Mula atau Ruang",
+            "text": "Mulakan kiraan serta-merta."
+          },
+          {
+            "name": "Rekod pusingan",
+            "text": "Tekan Pusingan atau L."
+          },
+          {
+            "name": "Skrin penuh",
+            "text": "Tekan F untuk paparan besar."
+          },
+          {
+            "name": "Eksport hasil",
+            "text": "Salin atau muat turun CSV."
+          }
+        ]
+      },
+      "qaBlocks": [
+        {
+          "question": "Mengapa kekal tepat di latar belakang?",
+          "directAnswer": "Menggunakan jam sistem performance.now() setiap bingkai."
+        },
+        {
+          "question": "Beza jam randik dan pemasa?",
+          "directAnswer": "Jam randik mengira ke hadapan; pemasa mengira detik ke sifar."
+        },
+        {
+          "question": "Berfungsi tanpa internet?",
+          "directAnswer": "Ya, dikira secara setempat dan tersedia sebagai PWA."
+        }
+      ],
+      "comparison": {
+        "title": "Perbandingan alat masa",
+        "headers": [
+          "Alat",
+          "Arah",
+          "Ciri utama",
+          "Sesuai untuk"
+        ],
+        "rows": [
+          [
+            "Jam randik",
+            "00:00 → depan",
+            "Pusingan & 0.01 s",
+            "Sukan, makmal, ujian"
+          ],
+          [
+            "Pemasa",
+            "Masa → 00:00",
+            "Pratetap & penggera",
+            "Dapur, rehat"
+          ],
+          [
+            "Kira detik",
+            "Sasaran → 00:00",
+            "Label & bar kemajuan",
+            "Pembentangan, ujian"
+          ]
+        ]
+      },
+      "useCases": {
+        "title": "Kegunaan biasa",
+        "items": [
+          {
+            "category": "Sukan",
+            "tip": "Ukur rehat antara set atau masa pusingan."
+          },
+          {
+            "category": "Belajar",
+            "tip": "Pantau masa latihan tanpa gangguan telefon."
+          },
+          {
+            "category": "Dapur",
+            "tip": "Skrin kekal menyala semasa mengira."
+          },
+          {
+            "category": "Pembentangan",
+            "tip": "Paparkan di projektor dan muat turun CSV."
+          }
+        ]
+      },
+      "faqTitle": "Soalan lazim",
+      "faqs": [
+        {
+          "question": "Adakah percuma?",
+          "answer": "Ya, percuma sepenuhnya."
+        },
+        {
+          "question": "Bagaimana jika halaman dimuat semula?",
+          "answer": "Disimpan dalam localStorage."
+        },
+        {
+          "question": "Skrin telefon terpadam?",
+          "answer": "Tidak, Screen Wake Lock mengekalkannya aktif."
+        },
+        {
+          "question": "Pintasan kekunci?",
+          "answer": "Ruang, L, R dan F."
+        },
+        {
+          "question": "Cara simpan rekod?",
+          "answer": "Gunakan butang Salin atau Eksport CSV."
+        }
+      ]
+    },
+    "big": {
+      "navLabel": "Besar",
+      "breadcrumbLabel": "Jam randik besar",
+      "seoTitle": "Jam Randik Besar Skrin Penuh | thecronometro.net",
+      "seoDescription": "Jam randik dalam talian dengan angka besar skrin penuh untuk gim, bilik darjah dan projektor.",
+      "h1": "Jam randik besar dalam talian",
+      "ogSubtitle": "Angka besar · Skrin penuh · Kontras tinggi",
+      "appName": "Jam randik besar — thecronometro.net",
+      "featureList": [
+        "Angka gergasi jelas",
+        "Skrin penuh satu klik",
+        "Angka tabular stabil",
+        "Tema gelap & cerah"
+      ],
+      "directAnswerTitle": "Kegunaan jam randik besar",
+      "directAnswer": "Memaparkan masa dengan angka besar untuk dibaca dari jauh di bilik darjah atau gim.",
+      "howTo": {
+        "title": "Paparan skrin penuh",
+        "description": "Sedia dalam beberapa saat.",
+        "steps": [
+          {
+            "name": "Skrin penuh",
+            "text": "Tekan F."
+          },
+          {
+            "name": "Pilih tema",
+            "text": "Gelap atau cerah."
+          },
+          {
+            "name": "Kawal dengan papan kekunci",
+            "text": "Ruang dan L."
+          }
+        ]
+      },
+      "qaBlocks": [
+        {
+          "question": "Mengapa angka tidak bergetar?",
+          "directAnswer": "Tabular-nums memberi lebar sekata."
+        },
+        {
+          "question": "Skrin kekal menyala?",
+          "directAnswer": "Ya melalui Wake Lock."
+        },
+        {
+          "question": "Sesuai pada TV 4K?",
+          "directAnswer": "Ya, melaras automatik."
+        }
+      ],
+      "comparison": {
+        "title": "Perbandingan alat masa",
+        "headers": [
+          "Alat",
+          "Arah",
+          "Ciri utama",
+          "Sesuai untuk"
+        ],
+        "rows": [
+          [
+            "Jam randik",
+            "00:00 → depan",
+            "Pusingan & 0.01 s",
+            "Sukan, makmal, ujian"
+          ],
+          [
+            "Pemasa",
+            "Masa → 00:00",
+            "Pratetap & penggera",
+            "Dapur, rehat"
+          ],
+          [
+            "Kira detik",
+            "Sasaran → 00:00",
+            "Label & bar kemajuan",
+            "Pembentangan, ujian"
+          ]
+        ]
+      },
+      "useCases": {
+        "title": "Kegunaan biasa",
+        "items": [
+          {
+            "category": "Sukan",
+            "tip": "Ukur rehat antara set atau masa pusingan."
+          },
+          {
+            "category": "Belajar",
+            "tip": "Pantau masa latihan tanpa gangguan telefon."
+          },
+          {
+            "category": "Dapur",
+            "tip": "Skrin kekal menyala semasa mengira."
+          }
+        ]
+      },
+      "faqTitle": "Soalan lazim",
+      "faqs": [
+        {
+          "question": "Adakah percuma?",
+          "answer": "Ya, percuma sepenuhnya."
+        },
+        {
+          "question": "Bagaimana jika halaman dimuat semula?",
+          "answer": "Disimpan dalam localStorage."
+        },
+        {
+          "question": "Skrin telefon terpadam?",
+          "answer": "Tidak, Screen Wake Lock mengekalkannya aktif."
+        },
+        {
+          "question": "Pintasan kekunci?",
+          "answer": "Ruang, L, R dan F."
+        },
+        {
+          "question": "Cara simpan rekod?",
+          "answer": "Gunakan butang Salin atau Eksport CSV."
+        }
+      ]
+    },
+    "digital": {
+      "navLabel": "Digital",
+      "breadcrumbLabel": "Jam randik digital",
+      "seoTitle": "Jam Randik Digital 0.01 Saat | thecronometro.net",
+      "seoDescription": "Jam randik digital tepat ke perseratus saat dengan analisis terpantas, terlambat, purata dan CSV.",
+      "h1": "Jam randik digital dalam talian",
+      "ogSubtitle": "Ketepatan 0.01 s · Statistik · CSV",
+      "appName": "Jam randik digital — thecronometro.net",
+      "featureList": [
+        "Paparan JJ:MM:SS.cc",
+        "Terpantas/terperlahan/purata",
+        "Jam monotonik",
+        "Eksport CSV"
+      ],
+      "directAnswerTitle": "Kelebihan jam randik digital",
+      "directAnswer": "Paparan berangka tepat berserta statistik pusingan automatik.",
+      "howTo": {
+        "title": "Analisis pusingan",
+        "description": "Bandingkan rentak anda.",
+        "steps": [
+          {
+            "name": "Mula",
+            "text": "Klik Mula."
+          },
+          {
+            "name": "Rekod belahan",
+            "text": "Tekan L."
+          },
+          {
+            "name": "Eksport",
+            "text": "Muat turun CSV."
+          }
+        ]
+      },
+      "qaBlocks": [
+        {
+          "question": "Tahap ketepatan?",
+          "directAnswer": "Sub-milisaat melalui performance.now()."
+        },
+        {
+          "question": "Belahan vs Jumlah?",
+          "directAnswer": "Belahan mengukur pusingan semasa."
+        },
+        {
+          "question": "Untuk ujian teknikal?",
+          "directAnswer": "Ya, dengan CSV segera."
+        }
+      ],
+      "comparison": {
+        "title": "Perbandingan alat masa",
+        "headers": [
+          "Alat",
+          "Arah",
+          "Ciri utama",
+          "Sesuai untuk"
+        ],
+        "rows": [
+          [
+            "Jam randik",
+            "00:00 → depan",
+            "Pusingan & 0.01 s",
+            "Sukan, makmal, ujian"
+          ],
+          [
+            "Pemasa",
+            "Masa → 00:00",
+            "Pratetap & penggera",
+            "Dapur, rehat"
+          ],
+          [
+            "Kira detik",
+            "Sasaran → 00:00",
+            "Label & bar kemajuan",
+            "Pembentangan, ujian"
+          ]
+        ]
+      },
+      "useCases": {
+        "title": "Kegunaan biasa",
+        "items": [
+          {
+            "category": "Sukan",
+            "tip": "Ukur rehat antara set atau masa pusingan."
+          },
+          {
+            "category": "Belajar",
+            "tip": "Pantau masa latihan tanpa gangguan telefon."
+          },
+          {
+            "category": "Dapur",
+            "tip": "Skrin kekal menyala semasa mengira."
+          }
+        ]
+      },
+      "faqTitle": "Soalan lazim",
+      "faqs": [
+        {
+          "question": "Adakah percuma?",
+          "answer": "Ya, percuma sepenuhnya."
+        },
+        {
+          "question": "Bagaimana jika halaman dimuat semula?",
+          "answer": "Disimpan dalam localStorage."
+        },
+        {
+          "question": "Skrin telefon terpadam?",
+          "answer": "Tidak, Screen Wake Lock mengekalkannya aktif."
+        },
+        {
+          "question": "Pintasan kekunci?",
+          "answer": "Ruang, L, R dan F."
+        },
+        {
+          "question": "Cara simpan rekod?",
+          "answer": "Gunakan butang Salin atau Eksport CSV."
+        }
+      ]
+    },
+    "timer": {
+      "navLabel": "Pemasa",
+      "breadcrumbLabel": "Pemasa dalam talian",
+      "seoTitle": "Pemasa Dalam Talian Percuma dengan Penggera | thecronometro.net",
+      "seoDescription": "Pemasa percuma dengan penggera Web Audio, pratetap 5–60 minit, input tersuai dan paparan tab.",
+      "h1": "Pemasa dalam talian dengan penggera",
+      "ogSubtitle": "Pratetap pantas · Input tersuai · Penggera",
+      "appName": "Pemasa dalam talian — thecronometro.net",
+      "featureList": [
+        "Pratetap 5, 10, 25, 45, 60 min",
+        "Input jam/minit/saat",
+        "Penggera Web Audio",
+        "Masa berbaki pada tajuk tab"
+      ],
+      "directAnswerTitle": "Apakah pemasa dalam talian?",
+      "directAnswer": "Mengira detik dari tempoh pilihan ke sifar dan membunyikan penggera apabila tamat.",
+      "howTo": {
+        "title": "Tetapkan pemasa",
+        "description": "Mudah dan pantas.",
+        "steps": [
+          {
+            "name": "Pilih masa",
+            "text": "Klik pratetap atau masukkan sendiri."
+          },
+          {
+            "name": "Semak bunyi",
+            "text": "Pastikan ikon bunyi hidup."
+          },
+          {
+            "name": "Mula",
+            "text": "Masa dipaparkan di tajuk tab."
+          }
+        ]
+      },
+      "qaBlocks": [
+        {
+          "question": "Bagaimana bunyi tanpa fail MP3?",
+          "directAnswer": "Web Audio API menjana nada terus dalam pelayar."
+        },
+        {
+          "question": "Nampak dari tab lain?",
+          "directAnswer": "Ya, pada tajuk tab."
+        },
+        {
+          "question": "Tepat di latar belakang?",
+          "directAnswer": "Ya, disemak pada jam sistem."
+        }
+      ],
+      "comparison": {
+        "title": "Perbandingan alat masa",
+        "headers": [
+          "Alat",
+          "Arah",
+          "Ciri utama",
+          "Sesuai untuk"
+        ],
+        "rows": [
+          [
+            "Jam randik",
+            "00:00 → depan",
+            "Pusingan & 0.01 s",
+            "Sukan, makmal, ujian"
+          ],
+          [
+            "Pemasa",
+            "Masa → 00:00",
+            "Pratetap & penggera",
+            "Dapur, rehat"
+          ],
+          [
+            "Kira detik",
+            "Sasaran → 00:00",
+            "Label & bar kemajuan",
+            "Pembentangan, ujian"
+          ]
+        ]
+      },
+      "useCases": {
+        "title": "Kegunaan biasa",
+        "items": [
+          {
+            "category": "Sukan",
+            "tip": "Ukur rehat antara set atau masa pusingan."
+          },
+          {
+            "category": "Belajar",
+            "tip": "Pantau masa latihan tanpa gangguan telefon."
+          },
+          {
+            "category": "Dapur",
+            "tip": "Skrin kekal menyala semasa mengira."
+          },
+          {
+            "category": "Pembentangan",
+            "tip": "Paparkan di projektor dan muat turun CSV."
+          }
+        ]
+      },
+      "faqTitle": "Soalan lazim",
+      "faqs": [
+        {
+          "question": "Tempoh maksimum?",
+          "answer": "99 jam 59 minit 59 saat."
+        },
+        {
+          "question": "Berbunyi jika komputer tidur?",
+          "answer": "Tidak, pastikan peranti aktif."
+        },
+        {
+          "question": "Henti penggera?",
+          "answer": "Tekan Henti penggera atau Set semula."
+        },
+        {
+          "question": "Boleh jeda?",
+          "answer": "Ya, bila-bila masa."
+        },
+        {
+          "question": "Guna di telefon?",
+          "answer": "Ya, matikan mod senyap fizikal."
+        }
+      ]
+    },
+    "countdown": {
+      "navLabel": "Kira detik",
+      "breadcrumbLabel": "Kira detik",
+      "seoTitle": "Kira Detik Dalam Talian Percuma | thecronometro.net",
+      "seoDescription": "Kira detik dengan label acara, bar kemajuan, skrin penuh dan penggera.",
+      "h1": "Kira detik dalam talian",
+      "ogSubtitle": "Label acara · Bar kemajuan · Penggera",
+      "appName": "Kira detik — thecronometro.net",
+      "featureList": [
+        "Label acara boleh disunting",
+        "Bar kemajuan visual",
+        "Skrin penuh bersih",
+        "Sokongan luar talian"
+      ],
+      "directAnswerTitle": "Kegunaan kira detik",
+      "directAnswer": "Menunjukkan baki masa menuju sesuatu acara dengan tajuk jelas dan bar kemajuan.",
+      "howTo": {
+        "title": "Mulakan kira detik",
+        "description": "Jelas untuk penonton.",
+        "steps": [
+          {
+            "name": "Tulis label",
+            "text": "Cth. Rehat kopi."
+          },
+          {
+            "name": "Tetapkan masa",
+            "text": "Pratetap atau tersuai."
+          },
+          {
+            "name": "Skrin penuh",
+            "text": "Tekan F."
+          }
+        ]
+      },
+      "qaBlocks": [
+        {
+          "question": "Beza dari pemasa?",
+          "directAnswer": "Menambah label acara dan bar kemajuan."
+        },
+        {
+          "question": "Sesuai untuk OBS/Zoom?",
+          "directAnswer": "Ya, tanpa iklan timbul."
+        },
+        {
+          "question": "Bar tepat?",
+          "directAnswer": "Ya, mengikut jam sistem."
+        }
+      ],
+      "comparison": {
+        "title": "Perbandingan alat masa",
+        "headers": [
+          "Alat",
+          "Arah",
+          "Ciri utama",
+          "Sesuai untuk"
+        ],
+        "rows": [
+          [
+            "Jam randik",
+            "00:00 → depan",
+            "Pusingan & 0.01 s",
+            "Sukan, makmal, ujian"
+          ],
+          [
+            "Pemasa",
+            "Masa → 00:00",
+            "Pratetap & penggera",
+            "Dapur, rehat"
+          ],
+          [
+            "Kira detik",
+            "Sasaran → 00:00",
+            "Label & bar kemajuan",
+            "Pembentangan, ujian"
+          ]
+        ]
+      },
+      "useCases": {
+        "title": "Kegunaan biasa",
+        "items": [
+          {
+            "category": "Sukan",
+            "tip": "Ukur rehat antara set atau masa pusingan."
+          },
+          {
+            "category": "Belajar",
+            "tip": "Pantau masa latihan tanpa gangguan telefon."
+          },
+          {
+            "category": "Dapur",
+            "tip": "Skrin kekal menyala semasa mengira."
+          }
+        ]
+      },
+      "faqTitle": "Soalan lazim",
+      "faqs": [
+        {
+          "question": "Tempoh maksimum?",
+          "answer": "99 jam 59 minit 59 saat."
+        },
+        {
+          "question": "Berbunyi jika komputer tidur?",
+          "answer": "Tidak, pastikan peranti aktif."
+        },
+        {
+          "question": "Henti penggera?",
+          "answer": "Tekan Henti penggera atau Set semula."
+        },
+        {
+          "question": "Boleh jeda?",
+          "answer": "Ya, bila-bila masa."
+        },
+        {
+          "question": "Guna di telefon?",
+          "answer": "Ya, matikan mod senyap fizikal."
+        }
+      ]
+    },
+    "pomodoro": {
+      "navLabel": "Pomodoro",
+      "breadcrumbLabel": "Pemasa Pomodoro",
+      "seoTitle": "Pemasa Pomodoro 25/5 Percuma | thecronometro.net",
+      "seoDescription": "Pemasa Pomodoro percuma: 25 min fokus, 5 min rehat pendek dan 15 min rehat panjang setiap 4 kitaran.",
+      "h1": "Pemasa Pomodoro dalam talian",
+      "ogSubtitle": "Kitaran 25 / 5 / 15 · Kaunter harian",
+      "appName": "Pemasa Pomodoro — thecronometro.net",
+      "featureList": [
+        "Kitaran 25/5/15",
+        "Kaunter 4 pusingan & harian",
+        "Mula automatik pilihan",
+        "Nada lembut"
+      ],
+      "directAnswerTitle": "Apakah pemasa Pomodoro?",
+      "directAnswer": "Menggilirkan 25 minit fokus dengan 5 minit rehat dan 15 minit rehat panjang setiap empat kitaran.",
+      "howTo": {
+        "title": "Cara guna Pomodoro",
+        "description": "Empat langkah.",
+        "steps": [
+          {
+            "name": "Pilih tugasan",
+            "text": "Fokus satu matlamat."
+          },
+          {
+            "name": "Mula Fokus",
+            "text": "Bekerja 25 minit."
+          },
+          {
+            "name": "Rehat 5 minit",
+            "text": "Rehatkan mata."
+          },
+          {
+            "name": "Rehat panjang",
+            "text": "15 minit selepas 4 kitaran."
+          }
+        ]
+      },
+      "qaBlocks": [
+        {
+          "question": "Peraturan 25/5/15?",
+          "directAnswer": "4 blok 25 minit dengan rehat 5 minit diikuti 15 minit."
+        },
+        {
+          "question": "Mengapa berkesan?",
+          "directAnswer": "Mengurangkan rasa berat untuk bermula."
+        },
+        {
+          "question": "Blok lebih panjang?",
+          "directAnswer": "Gunakan pemasa belajar 50/10 dan 90/20."
+        }
+      ],
+      "comparison": {
+        "title": "Perbandingan alat masa",
+        "headers": [
+          "Alat",
+          "Arah",
+          "Ciri utama",
+          "Sesuai untuk"
+        ],
+        "rows": [
+          [
+            "Jam randik",
+            "00:00 → depan",
+            "Pusingan & 0.01 s",
+            "Sukan, makmal, ujian"
+          ],
+          [
+            "Pemasa",
+            "Masa → 00:00",
+            "Pratetap & penggera",
+            "Dapur, rehat"
+          ],
+          [
+            "Kira detik",
+            "Sasaran → 00:00",
+            "Label & bar kemajuan",
+            "Pembentangan, ujian"
+          ]
+        ]
+      },
+      "useCases": {
+        "title": "Kegunaan biasa",
+        "items": [
+          {
+            "category": "Sukan",
+            "tip": "Ukur rehat antara set atau masa pusingan."
+          },
+          {
+            "category": "Belajar",
+            "tip": "Pantau masa latihan tanpa gangguan telefon."
+          },
+          {
+            "category": "Dapur",
+            "tip": "Skrin kekal menyala semasa mengira."
+          }
+        ]
+      },
+      "faqTitle": "Soalan lazim",
+      "faqs": [
+        {
+          "question": "Bilangan harian disimpan?",
+          "answer": "Ya, dalam localStorage."
+        },
+        {
+          "question": "Rehat bermula sendiri?",
+          "answer": "Tandakan pilihan automatik."
+        },
+        {
+          "question": "Jika terganggu?",
+          "answer": "Jeda atau set semula."
+        },
+        {
+          "question": "Perlu rehat?",
+          "answer": "Ya, mengekalkan tumpuan."
+        },
+        {
+          "question": "Ada muzik berat?",
+          "answer": "Tidak, hanya bunyi ringkas."
+        }
+      ]
+    },
+    "study": {
+      "navLabel": "Belajar",
+      "breadcrumbLabel": "Pemasa belajar",
+      "seoTitle": "Pemasa Belajar (25/5, 50/10, 90/20) | thecronometro.net",
+      "seoDescription": "Pemasa belajar percuma dengan blok 25/5, 50/10, 90/20, label subjek dan rekod minit belajar harian.",
+      "h1": "Pemasa belajar dalam talian",
+      "ogSubtitle": "Blok 25/5 · 50/10 · 90/20 · Minit hari ini",
+      "appName": "Pemasa belajar — thecronometro.net",
+      "featureList": [
+        "Pratetap 25/5, 50/10, 90/20",
+        "Label subjek",
+        "Jumlah minit hari ini",
+        "Tema gelap selesa"
+      ],
+      "directAnswerTitle": "Apakah pemasa belajar?",
+      "directAnswer": "Menggabungkan blok ulang kaji, label subjek dan pengira minit belajar harian tanpa gangguan.",
+      "howTo": {
+        "title": "Susun sesi belajar",
+        "description": "Tumpuan terukur.",
+        "steps": [
+          {
+            "name": "Masukkan subjek",
+            "text": "Catat topik."
+          },
+          {
+            "name": "Pilih blok",
+            "text": "25/5, 50/10 atau 90/20."
+          },
+          {
+            "name": "Kumpul minit",
+            "text": "Ditambah secara automatik hari ini."
+          }
+        ]
+      },
+      "qaBlocks": [
+        {
+          "question": "25/5 atau 50/10?",
+          "directAnswer": "25/5 untuk permulaan, 50/10 untuk bacaan mendalam."
+        },
+        {
+          "question": "Mengapa elak telefon?",
+          "directAnswer": "Pemberitahuan mengganggu fokus."
+        },
+        {
+          "question": "Di mana data disimpan?",
+          "directAnswer": "Hanya dalam pelayar anda."
+        }
+      ],
+      "comparison": {
+        "title": "Perbandingan alat masa",
+        "headers": [
+          "Alat",
+          "Arah",
+          "Ciri utama",
+          "Sesuai untuk"
+        ],
+        "rows": [
+          [
+            "Jam randik",
+            "00:00 → depan",
+            "Pusingan & 0.01 s",
+            "Sukan, makmal, ujian"
+          ],
+          [
+            "Pemasa",
+            "Masa → 00:00",
+            "Pratetap & penggera",
+            "Dapur, rehat"
+          ],
+          [
+            "Kira detik",
+            "Sasaran → 00:00",
+            "Label & bar kemajuan",
+            "Pembentangan, ujian"
+          ]
+        ]
+      },
+      "useCases": {
+        "title": "Kegunaan biasa",
+        "items": [
+          {
+            "category": "Sukan",
+            "tip": "Ukur rehat antara set atau masa pusingan."
+          },
+          {
+            "category": "Belajar",
+            "tip": "Pantau masa latihan tanpa gangguan telefon."
+          },
+          {
+            "category": "Dapur",
+            "tip": "Skrin kekal menyala semasa mengira."
+          }
+        ]
+      },
+      "faqTitle": "Soalan lazim",
+      "faqs": [
+        {
+          "question": "Bilangan harian disimpan?",
+          "answer": "Ya, dalam localStorage."
+        },
+        {
+          "question": "Rehat bermula sendiri?",
+          "answer": "Tandakan pilihan automatik."
+        },
+        {
+          "question": "Jika terganggu?",
+          "answer": "Jeda atau set semula."
+        },
+        {
+          "question": "Perlu rehat?",
+          "answer": "Ya, mengekalkan tumpuan."
+        },
+        {
+          "question": "Ada muzik berat?",
+          "answer": "Tidak, hanya bunyi ringkas."
+        }
+      ]
+    }
+  },
+  "info": {
+    "about": {
+      "navLabel": "Tentang",
+      "breadcrumbLabel": "Tentang",
+      "seoTitle": "Tentang thecronometro.net",
+      "seoDescription": "Ketepatan dan privasi thecronometro.net.",
+      "h1": "Tentang thecronometro.net",
+      "lead": "Alat masa pantas tanpa gangguan.",
+      "sections": [
+        {
+          "heading": "Teknologi",
+          "paragraphs": [
+            "Menggunakan performance.now() dan storan setempat."
+          ]
+        }
+      ]
+    },
+    "contact": {
+      "navLabel": "Hubungi",
+      "breadcrumbLabel": "Hubungi",
+      "seoTitle": "Hubungi | thecronometro.net",
+      "seoDescription": "Hubungi pasukan thecronometro.net.",
+      "h1": "Hubungi kami",
+      "lead": "Hantar cadangan atau laporan ralat.",
+      "sections": [
+        {
+          "heading": "Hubungan",
+          "paragraphs": [
+            "hola@thecronometro.net"
+          ]
+        }
+      ]
+    },
+    "privacy": {
+      "navLabel": "Privasi",
+      "breadcrumbLabel": "Privasi",
+      "seoTitle": "Dasar Privasi | thecronometro.net",
+      "seoDescription": "Tiada penjejakan, storan setempat sahaja.",
+      "h1": "Dasar privasi",
+      "lead": "Tiada akaun atau kuki iklan.",
+      "sections": [
+        {
+          "heading": "Storan setempat",
+          "paragraphs": [
+            "Data kekal pada peranti anda."
+          ]
+        }
+      ]
+    },
+    "terms": {
+      "navLabel": "Terma",
+      "breadcrumbLabel": "Terma penggunaan",
+      "seoTitle": "Terma Penggunaan | thecronometro.net",
+      "seoDescription": "Terma penggunaan percuma thecronometro.net.",
+      "h1": "Terma penggunaan",
+      "lead": "Percuma untuk semua.",
+      "sections": [
+        {
+          "heading": "Had liabiliti",
+          "paragraphs": [
+            "Gunakan perkakasan disahkan untuk pertandingan rasmi."
+          ]
+        }
+      ]
+    }
+  }
+}

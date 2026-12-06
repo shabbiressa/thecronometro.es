@@ -1,0 +1,53 @@
+# thecronometro.net
+
+> Free, distraction-free online stopwatch, timer, countdown, Pomodoro, and study clock in 18 languages (Spanish primary at root, plus English, Hindi, Russian, French, German, Italian, Portuguese, Bengali, Japanese, Korean, Malay, Polish, Indonesian, Arabic RTL, Bulgarian, Turkish, and Swedish). Runs offline as a PWA with monotonic centisecond precision.
+
+Last updated: 2026-12-05
+
+## Core Features
+- High-resolution monotonic timing via performance.now() and requestAnimationFrame (no background tab drift).
+- Centisecond stopwatch with unlimited split/total laps, fastest/slowest highlights, and CSV export.
+- Timer & countdown with quick presets (1/5/10/25/45/60 min), custom HH:MM:SS input, Web Audio chime, and live browser tab title updates.
+- Pomodoro (25/5/15) and Study timer (25/5, 50/10, 90/20) with local daily progress tracking.
+- No sign-up, no tracking cookies, dark-first UI with light mode toggle, full Arabic RTL support, WCAG 2.2 AA accessible.
+
+## Spanish (Primary — es-ES, x-default)
+- Cronómetro online: https://thecronometro.net/
+- Temporizador online: https://thecronometro.net/temporizador
+- Cronómetro Pomodoro: https://thecronometro.net/cronometro-pomodoro
+- Cronómetro para estudiar: https://thecronometro.net/cronometro-estudio
+- Cronómetro grande pantalla completa: https://thecronometro.net/cronometro-grande
+- Cronómetro digital: https://thecronometro.net/cronometro-digital
+- Cuenta regresiva: https://thecronometro.net/cuenta-regresiva
+
+## English (en)
+- Online stopwatch: https://thecronometro.net/en
+- Online timer: https://thecronometro.net/en/timer
+- Pomodoro timer: https://thecronometro.net/en/pomodoro-timer
+- Study timer: https://thecronometro.net/en/study-timer
+- Big stopwatch: https://thecronometro.net/en/big-stopwatch
+- Digital stopwatch: https://thecronometro.net/en/digital-stopwatch
+- Countdown timer: https://thecronometro.net/en/countdown-timer
+
+## Multilingual Home URLs (18 Languages)
+- Español (es): https://thecronometro.net/
+- English (en): https://thecronometro.net/en
+- हिन्दी (hi): https://thecronometro.net/hi
+- Русский (ru): https://thecronometro.net/ru
+- Français (fr): https://thecronometro.net/fr
+- Deutsch (de): https://thecronometro.net/de
+- Italiano (it): https://thecronometro.net/it
+- Português (pt): https://thecronometro.net/pt
+- বাংলা (bn): https://thecronometro.net/bn
+- 日本語 (ja): https://thecronometro.net/ja
+- 한국어 (ko): https://thecronometro.net/ko
+- Bahasa Melayu (ms): https://thecronometro.net/ms
+- Polski (pl): https://thecronometro.net/pl
+- Bahasa Indonesia (id): https://thecronometro.net/id
+- العربية (ar, RTL): https://thecronometro.net/ar
+- Български (bg): https://thecronometro.net/bg
+- Türkçe (tr): https://thecronometro.net/tr
+- Svenska (sv): https://thecronometro.net/sv
+
+## Full Documentation
+- Extended summary: https://thecronometro.net/llms-full.txt

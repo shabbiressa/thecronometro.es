@@ -1,0 +1,1027 @@
+{
+  "site": {
+    "brand": "thecronometro.net",
+    "tagline": "Chronomètre et minuteur précis dans votre navigateur",
+    "homeBreadcrumb": "Accueil",
+    "skipToTool": "Aller au chronomètre",
+    "languageLabel": "Changer de langue",
+    "themeToLight": "Passer au thème clair",
+    "themeToDark": "Passer au thème sombre",
+    "updatedLabel": "Dernière mise à jour",
+    "authorLine": "Rédigé et vérifié par l’équipe éditoriale de thecronometro.net",
+    "aboutLinkText": "Découvrir notre méthode de précision",
+    "relatedToolsTitle": "Autres outils de temps gratuits",
+    "relatedToolsSubtitle": "Choisissez l’instrument adapté pour étudier, vous entraîner ou animer une réunion.",
+    "footerCopyright": "© 2026 thecronometro.net. Outils de mesure du temps gratuits en ligne.",
+    "footerNote": "Sans inscription, sans cookies publicitaires et utilisable hors ligne (PWA).",
+    "offlineBadge": "Mode hors ligne actif",
+    "installApp": "Installer l’app",
+    "installIosTitle": "Installer sur iPhone ou iPad",
+    "installIosStep1": "1. Touchez le bouton Partager dans la barre Safari.",
+    "installIosStep2": "2. Faites défiler et choisissez « Sur l’écran d’accueil ».",
+    "close": "Fermer",
+    "notFoundTitle": "Page introuvable (404)",
+    "notFoundDescription": "L’adresse demandée n’existe pas ou a été déplacée.",
+    "notFoundBackHome": "Retour au chronomètre en ligne",
+    "menuLabel": "Ouvrir le menu",
+    "allToolsLabel": "Tous les outils"
+  },
+  "tool": {
+    "statusReady": "Prêt",
+    "statusRunning": "En cours",
+    "statusPaused": "En pause",
+    "statusFinished": "Terminé",
+    "start": "Démarrer",
+    "pause": "Pause",
+    "resume": "Reprendre",
+    "reset": "Réinitialiser",
+    "lap": "Tour",
+    "fullscreen": "Plein écran",
+    "exitFullscreen": "Quitter le plein écran",
+    "soundOn": "Son activé",
+    "soundOff": "Son coupé",
+    "copyLaps": "Copier les tours",
+    "copied": "Copié",
+    "exportCsv": "Exporter CSV",
+    "clearLaps": "Effacer",
+    "lapColIndex": "#",
+    "lapColSplit": "Intermédiaire",
+    "lapColTotal": "Total",
+    "lapBest": "Meilleur",
+    "lapWorst": "Plus lent",
+    "lapsSummaryAvg": "Moyenne",
+    "lapsEmpty": "Appuyez sur « Tour » ou sur la touche L pendant le décompte pour enregistrer un temps.",
+    "shortcutsLabel": "Raccourcis clavier",
+    "shortcutSpace": "Espace : démarrer / pause",
+    "shortcutLap": "L : enregistrer un tour",
+    "shortcutReset": "R : réinitialiser",
+    "shortcutFullscreen": "F : plein écran",
+    "presetsLabel": "Préréglages",
+    "customDurationLabel": "Durée personnalisée",
+    "applyDuration": "Appliquer",
+    "hoursShort": "h",
+    "minutesShort": "min",
+    "secondsShort": "s",
+    "eventLabelPlaceholder": "Libellé optionnel (ex. Examen, Cuisson, Exposé)",
+    "alarmFinished": "Temps écoulé !",
+    "dismissAlarm": "Arrêter l’alarme",
+    "pomodoroFocus": "Concentration",
+    "pomodoroShortBreak": "Pause courte",
+    "pomodoroLongBreak": "Pause longue",
+    "pomodoroSession": "Cycle",
+    "pomodoroCompleted": "Pomodoros aujourd’hui",
+    "pomodoroAutoNext": "Enchaîner automatiquement le bloc suivant",
+    "pomodoroSkip": "Passer la phase",
+    "studyBlock25": "25/5 Classique",
+    "studyBlock50": "50/10 Concours",
+    "studyBlock90": "90/20 Approfondi",
+    "studySubjectPlaceholder": "Matière ou sujet (ex. Droit, Anglais)",
+    "studyMinutesToday": "Minutes étudiées aujourd’hui",
+    "wakeLockActive": "Écran maintenu allumé"
+  },
+  "contactForm": {
+    "nameLabel": "Nom",
+    "namePlaceholder": "Votre nom",
+    "emailLabel": "E-mail",
+    "emailPlaceholder": "vous@exemple.fr",
+    "topicLabel": "Sujet",
+    "topics": [
+      "Suggestion",
+      "Signaler un bug",
+      "Partenariat",
+      "Confidentialité"
+    ],
+    "messageLabel": "Message",
+    "messagePlaceholder": "Décrivez votre demande ou précisez votre appareil et navigateur.",
+    "submitLabel": "Ouvrir dans ma messagerie",
+    "copyEmailLabel": "Copier l’adresse e-mail",
+    "emailCopied": "E-mail copié",
+    "directEmail": "hola@thecronometro.net",
+    "successTitle": "Brouillon prêt",
+    "successBody": "Votre messagerie va ouvrir un message vers hola@thecronometro.net.",
+    "errorMissing": "Veuillez saisir votre nom et votre message."
+  },
+  "navLinks": [
+    {
+      "pageId": "home",
+      "label": "Chronomètre"
+    },
+    {
+      "pageId": "timer",
+      "label": "Minuteur"
+    },
+    {
+      "pageId": "pomodoro",
+      "label": "Pomodoro"
+    },
+    {
+      "pageId": "study",
+      "label": "Étude"
+    },
+    {
+      "pageId": "big",
+      "label": "Grand écran"
+    }
+  ],
+  "footerToolLinks": [
+    "home",
+    "timer",
+    "pomodoro",
+    "study",
+    "big",
+    "digital",
+    "countdown"
+  ],
+  "footerInfoLinks": [
+    "about",
+    "contact",
+    "privacy",
+    "terms"
+  ],
+  "tools": {
+    "home": {
+      "navLabel": "Chronomètre",
+      "breadcrumbLabel": "Chronomètre en ligne",
+      "seoTitle": "Chronomètre en Ligne Gratuit et Précis | thecronometro.net",
+      "seoDescription": "Chronomètre en ligne gratuit avec centièmes de seconde, temps intermédiaires, plein écran et raccourcis clavier. Fonctionne hors ligne.",
+      "h1": "Chronomètre en ligne gratuit",
+      "ogSubtitle": "Centièmes de seconde · Temps au tour · Mode plein écran",
+      "appName": "Chronomètre en ligne — thecronometro.net",
+      "featureList": [
+        "Précision au centième via performance.now()",
+        "Tours illimités avec temps intermédiaire et cumulé",
+        "Export CSV et copie rapide",
+        "Raccourcis clavier et fonctionnement hors ligne"
+      ],
+      "directAnswerTitle": "Qu’est-ce que ce chronomètre en ligne ?",
+      "directAnswer": "Ce chronomètre en ligne est un outil gratuit qui mesure le temps écoulé depuis zéro au centième de seconde directement dans votre navigateur. Il permet de démarrer, mettre en pause, reprendre et enregistrer des tours sur ordinateur ou mobile sans dérive ni inscription.",
+      "howTo": {
+        "title": "Comment utiliser le chronomètre en ligne",
+        "description": "Mesurez vos temps et exportez vos résultats en quatre étapes.",
+        "steps": [
+          {
+            "name": "Appuyez sur Démarrer ou Espace",
+            "text": "Cliquez sur Démarrer ou utilisez la barre d’espace pour lancer le compteur."
+          },
+          {
+            "name": "Enregistrez des temps au tour",
+            "text": "Cliquez sur Tour ou appuyez sur L pour sauvegarder chaque passage."
+          },
+          {
+            "name": "Passez en plein écran",
+            "text": "Appuyez sur F pour afficher les chiffres en grand format."
+          },
+          {
+            "name": "Exportez vos données",
+            "text": "Copiez la liste ou téléchargez le fichier CSV."
+          }
+        ]
+      },
+      "qaBlocks": [
+        {
+          "question": "Comment le chronomètre évite-t-il tout retard en arrière-plan ?",
+          "directAnswer": "Au lieu d’additionner des intervalles ralentis par les navigateurs, notre moteur lit l’horloge monotone haute résolution performance.now() à chaque image. Changer d’onglet ne fausse jamais la mesure.",
+          "detail": "L’état actif et les tours sont aussi conservés dans le stockage local."
+        },
+        {
+          "question": "Quelle différence entre chronomètre et minuteur ?",
+          "directAnswer": "Le chronomètre compte en avant depuis 00:00:00.00 pour mesurer la durée d’une action. Le minuteur décompte depuis une durée choisie jusqu’à zéro puis déclenche une alarme.",
+          "detail": "Utilisez le chronomètre pour le sport et le minuteur pour la cuisine ou les pauses."
+        },
+        {
+          "question": "Le chronomètre fonctionne-t-il sans connexion internet ?",
+          "directAnswer": "Oui. Une fois la page chargée, tout le calcul reste local sur votre appareil. Installé en PWA, il reste disponible même en mode avion.",
+          "detail": "Aucune donnée n’est transmise à un serveur."
+        }
+      ],
+      "comparison": {
+        "title": "Comparatif des outils de mesure du temps",
+        "headers": [
+          "Outil",
+          "Sens",
+          "Atout clé",
+          "Usage idéal"
+        ],
+        "rows": [
+          [
+            "Chronomètre en ligne",
+            "00:00 → avant",
+            "Tours intermédiaires et centièmes",
+            "Sport, laboratoire, tests"
+          ],
+          [
+            "Minuteur",
+            "Durée → 00:00",
+            "Préréglages rapides et alarme",
+            "Cuisine, pauses, jeux"
+          ],
+          [
+            "Compte à rebours",
+            "Cible → 00:00",
+            "Libellé visible et barre de progression",
+            "Conférences, examens"
+          ]
+        ]
+      },
+      "useCases": {
+        "title": "Cas d’usage courants",
+        "items": [
+          {
+            "category": "Sport et musculation",
+            "tip": "Mesurez vos temps de repos ou chaque kilomètre avec le bouton Tour."
+          },
+          {
+            "category": "Révisions et concours",
+            "tip": "Chronométrez vos exercices blancs sans distractions sur téléphone."
+          },
+          {
+            "category": "Cuisine et café",
+            "tip": "Gardez l’écran allumé automatiquement pendant vos préparations."
+          },
+          {
+            "category": "Présentations",
+            "tip": "Suivez les temps de parole puis exportez le tableau CSV."
+          }
+        ]
+      },
+      "faqTitle": "Questions fréquentes sur le chronomètre",
+      "faqs": [
+        {
+          "question": "Ce chronomètre en ligne est-il gratuit ?",
+          "answer": "Oui, toutes les fonctions sont gratuites et illimitées sans compte."
+        },
+        {
+          "question": "Que se passe-t-il si j’actualise la page ?",
+          "answer": "Le temps et les tours enregistrés sont sauvegardés localement et restaurés automatiquement."
+        },
+        {
+          "question": "L’écran du mobile reste-t-il allumé ?",
+          "answer": "Oui, via l’API Screen Wake Lock sur les navigateurs compatibles pendant le décompte."
+        },
+        {
+          "question": "Quels raccourcis clavier sont disponibles ?",
+          "answer": "Espace pour démarrer/pause, L pour un tour, R pour réinitialiser et F pour le plein écran."
+        },
+        {
+          "question": "Comment récupérer mes temps de passage ?",
+          "answer": "Cliquez sur « Copier les tours » ou « Exporter CSV » sous le tableau."
+        }
+      ]
+    },
+    "big": {
+      "navLabel": "Grand écran",
+      "breadcrumbLabel": "Grand chronomètre",
+      "seoTitle": "Grand Chronomètre en Ligne Plein Écran | thecronometro.net",
+      "seoDescription": "Chronomètre géant lisible à distance en plein écran pour salles de classe, gymnases, examens et présentations. Gratuit et sans publicité intrusive.",
+      "h1": "Grand chronomètre en ligne",
+      "ogSubtitle": "Chiffres géants · Lecture à distance · Plein écran",
+      "appName": "Grand chronomètre — thecronometro.net",
+      "featureList": [
+        "Chiffres géants à contraste élevé",
+        "Mode plein écran en un clic",
+        "Police tabulaire stable sans tremblement",
+        "Thème sombre ou clair"
+      ],
+      "directAnswerTitle": "À quoi sert un grand chronomètre en ligne ?",
+      "directAnswer": "Un grand chronomètre affiche le temps en très grands caractères lisibles depuis le fond d’une salle de classe, d’une salle de sport ou d’un amphithéâtre, tout en empêchant la mise en veille de l’écran.",
+      "howTo": {
+        "title": "Comment projeter le chronomètre géant",
+        "description": "Configurez votre affichage en quelques secondes.",
+        "steps": [
+          {
+            "name": "Activez le plein écran",
+            "text": "Cliquez sur Plein écran ou appuyez sur F."
+          },
+          {
+            "name": "Choisissez le bon thème",
+            "text": "Sombre pour les salles peu éclairées, clair pour les tableaux très lumineux."
+          },
+          {
+            "name": "Pilotez au clavier",
+            "text": "Utilisez Espace et L à distance sans chercher la souris."
+          }
+        ]
+      },
+      "qaBlocks": [
+        {
+          "question": "Pourquoi les chiffres ne bougent-ils pas horizontalement ?",
+          "directAnswer": "Nous utilisons des chiffres tabulaires à largeur fixe afin que le 1 et le 8 occupent exactement la même largeur, évitant toute vibration visuelle."
+        },
+        {
+          "question": "L’écran reste-t-il actif sur projecteur ou tablette ?",
+          "directAnswer": "Oui, la Screen Wake Lock API garde l’écran éveillé tant que le chronomètre tourne."
+        },
+        {
+          "question": "Est-il adapté aux écrans 4K et aux mobiles en paysage ?",
+          "directAnswer": "Oui, la taille des caractères s’adapte automatiquement de 360 px aux grands téléviseurs."
+        }
+      ],
+      "comparison": {
+        "title": "Comparatif des affichages",
+        "headers": [
+          "Mode",
+          "Taille",
+          "Tours",
+          "Usage"
+        ],
+        "rows": [
+          [
+            "Grand chronomètre",
+            "Maximale",
+            "Compacte",
+            "Salles, sport"
+          ],
+          [
+            "Standard",
+            "Équilibrée",
+            "Complète",
+            "Quotidien"
+          ],
+          [
+            "Numérique",
+            "Technique",
+            "Statistiques",
+            "Tests"
+          ]
+        ]
+      },
+      "useCases": {
+        "title": "Usages recommandés",
+        "items": [
+          {
+            "category": "Cours et examens",
+            "tip": "Affichez un repère calme et lisible pour toute la classe."
+          },
+          {
+            "category": "Entraînement collectif",
+            "tip": "Projetez le chrono sur l’écran de la salle."
+          }
+        ]
+      },
+      "faqTitle": "Questions fréquentes",
+      "faqs": [
+        {
+          "question": "Comment quitter le plein écran ?",
+          "answer": "Appuyez sur Échap, F ou cliquez sur Quitter le plein écran."
+        },
+        {
+          "question": "Les tours restent-ils visibles ?",
+          "answer": "Oui, directement sous les boutons principaux."
+        },
+        {
+          "question": "Fonctionne-t-il en mode paysage sur smartphone ?",
+          "answer": "Oui, les chiffres s’élargissent automatiquement."
+        },
+        {
+          "question": "Puis-je couper le son ?",
+          "answer": "Oui, via le bouton haut-parleur en haut de l’outil."
+        },
+        {
+          "question": "Est-ce léger sur un vieil ordinateur ?",
+          "answer": "Oui, aucun script lourd n’est chargé."
+        }
+      ]
+    },
+    "digital": {
+      "navLabel": "Numérique",
+      "breadcrumbLabel": "Chronomètre numérique",
+      "seoTitle": "Chronomètre Numérique en Ligne avec Centièmes | thecronometro.net",
+      "seoDescription": "Chronomètre numérique précis au centième de seconde avec calcul automatique du meilleur tour, du plus lent et de la moyenne, plus export CSV.",
+      "h1": "Chronomètre numérique en ligne",
+      "ogSubtitle": "Précision 0,01 s · Statistiques de tours · Export CSV",
+      "appName": "Chronomètre numérique — thecronometro.net",
+      "featureList": [
+        "Affichage HH:MM:SS.cc net",
+        "Calcul meilleur, pire et moyenne",
+        "Horloge monotone du navigateur",
+        "Export CSV direct"
+      ],
+      "directAnswerTitle": "Qu’apporte un chronomètre numérique en ligne ?",
+      "directAnswer": "Un chronomètre numérique affiche l’heure exacte au centième de seconde sans ambiguïté de lecture et calcule automatiquement les écarts, la moyenne, le meilleur tour et le plus lent.",
+      "howTo": {
+        "title": "Comment analyser vos passages",
+        "description": "Capturez des temps réguliers et exportez-les.",
+        "steps": [
+          {
+            "name": "Lancez la mesure",
+            "text": "Cliquez sur Démarrer pour suivre secondes et centièmes."
+          },
+          {
+            "name": "Marquez chaque segment",
+            "text": "Appuyez sur L pour obtenir l’intermédiaire et le cumul."
+          },
+          {
+            "name": "Comparez et exportez",
+            "text": "Repérez votre meilleur tour et téléchargez le CSV."
+          }
+        ]
+      },
+      "qaBlocks": [
+        {
+          "question": "Quelle est la précision réelle ?",
+          "directAnswer": "Le calcul s’appuie sur performance.now() avec résolution inférieure à la milliseconde, rafraîchi à 60 Hz via requestAnimationFrame."
+        },
+        {
+          "question": "Différence entre temps intermédiaire et total ?",
+          "directAnswer": "L’intermédiaire mesure uniquement le tour courant ; le total indique la durée écoulée depuis le départ."
+        },
+        {
+          "question": "Convient-il aux tests techniques ?",
+          "directAnswer": "Oui, notamment grâce à l’export CSV instantané."
+        }
+      ],
+      "comparison": {
+        "title": "Comparatif technique",
+        "headers": [
+          "Fonction",
+          "Numérique",
+          "Minuteur",
+          "Pomodoro"
+        ],
+        "rows": [
+          [
+            "Résolution",
+            "0,01 s",
+            "1 s",
+            "1 s"
+          ],
+          [
+            "Tours",
+            "Illimités",
+            "Non",
+            "Cycles"
+          ],
+          [
+            "CSV",
+            "Inclus",
+            "Non",
+            "Résumé local"
+          ]
+        ]
+      },
+      "useCases": {
+        "title": "Applications pratiques",
+        "items": [
+          {
+            "category": "Natation et piste",
+            "tip": "Comparez chaque série et détectez la baisse de rythme."
+          },
+          {
+            "category": "Tests QA et atelier",
+            "tip": "Mesurez des temps de cycle et exportez en tableur."
+          }
+        ]
+      },
+      "faqTitle": "Questions fréquentes",
+      "faqs": [
+        {
+          "question": "Comment sont choisis meilleur et pire tour ?",
+          "answer": "Dès deux tours enregistrés, le plus court et le plus long sont marqués."
+        },
+        {
+          "question": "Y a-t-il une limite de tours ?",
+          "answer": "Non, vous pouvez enregistrer des centaines de passages."
+        },
+        {
+          "question": "Que contient le CSV ?",
+          "answer": "Numéro de tour, intermédiaire, total et valeurs en millisecondes."
+        },
+        {
+          "question": "L’heure système perturbe-t-elle le chrono ?",
+          "answer": "Non, l’horloge monotone ne recule jamais."
+        },
+        {
+          "question": "Fonctionne-t-il sur Mac, Windows et mobile ?",
+          "answer": "Oui, sur tout navigateur récent."
+        }
+      ]
+    },
+    "timer": {
+      "navLabel": "Minuteur",
+      "breadcrumbLabel": "Minuteur en ligne",
+      "seoTitle": "Minuteur en Ligne Gratuit avec Alarme | thecronometro.net",
+      "seoDescription": "Minuteur gratuit avec alarme sonore Web Audio, raccourcis (5, 10, 25, 45, 60 min), durée personnalisée et temps restant dans l’onglet.",
+      "h1": "Minuteur en ligne avec alarme",
+      "ogSubtitle": "Raccourcis rapides · Durée libre · Alarme intégrée",
+      "appName": "Minuteur en ligne — thecronometro.net",
+      "featureList": [
+        "Préréglages 5, 10, 25, 45 et 60 min",
+        "Saisie manuelle H:M:S",
+        "Alarme Web Audio sans fichier MP3",
+        "Compte à rebours dans le titre d’onglet"
+      ],
+      "directAnswerTitle": "Qu’est-ce qu’un minuteur en ligne ?",
+      "directAnswer": "Un minuteur en ligne est un compte à rebours gratuit qui vous avertit par un signal sonore et visuel lorsque la durée définie atteint zéro, avec raccourcis rapides et affichage du temps restant dans l’onglet.",
+      "howTo": {
+        "title": "Comment régler le minuteur",
+        "description": "Lancez votre décompte en deux clics.",
+        "steps": [
+          {
+            "name": "Choisissez une durée",
+            "text": "Cliquez sur 5, 10, 25, 45 ou 60 min ou saisissez votre durée exacte."
+          },
+          {
+            "name": "Vérifiez le son",
+            "text": "Laissez le haut-parleur actif pour entendre la sonnerie finale."
+          },
+          {
+            "name": "Démarrez et changez d’onglet",
+            "text": "Le temps restant reste visible dans le titre de la fenêtre."
+          }
+        ]
+      },
+      "qaBlocks": [
+        {
+          "question": "Comment fonctionne l’alarme sans téléchargement audio ?",
+          "directAnswer": "Le son est synthétisé localement via la Web Audio API au moment exact où le compteur atteint zéro, même hors ligne."
+        },
+        {
+          "question": "Puis-je voir le temps restant depuis un autre onglet ?",
+          "directAnswer": "Oui, le titre de l’onglet est mis à jour en direct pendant le décompte."
+        },
+        {
+          "question": "Le minuteur retarde-t-il en arrière-plan ?",
+          "directAnswer": "Non, l’heure cible est mémorisée dès le démarrage et vérifiée à tout instant."
+        }
+      ],
+      "comparison": {
+        "title": "Quel outil choisir ?",
+        "headers": [
+          "Besoin",
+          "Outil",
+          "Atout",
+          "Alternative"
+        ],
+        "rows": [
+          [
+            "Cuisine et pauses",
+            "Minuteur",
+            "Boutons rapides et alarme",
+            "Compte à rebours"
+          ],
+          [
+            "Travail 25/5",
+            "Pomodoro",
+            "Alternance automatique",
+            "Minuteur étude"
+          ],
+          [
+            "Mesurer une durée",
+            "Chronomètre",
+            "Comptage avant et tours",
+            "Numérique"
+          ]
+        ]
+      },
+      "useCases": {
+        "title": "Idées d’utilisation",
+        "items": [
+          {
+            "category": "Cuisine",
+            "tip": "Surveillez cuissons et infusions sans salir votre téléphone."
+          },
+          {
+            "category": "Réunions",
+            "tip": "Cadrez vos points d’équipe en 15 minutes."
+          }
+        ]
+      },
+      "faqTitle": "Questions fréquentes",
+      "faqs": [
+        {
+          "question": "Quelle est la durée maximale ?",
+          "answer": "Jusqu’à 99 heures, 59 minutes et 59 secondes."
+        },
+        {
+          "question": "L’alarme sonne-t-elle si l’ordinateur est en veille ?",
+          "answer": "Non, gardez l’appareil actif pour les longs décomptes."
+        },
+        {
+          "question": "Comment arrêter la sonnerie ?",
+          "answer": "Cliquez sur « Arrêter l’alarme » ou Réinitialiser."
+        },
+        {
+          "question": "Puis-je mettre en pause ?",
+          "answer": "Oui, puis reprendre à tout moment."
+        },
+        {
+          "question": "Fonctionne-t-il sur iPhone et Android ?",
+          "answer": "Oui, vérifiez simplement que le mode silencieux physique n’est pas activé."
+        }
+      ]
+    },
+    "countdown": {
+      "navLabel": "Compte à rebours",
+      "breadcrumbLabel": "Compte à rebours",
+      "seoTitle": "Compte à Rebours en Ligne Gratuit | thecronometro.net",
+      "seoDescription": "Compte à rebours personnalisable avec titre d’événement, barre de progression visuelle, mode plein écran et alarme. Parfait pour conférences et cours.",
+      "h1": "Compte à rebours en ligne",
+      "ogSubtitle": "Libellé d’événement · Barre de progression · Alarme",
+      "appName": "Compte à rebours — thecronometro.net",
+      "featureList": [
+        "Libellé modifiable au-dessus du compteur",
+        "Barre de progression visuelle",
+        "Plein écran sans publicité gênante",
+        "Fonctionne hors ligne"
+      ],
+      "directAnswerTitle": "Pourquoi utiliser ce compte à rebours en ligne ?",
+      "directAnswer": "Ce compte à rebours affiche clairement le temps restant avant une échéance avec un libellé personnalisable et une barre de progression, idéal pour les présentations, ateliers, examens et directs.",
+      "howTo": {
+        "title": "Lancer un compte à rebours clair",
+        "description": "Affichez l’événement et le temps restant en plein écran.",
+        "steps": [
+          {
+            "name": "Ajoutez un libellé",
+            "text": "Indiquez « Pause café » ou « Questions » pour informer le public."
+          },
+          {
+            "name": "Réglez la durée",
+            "text": "Utilisez un raccourci ou saisissez heures, minutes et secondes."
+          },
+          {
+            "name": "Affichez en plein écran",
+            "text": "Appuyez sur F pour projeter sans barres inutiles."
+          }
+        ]
+      },
+      "qaBlocks": [
+        {
+          "question": "Différence entre minuteur et compte à rebours ?",
+          "directAnswer": "Cette vue ajoute un titre d’activité visible et une barre d’avancement pensée pour le partage d’écran et les salles."
+        },
+        {
+          "question": "Puis-je l’utiliser dans OBS ou en visioconférence ?",
+          "directAnswer": "Oui, le thème sombre sobre se capture facilement en fenêtre dédiée."
+        },
+        {
+          "question": "La progression reste-t-elle exacte ?",
+          "directAnswer": "Oui, elle est recalculée sur l’horloge système."
+        }
+      ],
+      "comparison": {
+        "title": "Modes décompteurs",
+        "headers": [
+          "Vue",
+          "Direction",
+          "Spécificité",
+          "Contexte"
+        ],
+        "rows": [
+          [
+            "Compte à rebours",
+            "Vers 00:00",
+            "Libellé et barre",
+            "Conférences, classes"
+          ],
+          [
+            "Minuteur",
+            "Vers 00:00",
+            "Boutons minutes",
+            "Cuisine"
+          ],
+          [
+            "Pomodoro",
+            "25/5/15",
+            "Cycles",
+            "Concentration"
+          ]
+        ]
+      },
+      "useCases": {
+        "title": "Exemples concrets",
+        "items": [
+          {
+            "category": "Conférences et pitchs",
+            "tip": "Placez l’écran face à l’orateur en plein écran."
+          },
+          {
+            "category": "Ateliers en groupe",
+            "tip": "Indiquez le nom de l’exercice en cours sur le projecteur."
+          }
+        ]
+      },
+      "faqTitle": "Questions fréquentes",
+      "faqs": [
+        {
+          "question": "Puis-je modifier la durée avant de lancer ?",
+          "answer": "Oui, à l’arrêt ou en pause."
+        },
+        {
+          "question": "Des pop-ups cachent-ils les chiffres ?",
+          "answer": "Jamais."
+        },
+        {
+          "question": "Puis-je couper le son ?",
+          "answer": "Oui, en un clic sur l’icône son."
+        },
+        {
+          "question": "Le libellé est-il sauvegardé ?",
+          "answer": "Oui, localement dans votre navigateur."
+        },
+        {
+          "question": "Fonctionne-t-il hors ligne ?",
+          "answer": "Oui grâce au cache PWA."
+        }
+      ]
+    },
+    "pomodoro": {
+      "navLabel": "Pomodoro",
+      "breadcrumbLabel": "Minuteur Pomodoro",
+      "seoTitle": "Minuteur Pomodoro en Ligne 25/5 Gratuit | thecronometro.net",
+      "seoDescription": "Minuteur Pomodoro gratuit avec cycles de 25 min de concentration, 5 min de pause et grande pause de 15 min toutes les 4 sessions.",
+      "h1": "Minuteur Pomodoro en ligne",
+      "ogSubtitle": "Cycles 25 / 5 / 15 · Compteur quotidien · Zéro distraction",
+      "appName": "Minuteur Pomodoro — thecronometro.net",
+      "featureList": [
+        "Cycles 25 / 5 / 15 prêts à l’emploi",
+        "Suivi des 4 blocs et total du jour",
+        "Enchaînement automatique optionnel",
+        "Signal doux en fin de phase"
+      ],
+      "directAnswerTitle": "Qu’est-ce que le minuteur Pomodoro ?",
+      "directAnswer": "Le minuteur Pomodoro alterne 25 minutes de travail concentré et 5 minutes de pause, avec une pause longue de 15 minutes après quatre cycles complets afin de maintenir l’attention sans épuisement.",
+      "howTo": {
+        "title": "Appliquer la méthode Pomodoro",
+        "description": "Travaillez par blocs structurés en 4 étapes.",
+        "steps": [
+          {
+            "name": "Choisissez une tâche précise",
+            "text": "Définissez votre objectif pour les 25 prochaines minutes."
+          },
+          {
+            "name": "Lancez le bloc Concentration",
+            "text": "Travaillez sans interruption jusqu’au signal."
+          },
+          {
+            "name": "Prenez 5 minutes de pause",
+            "text": "Quittez l’écran des yeux pendant cinq minutes."
+          },
+          {
+            "name": "Faites la pause longue après 4 cycles",
+            "text": "Profitez de 15 minutes de récupération après 4 blocs."
+          }
+        ]
+      },
+      "qaBlocks": [
+        {
+          "question": "Comment fonctionne le rythme 25/5/15 ?",
+          "directAnswer": "Inventée par Francesco Cirillo, la technique enchaîne 4 blocs de 25 min séparés par 5 min de repos, suivis d’une pause longue de 15 min."
+        },
+        {
+          "question": "Pourquoi est-ce efficace contre la procrastination ?",
+          "directAnswer": "S’engager pour seulement 25 minutes réduit l’effort mental pour démarrer."
+        },
+        {
+          "question": "Puis-je utiliser des blocs de 50 minutes ?",
+          "directAnswer": "Oui, essayez aussi notre minuteur d’étude avec formats 50/10 et 90/20."
+        }
+      ],
+      "comparison": {
+        "title": "Rythmes de productivité",
+        "headers": [
+          "Méthode",
+          "Travail",
+          "Pause",
+          "Idéal pour"
+        ],
+        "rows": [
+          [
+            "Pomodoro",
+            "25 min",
+            "5 min (15 min / 4)",
+            "Lecture, tâches difficiles"
+          ],
+          [
+            "Bloc 50/10",
+            "50 min",
+            "10 min",
+            "Concours, rédaction"
+          ],
+          [
+            "Ultradiano 90/20",
+            "90 min",
+            "20 min",
+            "Code, recherche"
+          ]
+        ]
+      },
+      "useCases": {
+        "title": "Quand l’utiliser",
+        "items": [
+          {
+            "category": "Examens",
+            "tip": "Alternez fiches de cours et QCM par blocs de 25 minutes."
+          },
+          {
+            "category": "Télétravail",
+            "tip": "Traitez vos e-mails en un seul bloc dédié."
+          }
+        ]
+      },
+      "faqTitle": "Questions fréquentes",
+      "faqs": [
+        {
+          "question": "Le compteur du jour est-il enregistré ?",
+          "answer": "Oui, localement dans votre navigateur."
+        },
+        {
+          "question": "La pause peut-elle démarrer seule ?",
+          "answer": "Oui, cochez l’option d’enchaînement automatique."
+        },
+        {
+          "question": "Que faire si je suis interrompu ?",
+          "answer": "Mettez en pause ou recommencez un cycle propre."
+        },
+        {
+          "question": "Dois-je vraiment prendre la pause ?",
+          "answer": "Oui, elle préserve la concentration sur la durée."
+        },
+        {
+          "question": "Y a-t-il une musique lourde ?",
+          "answer": "Non, uniquement un signal discret de fin de phase."
+        }
+      ]
+    },
+    "study": {
+      "navLabel": "Étude",
+      "breadcrumbLabel": "Minuteur d’étude",
+      "seoTitle": "Minuteur pour Étudier (25/5, 50/10, 90/20) | thecronometro.net",
+      "seoDescription": "Minuteur d’étude gratuit avec blocs 25/5, 50/10 et 90/20, champ matière et compteur de minutes étudiées aujourd’hui.",
+      "h1": "Minuteur pour étudier en ligne",
+      "ogSubtitle": "Blocs 25/5 · 50/10 · 90/20 · Suivi quotidien local",
+      "appName": "Minuteur d’étude — thecronometro.net",
+      "featureList": [
+        "Modèles 25/5, 50/10 et 90/20 en un clic",
+        "Champ pour noter la matière étudiée",
+        "Compteur de minutes étudiées ce jour",
+        "Thème sombre reposant"
+      ],
+      "directAnswerTitle": "Qu’est-ce qu’un minuteur pour étudier ?",
+      "directAnswer": "Ce minuteur d’étude propose des blocs adaptés aux révisions (25/5, 50/10 ou 90/20), un libellé pour votre matière et un suivi automatique de vos minutes nettes d’étude quotidiennes sur votre appareil.",
+      "howTo": {
+        "title": "Organiser sa session d’étude",
+        "description": "Mesurez vos heures de révision sans distraction.",
+        "steps": [
+          {
+            "name": "Indiquez la matière",
+            "text": "Notez le chapitre ou la matière travaillée."
+          },
+          {
+            "name": "Choisissez le format",
+            "text": "25/5, 50/10 ou 90/20 selon votre énergie."
+          },
+          {
+            "name": "Cumulez vos minutes",
+            "text": "Chaque bloc terminé s’ajoute à votre total du jour."
+          }
+        ]
+      },
+      "qaBlocks": [
+        {
+          "question": "Vaut-il mieux 25/5 ou 50/10 pour réviser ?",
+          "directAnswer": "Le 25/5 aide à démarrer facilement ; le 50/10 convient mieux aux dissertations et devoirs longs."
+        },
+        {
+          "question": "Pourquoi éviter l’horloge du smartphone ?",
+          "directAnswer": "Consulter son téléphone expose aux notifications qui cassent la concentration."
+        },
+        {
+          "question": "Où sont stockées mes minutes d’étude ?",
+          "directAnswer": "Uniquement en localStorage sur votre appareil, sans compte."
+        }
+      ],
+      "comparison": {
+        "title": "Guide des formats",
+        "headers": [
+          "Format",
+          "Étude",
+          "Pause",
+          "Usage"
+        ],
+        "rows": [
+          [
+            "25/5",
+            "25 min",
+            "5 min",
+            "Cartes mémoire, langues"
+          ],
+          [
+            "50/10",
+            "50 min",
+            "10 min",
+            "Cours longs, exercices"
+          ],
+          [
+            "90/20",
+            "90 min",
+            "20 min",
+            "Examens blancs"
+          ]
+        ]
+      },
+      "useCases": {
+        "title": "Conseils pour réussir",
+        "items": [
+          {
+            "category": "Bibliothèque",
+            "tip": "Coupez le son et fiez-vous à l’alerte visuelle."
+          },
+          {
+            "category": "Concours",
+            "tip": "Enchaînez quatre blocs 50/10 le matin."
+          }
+        ]
+      },
+      "faqTitle": "Questions fréquentes",
+      "faqs": [
+        {
+          "question": "Les minutes comptent-elles en pause ?",
+          "answer": "Le total augmente à chaque bloc d’étude achevé."
+        },
+        {
+          "question": "Fonctionne-t-il sur iPad ?",
+          "answer": "Oui, parfaitement adapté aux tablettes."
+        },
+        {
+          "question": "Puis-je couper la sonnerie ?",
+          "answer": "Oui, en un clic."
+        },
+        {
+          "question": "Qu’est-ce que le cycle 90/20 ?",
+          "answer": "Un rythme ultradien de 90 min d’attention suivies de 20 min de repos."
+        },
+        {
+          "question": "Faut-il un compte ?",
+          "answer": "Non, tout fonctionne sans inscription."
+        }
+      ]
+    }
+  },
+  "info": {
+    "about": {
+      "navLabel": "À propos",
+      "breadcrumbLabel": "À propos",
+      "seoTitle": "À propos de thecronometro.net",
+      "seoDescription": "Découvrez comment thecronometro.net garantit une précision au centième, le respect de la vie privée et le mode hors ligne.",
+      "h1": "À propos de thecronometro.net",
+      "lead": "Des outils de temps rapides, fiables et sans distraction.",
+      "sections": [
+        {
+          "heading": "Notre approche technique",
+          "paragraphs": [
+            "Nous utilisons performance.now() et requestAnimationFrame pour éviter toute dérive.",
+            "Les données restent localement sur votre appareil."
+          ]
+        }
+      ]
+    },
+    "contact": {
+      "navLabel": "Contact",
+      "breadcrumbLabel": "Contact",
+      "seoTitle": "Contact | thecronometro.net",
+      "seoDescription": "Contactez l’équipe thecronometro.net pour toute suggestion ou question.",
+      "h1": "Contact",
+      "lead": "Une suggestion ou un bug à signaler ? Écrivez-nous.",
+      "sections": [
+        {
+          "heading": "Nous écrire",
+          "paragraphs": [
+            "Utilisez le formulaire ci-dessous ou écrivez à hola@thecronometro.net."
+          ]
+        }
+      ]
+    },
+    "privacy": {
+      "navLabel": "Confidentialité",
+      "breadcrumbLabel": "Confidentialité",
+      "seoTitle": "Politique de confidentialité | thecronometro.net",
+      "seoDescription": "Politique de confidentialité transparente de thecronometro.net : aucun suivi, stockage local uniquement.",
+      "h1": "Politique de confidentialité",
+      "lead": "Aucun compte ni cookie publicitaire.",
+      "sections": [
+        {
+          "heading": "Stockage local uniquement",
+          "paragraphs": [
+            "Vos temps et réglages restent dans votre navigateur (localStorage) et ne sont jamais envoyés à des tiers."
+          ]
+        }
+      ]
+    },
+    "terms": {
+      "navLabel": "Conditions",
+      "breadcrumbLabel": "Conditions d’utilisation",
+      "seoTitle": "Conditions d’utilisation | thecronometro.net",
+      "seoDescription": "Conditions d’utilisation gratuites de thecronometro.net.",
+      "h1": "Conditions d’utilisation",
+      "lead": "Service gratuit et ouvert.",
+      "sections": [
+        {
+          "heading": "Usage et responsabilité",
+          "paragraphs": [
+            "Outils gratuits pour un usage personnel, scolaire et professionnel. Ne remplace pas un matériel homologué pour les compétitions officielles."
+          ]
+        }
+      ]
+    }
+  }
+}

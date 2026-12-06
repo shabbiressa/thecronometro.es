@@ -1,0 +1,1120 @@
+{
+  "site": {
+    "brand": "thecronometro.net",
+    "tagline": "Accurate browser-based timekeeping",
+    "homeBreadcrumb": "Home",
+    "skipToTool": "Skip to stopwatch",
+    "languageLabel": "Switch language",
+    "themeToLight": "Switch to light theme",
+    "themeToDark": "Switch to dark theme",
+    "updatedLabel": "Last updated",
+    "authorLine": "Written and reviewed by the thecronometro.net Editorial Team",
+    "aboutLinkText": "Read about our timing accuracy and principles",
+    "relatedToolsTitle": "More free online time tools",
+    "relatedToolsSubtitle": "Pick the exact instrument you need for studying, workouts, or presentations.",
+    "footerCopyright": "© 2026 thecronometro.net. Free online timing tools.",
+    "footerNote": "No sign-up, no tracking cookies, and installable offline as a PWA.",
+    "offlineBadge": "Offline mode active",
+    "installApp": "Install app",
+    "installIosTitle": "Install on iPhone or iPad",
+    "installIosStep1": "1. Tap the Share button in Safari's bottom toolbar.",
+    "installIosStep2": "2. Scroll down and tap \"Add to Home Screen\".",
+    "close": "Close",
+    "notFoundTitle": "Page not found (404)",
+    "notFoundDescription": "The requested page does not exist or has moved. Return to the main online stopwatch.",
+    "notFoundBackHome": "Back to online stopwatch",
+    "menuLabel": "Open menu",
+    "allToolsLabel": "All tools"
+  },
+  "tool": {
+    "statusReady": "Ready",
+    "statusRunning": "Running",
+    "statusPaused": "Paused",
+    "statusFinished": "Finished",
+    "start": "Start",
+    "pause": "Pause",
+    "resume": "Resume",
+    "reset": "Reset",
+    "lap": "Lap",
+    "fullscreen": "Fullscreen",
+    "exitFullscreen": "Exit fullscreen",
+    "soundOn": "Sound on",
+    "soundOff": "Sound off",
+    "copyLaps": "Copy laps",
+    "copied": "Copied",
+    "exportCsv": "Export CSV",
+    "clearLaps": "Clear laps",
+    "lapColIndex": "#",
+    "lapColSplit": "Split",
+    "lapColTotal": "Total",
+    "lapBest": "Fastest",
+    "lapWorst": "Slowest",
+    "lapsSummaryAvg": "Average",
+    "lapsEmpty": "Click \"Lap\" or press L while the stopwatch is running to record split times.",
+    "shortcutsLabel": "Keyboard shortcuts",
+    "shortcutSpace": "Space: start / pause",
+    "shortcutLap": "L: record lap",
+    "shortcutReset": "R: reset",
+    "shortcutFullscreen": "F: fullscreen",
+    "presetsLabel": "Quick presets",
+    "customDurationLabel": "Custom duration",
+    "applyDuration": "Apply",
+    "hoursShort": "h",
+    "minutesShort": "m",
+    "secondsShort": "s",
+    "eventLabelPlaceholder": "Optional label (e.g. Exam, Oven, Keynote)",
+    "alarmFinished": "Time is up!",
+    "dismissAlarm": "Stop alarm",
+    "pomodoroFocus": "Focus",
+    "pomodoroShortBreak": "Short break",
+    "pomodoroLongBreak": "Long break",
+    "pomodoroSession": "Cycle",
+    "pomodoroCompleted": "Pomodoros today",
+    "pomodoroAutoNext": "Auto-start next block",
+    "pomodoroSkip": "Skip phase",
+    "studyBlock25": "25/5 Classic",
+    "studyBlock50": "50/10 Deep Exam",
+    "studyBlock90": "90/20 Ultradian",
+    "studySubjectPlaceholder": "Subject or topic (e.g. Biology, Calculus)",
+    "studyMinutesToday": "Minutes studied today",
+    "wakeLockActive": "Screen awake"
+  },
+  "contactForm": {
+    "nameLabel": "Name",
+    "namePlaceholder": "Your name",
+    "emailLabel": "Email address",
+    "emailPlaceholder": "you@example.com",
+    "topicLabel": "Topic",
+    "topics": [
+      "Feature suggestion",
+      "Technical bug report",
+      "Press or partnerships",
+      "Privacy inquiry"
+    ],
+    "messageLabel": "Message",
+    "messagePlaceholder": "Tell us how we can improve the tool or share your device and browser details if reporting an issue.",
+    "submitLabel": "Open draft in email app",
+    "copyEmailLabel": "Copy contact email",
+    "emailCopied": "Email copied",
+    "directEmail": "hola@thecronometro.net",
+    "successTitle": "Email draft ready",
+    "successBody": "Your email client should open a draft addressed to hola@thecronometro.net. You can also copy the address directly.",
+    "errorMissing": "Please enter your name and a message before continuing."
+  },
+  "navLinks": [
+    {
+      "pageId": "home",
+      "label": "Stopwatch"
+    },
+    {
+      "pageId": "timer",
+      "label": "Timer"
+    },
+    {
+      "pageId": "pomodoro",
+      "label": "Pomodoro"
+    },
+    {
+      "pageId": "study",
+      "label": "Study"
+    },
+    {
+      "pageId": "big",
+      "label": "Fullscreen"
+    }
+  ],
+  "footerToolLinks": [
+    "home",
+    "timer",
+    "pomodoro",
+    "study",
+    "big",
+    "digital",
+    "countdown"
+  ],
+  "footerInfoLinks": [
+    "about",
+    "contact",
+    "privacy",
+    "terms"
+  ],
+  "tools": {
+    "home": {
+      "navLabel": "Stopwatch",
+      "breadcrumbLabel": "Online stopwatch",
+      "seoTitle": "Free Online Stopwatch with Laps & Centiseconds | thecronometro.net",
+      "seoDescription": "Accurate free online stopwatch with centiseconds, split laps, fullscreen mode, and keyboard shortcuts. Works offline on desktop and mobile.",
+      "h1": "Free online stopwatch",
+      "ogSubtitle": "Centisecond precision · Split laps · Fullscreen mode",
+      "appName": "Online Stopwatch — thecronometro.net",
+      "featureList": [
+        "Centisecond accuracy powered by performance.now()",
+        "Unlimited lap recording with split and cumulative totals",
+        "Automatic highlight of fastest and slowest splits",
+        "Keyboard shortcuts and fullscreen projection mode",
+        "Local state persistence across refreshes and offline PWA support"
+      ],
+      "directAnswerTitle": "What is this online stopwatch?",
+      "directAnswer": "An online stopwatch is a free browser-based digital chronograph that counts elapsed time upward from zero with centisecond precision. It lets you start, pause, resume, and log unlimited split laps on desktop or mobile without downloads, drift, or lost progress when switching tabs.",
+      "howTo": {
+        "title": "How to use the online stopwatch",
+        "description": "Measure elapsed time, log splits, and export your session in four steps.",
+        "steps": [
+          {
+            "name": "Click Start or press Space",
+            "text": "Tap \"Start\" or press the Spacebar on your keyboard to begin counting immediately."
+          },
+          {
+            "name": "Record split laps",
+            "text": "Click \"Lap\" or press L to capture each interval without stopping the main clock."
+          },
+          {
+            "name": "Pause, resume, or go fullscreen",
+            "text": "Freeze the clock at any moment or press F to expand into a high-contrast fullscreen display."
+          },
+          {
+            "name": "Copy or export laps as CSV",
+            "text": "Copy your lap table to the clipboard or download a CSV file for Excel or Google Sheets."
+          }
+        ]
+      },
+      "qaBlocks": [
+        {
+          "question": "How does this online stopwatch avoid drift in background tabs?",
+          "directAnswer": "Instead of incrementing fixed timer ticks that browsers throttle in background tabs, our engine reads the system monotonic high-resolution clock (performance.now) on every animation frame. Switching tabs or minimizing your browser never causes lost seconds.",
+          "detail": "We also store your active start timestamp in localStorage so an accidental page refresh picks up right where the clock left off."
+        },
+        {
+          "question": "What is the difference between a stopwatch and a timer?",
+          "directAnswer": "A stopwatch counts upward from 00:00:00.00 to measure how long an activity takes. A timer counts downward from a preset duration to zero and triggers an audible alert when time runs out.",
+          "detail": "Pick the stopwatch for runs, intervals, or open-ended tasks, and use the timer whenever you need a fixed deadline."
+        },
+        {
+          "question": "Does the stopwatch keep working offline?",
+          "directAnswer": "Yes. Once loaded, all timing math runs locally inside your browser with zero server calls. Installing the app as a Progressive Web App (PWA) lets you launch the stopwatch anytime, even in airplane mode.",
+          "detail": "All lap records stay strictly on your device."
+        }
+      ],
+      "comparison": {
+        "title": "Stopwatch vs. timer vs. countdown comparison",
+        "headers": [
+          "Tool",
+          "Direction",
+          "Key capability",
+          "Best used for"
+        ],
+        "rows": [
+          [
+            "Online stopwatch",
+            "00:00 → up",
+            "Split laps & centiseconds",
+            "Sports, lab tests, time tracking"
+          ],
+          [
+            "Online timer",
+            "Duration → 00:00",
+            "Quick presets & audio alarm",
+            "Cooking, breaks, board games"
+          ],
+          [
+            "Countdown timer",
+            "Target → 00:00",
+            "Event label & progress bar",
+            "Talks, exams, workshops"
+          ]
+        ]
+      },
+      "useCases": {
+        "title": "Practical ways to use the online stopwatch",
+        "items": [
+          {
+            "category": "Running and gym sets",
+            "tip": "Track rest periods or log each kilometer split with the Lap button to inspect pacing consistency."
+          },
+          {
+            "category": "Mock exams and drills",
+            "tip": "Time how long each problem set takes without unlocking your phone or seeing distracting alerts."
+          },
+          {
+            "category": "Cooking and pour-over coffee",
+            "tip": "Monitor brew ratios and cooking stages with Screen Wake Lock keeping your screen lit."
+          },
+          {
+            "category": "Classrooms and presentations",
+            "tip": "Measure speaker turns in real time and export the full lap table to CSV afterward."
+          }
+        ]
+      },
+      "faqTitle": "Online stopwatch frequently asked questions",
+      "faqs": [
+        {
+          "question": "Is this online stopwatch completely free?",
+          "answer": "Yes. Every feature — unlimited laps, CSV export, keyboard shortcuts, and fullscreen view — is free with no account required."
+        },
+        {
+          "question": "What happens if I refresh the browser tab?",
+          "answer": "Your running state and recorded laps are persisted in localStorage, so the clock resumes seamlessly after reload."
+        },
+        {
+          "question": "Will my phone screen turn off while timing?",
+          "answer": "While the stopwatch is running, we request the Screen Wake Lock API on supported browsers to keep your screen awake."
+        },
+        {
+          "question": "Which keyboard shortcuts are supported?",
+          "answer": "Press Space to start or pause, L to record a lap, R to reset, and F to toggle fullscreen."
+        },
+        {
+          "question": "How can I export my lap times?",
+          "answer": "Use the \"Copy laps\" button for plain text or \"Export CSV\" directly beneath the lap table."
+        }
+      ]
+    },
+    "big": {
+      "navLabel": "Fullscreen",
+      "breadcrumbLabel": "Big stopwatch",
+      "seoTitle": "Big Online Stopwatch Fullscreen Mode | thecronometro.net",
+      "seoDescription": "Big online stopwatch with giant high-contrast digits for fullscreen projection. Built for gyms, classrooms, projectors, and timed events.",
+      "h1": "Big online stopwatch",
+      "ogSubtitle": "Giant digits · Distance legibility · Fullscreen ready",
+      "appName": "Big Stopwatch — thecronometro.net",
+      "featureList": [
+        "Oversized high-contrast typography readable across the room",
+        "One-click fullscreen display or F keyboard shortcut",
+        "Tabular numerals with zero horizontal digit jitter",
+        "Dark and light themes tuned for projectors and daylight"
+      ],
+      "directAnswerTitle": "When should you use a big online stopwatch?",
+      "directAnswer": "A big online stopwatch displays elapsed time in oversized, high-contrast digits designed to be read from across a classroom, gym floor, or conference stage. One click expands it to fullscreen and keeps the screen awake throughout your session.",
+      "howTo": {
+        "title": "How to project the big stopwatch",
+        "description": "Set up a readable room-scale clock in seconds.",
+        "steps": [
+          {
+            "name": "Enter fullscreen mode",
+            "text": "Click \"Fullscreen\" or press F to hide browser toolbars and maximize the display."
+          },
+          {
+            "name": "Pick the best room contrast",
+            "text": "Use dark mode in dim rooms and switch to light mode on bright whiteboards or daylight screens."
+          },
+          {
+            "name": "Control from across the desk",
+            "text": "Use Space to start or pause and L to mark splits without reaching for the mouse."
+          }
+        ]
+      },
+      "qaBlocks": [
+        {
+          "question": "Why don't the giant numbers wobble as centiseconds change?",
+          "directAnswer": "We enforce tabular numerals (tabular-nums) where every digit shares the exact same character width. A narrow \"1\" occupies the same space as an \"8\", eliminating horizontal jitter on big displays.",
+          "detail": "That visual stability makes it far easier for groups to read from a distance."
+        },
+        {
+          "question": "Does the display stay awake during long tests or workouts?",
+          "directAnswer": "Yes. Pressing Start activates the browser Screen Wake Lock API on supported devices so tablets and laptops do not dim mid-session.",
+          "detail": "Pausing or resetting releases the wake lock automatically."
+        },
+        {
+          "question": "Does it scale cleanly on TVs and mobile landscape mode?",
+          "directAnswer": "Yes. Viewport-responsive sizing scales the digits proportionally from a 360px phone screen up to 4K monitors and interactive whiteboards.",
+          "detail": "Touch buttons remain large enough for reliable finger taps on classroom boards."
+        }
+      ],
+      "comparison": {
+        "title": "Big stopwatch vs. standard views",
+        "headers": [
+          "Mode",
+          "Digit scale",
+          "Lap view",
+          "Best suited for"
+        ],
+        "rows": [
+          [
+            "Big stopwatch",
+            "Maximum (fullscreen focus)",
+            "Compact below controls",
+            "Gyms, classrooms, stages"
+          ],
+          [
+            "Standard stopwatch",
+            "Balanced",
+            "Full scrollable table",
+            "Everyday timing and splits"
+          ],
+          [
+            "Digital stopwatch",
+            "Technical precision",
+            "Fastest, slowest & average",
+            "Benchmarks and lab work"
+          ]
+        ]
+      },
+      "useCases": {
+        "title": "Where the big stopwatch shines",
+        "items": [
+          {
+            "category": "Group fitness & CrossFit",
+            "tip": "Mirror onto a gym TV so every athlete can check elapsed time at a glance."
+          },
+          {
+            "category": "Exams and classroom drills",
+            "tip": "Project a calm, clutter-free clock without ads or flashing banners."
+          },
+          {
+            "category": "Rehearsals and stage cues",
+            "tip": "Track scene runtimes cleanly from a control booth or podium."
+          }
+        ]
+      },
+      "faqTitle": "Big stopwatch frequently asked questions",
+      "faqs": [
+        {
+          "question": "How do I exit fullscreen mode?",
+          "answer": "Press Escape, press F again, or click the \"Exit fullscreen\" button."
+        },
+        {
+          "question": "Are recorded laps still visible in fullscreen?",
+          "answer": "Yes, a clean lap list remains accessible right beneath the main controls."
+        },
+        {
+          "question": "Does it run smoothly on older school laptops?",
+          "answer": "Yes. The tool uses pure CSS and native browser APIs with zero heavy animation libraries."
+        },
+        {
+          "question": "Does rotating my phone horizontally enlarge the digits?",
+          "answer": "Yes, landscape orientation automatically gives the digits extra horizontal breathing room."
+        },
+        {
+          "question": "Can I mute sounds during quiet exams?",
+          "answer": "Yes, use the sound toggle button before starting to ensure silent operation."
+        }
+      ]
+    },
+    "digital": {
+      "navLabel": "Digital",
+      "breadcrumbLabel": "Digital stopwatch",
+      "seoTitle": "Digital Stopwatch Online with Centiseconds | thecronometro.net",
+      "seoDescription": "Precision digital stopwatch online with centiseconds (0.01s), automatic lap statistics (fastest, slowest, average), and instant CSV export.",
+      "h1": "Digital stopwatch online",
+      "ogSubtitle": "0.01s precision · Lap analytics · Instant CSV export",
+      "appName": "Digital Stopwatch — thecronometro.net",
+      "featureList": [
+        "Crisp HH:MM:SS.cc digital readout with tabular alignment",
+        "Fastest, slowest, and average lap calculations",
+        "Monotonic browser clock resistant to system time shifts",
+        "One-click CSV export and clipboard copy"
+      ],
+      "directAnswerTitle": "What makes a digital stopwatch ideal for precision timing?",
+      "directAnswer": "A digital stopwatch renders elapsed hours, minutes, seconds, and centiseconds in unambiguous numerals rather than analog hands. It automatically computes split intervals, cumulative totals, average pace, and fastest or slowest laps for sports, labs, and technical testing.",
+      "howTo": {
+        "title": "How to analyze splits with the digital stopwatch",
+        "description": "Capture consistent intervals and export structured timing data.",
+        "steps": [
+          {
+            "name": "Start the digital readout",
+            "text": "Click Start to watch seconds and centiseconds update smoothly at your display's refresh rate."
+          },
+          {
+            "name": "Capture splits with Lap",
+            "text": "Each lap logs both the delta since the previous mark and the overall elapsed time."
+          },
+          {
+            "name": "Inspect summary stats and export",
+            "text": "Review your fastest, slowest, and average lap directly, then export as CSV."
+          }
+        ]
+      },
+      "qaBlocks": [
+        {
+          "question": "How accurate is a browser-based digital stopwatch?",
+          "directAnswer": "The clock relies on performance.now(), a monotonic high-resolution browser timestamp unaffected by system clock adjustments. Display updates run through requestAnimationFrame to show clean centiseconds (0.01 s).",
+          "detail": "While standard screens refresh at 60 Hz (roughly every 16.6 ms), the exact moment you press Start or Lap is computed to sub-millisecond precision."
+        },
+        {
+          "question": "What is the difference between split time and total time?",
+          "directAnswer": "Split time measures only the duration of the current lap since your previous tap. Total time shows cumulative elapsed duration since you first pressed Start.",
+          "detail": "Tracking splits lets runners, swimmers, and testers spot pacing drop-offs immediately."
+        },
+        {
+          "question": "Can I use it for workshop or software QA timing?",
+          "directAnswer": "Yes, instant CSV export makes it convenient for timing user flows, assembly cycles, or reaction drills without installing dedicated desktop software.",
+          "detail": "For sanctioned sports races requiring photo-finish certification, always rely on certified hardware."
+        }
+      ],
+      "comparison": {
+        "title": "Technical comparison across modes",
+        "headers": [
+          "Capability",
+          "Digital stopwatch",
+          "Timer",
+          "Pomodoro"
+        ],
+        "rows": [
+          [
+            "Display resolution",
+            "Centiseconds (0.01 s)",
+            "Seconds (1 s)",
+            "Seconds (1 s)"
+          ],
+          [
+            "Lap recording",
+            "Unlimited splits",
+            "Not applicable",
+            "Cycle counter"
+          ],
+          [
+            "CSV export",
+            "Built in",
+            "Not needed",
+            "Daily local summary"
+          ],
+          [
+            "Audio cue",
+            "Optional click feedback",
+            "End-of-timer alarm",
+            "Phase transition chime"
+          ]
+        ]
+      },
+      "useCases": {
+        "title": "Common digital stopwatch applications",
+        "items": [
+          {
+            "category": "Track, swim, and cycling splits",
+            "tip": "Press L at each lap to spotlight your fastest interval and average pace."
+          },
+          {
+            "category": "Process & UX benchmarking",
+            "tip": "Time repetitive workflows across trials and download clean CSV columns for reporting."
+          },
+          {
+            "category": "Speedcubing and drills",
+            "tip": "Start and stop rapidly using Spacebar for instant tactile control."
+          }
+        ]
+      },
+      "faqTitle": "Digital stopwatch frequently asked questions",
+      "faqs": [
+        {
+          "question": "How are fastest and slowest laps highlighted?",
+          "answer": "Once two or more laps are logged, we compare split durations and label the shortest as \"Fastest\" and longest as \"Slowest\" with clear badges."
+        },
+        {
+          "question": "Is there a cap on how many laps I can record?",
+          "answer": "No fixed cap exists; you can log dozens or hundreds of laps cleanly inside the scrollable table."
+        },
+        {
+          "question": "Does changing my computer clock affect an active run?",
+          "answer": "No, performance.now() measures monotonic elapsed time independent of wall-clock changes."
+        },
+        {
+          "question": "What columns are included in the CSV export?",
+          "answer": "Lap index, formatted split duration, formatted cumulative time, and raw millisecond values."
+        },
+        {
+          "question": "Does it work across Windows, macOS, Linux, iOS, and Android?",
+          "answer": "Yes, it runs natively in every modern browser with zero plugins."
+        }
+      ]
+    },
+    "timer": {
+      "navLabel": "Timer",
+      "breadcrumbLabel": "Online timer",
+      "seoTitle": "Free Online Timer with Alarm & Presets | thecronometro.net",
+      "seoDescription": "Free online countdown timer with Web Audio alarm, quick presets (5, 10, 25, 45, 60 min), custom input, and live tab-title countdown.",
+      "h1": "Free online timer",
+      "ogSubtitle": "Quick presets · Custom HH:MM:SS · Built-in Web Audio alarm",
+      "appName": "Online Timer — thecronometro.net",
+      "featureList": [
+        "One-tap presets for 5, 10, 25, 45, and 60 minutes",
+        "Custom hours, minutes, and seconds input",
+        "Synthesized Web Audio alarm with zero audio file downloads",
+        "Live remaining time shown in browser tab title"
+      ],
+      "directAnswerTitle": "What is an online timer?",
+      "directAnswer": "An online timer is a free countdown tool that alerts you with a sound and visual prompt when a chosen duration reaches zero. It provides instant presets for 5, 10, 25, 45, and 60 minutes, custom hours/minutes/seconds entry, and live remaining time in your browser tab.",
+      "howTo": {
+        "title": "How to set the online timer",
+        "description": "Start a reliable countdown with alarm in seconds.",
+        "steps": [
+          {
+            "name": "Pick a preset or enter custom time",
+            "text": "Tap 5, 10, 25, 45, or 60 minutes, or type your exact hours, minutes, and seconds."
+          },
+          {
+            "name": "Check the sound toggle",
+            "text": "Keep sound enabled if you want an audible chime when the countdown hits 00:00:00."
+          },
+          {
+            "name": "Press Start and keep working",
+            "text": "Feel free to switch tabs — the remaining time stays visible right in the browser tab title."
+          }
+        ]
+      },
+      "qaBlocks": [
+        {
+          "question": "How does the alarm play without downloading audio files?",
+          "directAnswer": "The end-of-timer chime is synthesized directly inside your browser using the Web Audio API when time expires. That keeps initial page load ultra-light and ensures the alarm still works completely offline.",
+          "detail": "In quiet spaces, mute the sound button to rely strictly on the visual alert banner."
+        },
+        {
+          "question": "Can I monitor remaining time from another browser tab?",
+          "directAnswer": "Yes. While active, the timer updates document.title with the remaining minutes and seconds so you can glance at the tab strip while reading or writing elsewhere.",
+          "detail": "Once paused or reset, the original page title is restored."
+        },
+        {
+          "question": "Does background tab throttling delay the timer?",
+          "directAnswer": "No. Pressing Start locks in an exact target timestamp and checks remaining time against the system clock, so the countdown completes on schedule.",
+          "detail": "The target timestamp is also persisted in localStorage across accidental reloads."
+        }
+      ],
+      "comparison": {
+        "title": "Choosing the right time tool",
+        "headers": [
+          "Task",
+          "Best tool",
+          "Why",
+          "Alternative"
+        ],
+        "rows": [
+          [
+            "Cooking or short breaks",
+            "Online timer",
+            "Fast minute presets & end alarm",
+            "Countdown timer"
+          ],
+          [
+            "25/5 focus blocks",
+            "Pomodoro timer",
+            "Automatic focus/break cycles",
+            "Study timer"
+          ],
+          [
+            "Measuring duration",
+            "Online stopwatch",
+            "Counts up with lap splits",
+            "Digital stopwatch"
+          ]
+        ]
+      },
+      "useCases": {
+        "title": "Everyday ways to use the timer",
+        "items": [
+          {
+            "category": "Cooking & tea steeping",
+            "tip": "Set 5 or 10 minutes with one tap without touching your phone with messy hands."
+          },
+          {
+            "category": "Timeboxed meetings",
+            "tip": "Keep standups crisp at 15 minutes with a clear visual and audio wrap-up."
+          },
+          {
+            "category": "Eye-care breaks (20-20-20)",
+            "tip": "Run 20-minute reminders to look away from your monitor and rest your eyes."
+          },
+          {
+            "category": "Board games & turns",
+            "tip": "Cap player turns at 1 or 3 minutes to keep game night moving."
+          }
+        ]
+      },
+      "faqTitle": "Online timer frequently asked questions",
+      "faqs": [
+        {
+          "question": "What is the maximum duration I can set?",
+          "answer": "You can enter up to 99 hours, 59 minutes, and 59 seconds using the custom fields."
+        },
+        {
+          "question": "Will the alarm ring if my laptop goes to sleep?",
+          "answer": "Browsers cannot wake a sleeping computer; keep your device awake for long timers."
+        },
+        {
+          "question": "How do I stop the alarm once it rings?",
+          "answer": "Click the highlighted \"Stop alarm\" button or press Reset."
+        },
+        {
+          "question": "Can I pause and resume a running timer?",
+          "answer": "Yes, click Pause anytime and click Resume when you are ready to continue."
+        },
+        {
+          "question": "Does it work on iPhone and Android?",
+          "answer": "Yes. Just make sure your device's hardware mute switch is off if you want to hear the chime."
+        }
+      ]
+    },
+    "countdown": {
+      "navLabel": "Countdown",
+      "breadcrumbLabel": "Countdown timer",
+      "seoTitle": "Free Countdown Timer with Event Label | thecronometro.net",
+      "seoDescription": "Customizable online countdown timer with event label, visual progress bar, fullscreen mode, and sound alert. Built for talks, exams, and streams.",
+      "h1": "Online countdown timer",
+      "ogSubtitle": "Custom event label · Visual progress · Built-in alert",
+      "appName": "Countdown Timer — thecronometro.net",
+      "featureList": [
+        "Editable event label shown above the clock",
+        "Smooth visual progress bar tracking remaining time",
+        "Quick presets and exact second-level customization",
+        "Clean fullscreen layout for projectors and streams"
+      ],
+      "directAnswerTitle": "What is an online countdown timer?",
+      "directAnswer": "An online countdown timer visually tracks how much time remains until a specific deadline or event starts. Featuring an editable event label, visual progress bar, and clean fullscreen mode, it is built for classrooms, speaker stages, workshops, and live broadcasts.",
+      "howTo": {
+        "title": "How to run a labeled countdown",
+        "description": "Display a clear, distraction-free countdown for yourself or an audience.",
+        "steps": [
+          {
+            "name": "Add an optional label",
+            "text": "Type the session name (such as Coffee Break or Q&A) so viewers know what is being timed."
+          },
+          {
+            "name": "Set the target duration",
+            "text": "Select a quick preset or enter custom hours, minutes, and seconds."
+          },
+          {
+            "name": "Start and optionally go fullscreen",
+            "text": "Press Start and hit Fullscreen to share a clean view on a projector or screen share."
+          }
+        ]
+      },
+      "qaBlocks": [
+        {
+          "question": "How is a countdown timer different from a standard timer?",
+          "directAnswer": "Both count down to zero, but a standard timer prioritizes fast kitchen-style presets, whereas this countdown view highlights an event label and proportional progress bar tailored for shared screens, stages, and classrooms.",
+          "detail": "Your event label persists locally alongside the active countdown."
+        },
+        {
+          "question": "Why add a visible label to the countdown?",
+          "directAnswer": "During workshop breaks, classroom exercises, or livestream pre-shows, a clear label like \"Starting soon\" tells latecomers exactly what the clock refers to without interrupting the host.",
+          "detail": "You can update or clear the label anytime."
+        },
+        {
+          "question": "Can I capture this countdown in OBS or Zoom?",
+          "directAnswer": "Yes. The uncluttered dark theme and fullscreen button make it straightforward to capture as a browser window source in livestreams or video calls.",
+          "detail": "Zero pop-ups or distracting overlays ever cover the digits."
+        }
+      ],
+      "comparison": {
+        "title": "Comparing countdown modes",
+        "headers": [
+          "Mode",
+          "Direction",
+          "Highlight feature",
+          "Ideal setting"
+        ],
+        "rows": [
+          [
+            "Countdown timer",
+            "To 00:00",
+            "Event label & progress bar",
+            "Talks, workshops, streams"
+          ],
+          [
+            "Online timer",
+            "To 00:00",
+            "Fast minute presets",
+            "Cooking and everyday tasks"
+          ],
+          [
+            "Pomodoro timer",
+            "25/5/15 cycles",
+            "Session & daily counter",
+            "Focused work and study"
+          ]
+        ]
+      },
+      "useCases": {
+        "title": "Where countdown timers work best",
+        "items": [
+          {
+            "category": "Conferences & pitch nights",
+            "tip": "Place a laptop facing the speaker in fullscreen so talks finish on schedule."
+          },
+          {
+            "category": "Workshops & group sprints",
+            "tip": "Label each 10-minute breakout activity on the shared projector."
+          },
+          {
+            "category": "Livestream intros",
+            "tip": "Run a 5-minute \"Stream starting soon\" countdown cleanly in dark mode."
+          }
+        ]
+      },
+      "faqTitle": "Countdown timer frequently asked questions",
+      "faqs": [
+        {
+          "question": "Can I adjust the duration before starting?",
+          "answer": "Yes, click any preset or edit the hours, minutes, and seconds fields whenever the clock is stopped or paused."
+        },
+        {
+          "question": "Does the progress bar stay accurate if I switch tabs?",
+          "answer": "Yes, both the bar percentage and remaining seconds recalculate from the system clock."
+        },
+        {
+          "question": "Are there intrusive ads or pop-ups?",
+          "answer": "No. The countdown stage stays clean and readable at every screen size."
+        },
+        {
+          "question": "Can I silence the end alarm?",
+          "answer": "Yes, toggle off the sound button for a silent visual finish."
+        },
+        {
+          "question": "Does it work without internet access?",
+          "answer": "Yes, once cached by the PWA service worker it works offline."
+        }
+      ]
+    },
+    "pomodoro": {
+      "navLabel": "Pomodoro",
+      "breadcrumbLabel": "Pomodoro timer",
+      "seoTitle": "Free Pomodoro Timer 25/5 Online | thecronometro.net",
+      "seoDescription": "Free online Pomodoro timer with 25-minute focus blocks, 5-minute short breaks, and 15-minute long breaks every 4 cycles. Stay focused with zero clutter.",
+      "h1": "Online Pomodoro timer",
+      "ogSubtitle": "25 / 5 / 15 cycles · Session counter · Distraction-free",
+      "appName": "Pomodoro Timer — thecronometro.net",
+      "featureList": [
+        "Classic 25 min focus, 5 min short break, and 15 min long break cycles",
+        "4-cycle round indicator plus daily completed Pomodoro count",
+        "Optional auto-start between focus and break phases",
+        "Soft Web Audio chime and live tab-title countdown"
+      ],
+      "directAnswerTitle": "What is a Pomodoro timer?",
+      "directAnswer": "A Pomodoro timer is an interval timer built around the Pomodoro Technique: it alternates 25 minutes of single-task focus with 5-minute breaks, followed by a longer 15-minute rest after every four completed cycles to sustain concentration without mental burnout.",
+      "howTo": {
+        "title": "How to use the Pomodoro technique",
+        "description": "Build steady focus in four repeatable steps.",
+        "steps": [
+          {
+            "name": "Pick one concrete task",
+            "text": "Choose a single goal for the next 25 minutes and silence unrelated notifications."
+          },
+          {
+            "name": "Start your Focus block",
+            "text": "Press Start on the 25-minute Focus phase and work exclusively on that task until the chime."
+          },
+          {
+            "name": "Take a 5-minute break",
+            "text": "Step away from the screen, stretch, or grab water for five full minutes."
+          },
+          {
+            "name": "Enjoy a 15-minute long break after 4 cycles",
+            "text": "On the fourth completed cycle, the timer transitions to a 15-minute recovery break."
+          }
+        ]
+      },
+      "qaBlocks": [
+        {
+          "question": "How does the 25/5/15 Pomodoro cycle work?",
+          "directAnswer": "Developed by Francesco Cirillo, the rhythm pairs 25 minutes of uninterrupted work (one pomodoro) with a 5-minute rest. Completing four pomodoros unlocks a 15-minute long break so your brain consolidates information before starting another round.",
+          "detail": "You can toggle automatic phase transitions or skip ahead whenever a task wraps early."
+        },
+        {
+          "question": "Why are 25-minute blocks effective against procrastination?",
+          "directAnswer": "Committing to just 25 minutes lowers the mental friction of getting started on intimidating projects, while scheduled breaks prevent the quiet attention fade that happens during marathon sessions.",
+          "detail": "Counting completed Pomodoros each day also builds an honest baseline of your output."
+        },
+        {
+          "question": "What if I prefer longer 50-minute work blocks?",
+          "directAnswer": "For deep coding or exam prep, check our dedicated study timer featuring 50/10 and 90/20 templates alongside classic 25/5 cycles.",
+          "detail": "The core habit is alternating focused effort with real away-from-screen recovery."
+        }
+      ],
+      "comparison": {
+        "title": "Productivity rhythm comparison",
+        "headers": [
+          "Method",
+          "Work block",
+          "Break",
+          "Best suited for"
+        ],
+        "rows": [
+          [
+            "Classic Pomodoro",
+            "25 min",
+            "5 min (15 min every 4)",
+            "Overcoming procrastination, reading, admin"
+          ],
+          [
+            "50/10 Block",
+            "50 min",
+            "10 min",
+            "Exam prep, writing, problem sets"
+          ],
+          [
+            "90/20 Ultradian",
+            "90 min",
+            "20 min",
+            "Deep engineering, design, research"
+          ]
+        ]
+      },
+      "useCases": {
+        "title": "Best ways to apply the Pomodoro timer",
+        "items": [
+          {
+            "category": "Exam revision",
+            "tip": "Spend two cycles summarizing notes and two cycles answering practice questions."
+          },
+          {
+            "category": "Inbox & admin batches",
+            "tip": "Contain email triage inside a single 25-minute block so it never swallows your morning."
+          },
+          {
+            "category": "Coding & writing",
+            "tip": "Use the 5-minute pause to step back from tough bugs; fresh clarity often hits during breaks."
+          }
+        ]
+      },
+      "faqTitle": "Pomodoro timer frequently asked questions",
+      "faqs": [
+        {
+          "question": "Are my completed Pomodoros saved for the day?",
+          "answer": "Yes, your daily completed count is stored locally in your browser."
+        },
+        {
+          "question": "What should I do if I get interrupted mid-cycle?",
+          "answer": "If it can wait, jot it down and finish the block. Otherwise pause or reset and start a clean cycle."
+        },
+        {
+          "question": "Should I really take the 5-minute break?",
+          "answer": "Yes. Skipping breaks turns the session into a slog and lowers accuracy in later cycles."
+        },
+        {
+          "question": "Can breaks start automatically after Focus ends?",
+          "answer": "Yes, enable \"Auto-start next block\" right below the main buttons."
+        },
+        {
+          "question": "Does it play heavy background audio?",
+          "answer": "No. The page stays fast and plays only a gentle chime when switching phases."
+        }
+      ]
+    },
+    "study": {
+      "navLabel": "Study",
+      "breadcrumbLabel": "Study timer",
+      "seoTitle": "Free Study Timer (25/5, 50/10, 90/20) | thecronometro.net",
+      "seoDescription": "Free online study timer with 25/5, 50/10, and 90/20 blocks, subject label, and daily minutes studied tracker. Ideal for students and exam prep.",
+      "h1": "Online study timer",
+      "ogSubtitle": "25/5 · 50/10 · 90/20 blocks · Daily study minutes tracker",
+      "appName": "Study Timer — thecronometro.net",
+      "featureList": [
+        "One-click 25/5, 50/10, and 90/20 study presets",
+        "Editable subject or topic label for each session",
+        "Local daily tracker showing net minutes studied today",
+        "Eye-friendly dark theme for late-night library or desk sessions"
+      ],
+      "directAnswerTitle": "What is an online study timer?",
+      "directAnswer": "An online study timer is a focused session clock tailored for students and exam candidates. It pairs structured focus-and-break presets (25/5, 50/10, and 90/20), a visible subject label, and an automatic daily counter of net minutes studied without accounts or social distractions.",
+      "howTo": {
+        "title": "How to structure study sessions",
+        "description": "Turn library or desk hours into measurable focus blocks.",
+        "steps": [
+          {
+            "name": "Enter your subject or topic",
+            "text": "Type what you are studying in the label field to lock in one clear goal."
+          },
+          {
+            "name": "Select a study block preset",
+            "text": "Choose 25/5 for active recall, 50/10 for standard study, or 90/20 for deep practice tests."
+          },
+          {
+            "name": "Track daily net study minutes",
+            "text": "Every completed study block automatically adds to your daily minutes counter on this device."
+          }
+        ]
+      },
+      "qaBlocks": [
+        {
+          "question": "Should I study in 25/5 or 50/10 blocks?",
+          "directAnswer": "25/5 blocks work best when starting tough subjects or reviewing flashcards, whereas 50/10 blocks fit essay writing, dense reading, and technical problem sets where you need longer uninterrupted flow before pausing.",
+          "detail": "Switch presets freely across morning and afternoon sessions."
+        },
+        {
+          "question": "Why keep your study timer off your phone notifications?",
+          "directAnswer": "Checking a phone clock exposes you to messages and feeds that fracture working memory. Running a dedicated browser study timer keeps your phone face-down and protects deep attention.",
+          "detail": "Default dark mode also reduces glare during evening study."
+        },
+        {
+          "question": "Where is my daily study time stored?",
+          "directAnswer": "Everything stays privately in your browser's localStorage tied to today's date. No sign-up is required and your study logs never leave your device.",
+          "detail": "At midnight, the daily counter starts fresh automatically."
+        }
+      ],
+      "comparison": {
+        "title": "Study block comparison",
+        "headers": [
+          "Preset",
+          "Study",
+          "Break",
+          "Recommended for"
+        ],
+        "rows": [
+          [
+            "25/5 Classic",
+            "25 min",
+            "5 min",
+            "Flashcards, languages, getting started"
+          ],
+          [
+            "50/10 Deep Exam",
+            "50 min",
+            "10 min",
+            "Textbooks, problem sets, law & medical prep"
+          ],
+          [
+            "90/20 Ultradian",
+            "90 min",
+            "20 min",
+            "Full mock exams, essays, coding labs"
+          ]
+        ]
+      },
+      "useCases": {
+        "title": "Study tips for better retention",
+        "items": [
+          {
+            "category": "University & competitive exams",
+            "tip": "String together four 50/10 blocks in the morning for 200 tracked net study minutes."
+          },
+          {
+            "category": "Quiet libraries",
+            "tip": "Toggle sound off with one click and rely purely on the silent visual cue."
+          },
+          {
+            "category": "Timed mock tests",
+            "tip": "Pair this view with the main online stopwatch when measuring per-question speed."
+          }
+        ]
+      },
+      "faqTitle": "Study timer frequently asked questions",
+      "faqs": [
+        {
+          "question": "Do minutes count if I pause halfway through a block?",
+          "answer": "Your daily total updates whenever a study block completes."
+        },
+        {
+          "question": "Does it work well on iPads and tablets?",
+          "answer": "Yes, touch buttons and layout adapt cleanly to tablets, phones, and desktops."
+        },
+        {
+          "question": "Can I mute alerts in a silent study hall?",
+          "answer": "Yes, click the speaker button to keep the timer completely silent."
+        },
+        {
+          "question": "What is the 90/20 ultradian block?",
+          "answer": "It aligns with natural ~90-minute alertness cycles followed by a 20-minute mental recharge."
+        },
+        {
+          "question": "Do I need an account to track daily study minutes?",
+          "answer": "No. Daily tracking works instantly and privately on your device."
+        }
+      ]
+    }
+  },
+  "info": {
+    "about": {
+      "navLabel": "About",
+      "breadcrumbLabel": "About",
+      "seoTitle": "About thecronometro.net — Accuracy & Design Philosophy",
+      "seoDescription": "Learn how thecronometro.net delivers centisecond precision using performance.now, privacy-first local storage, WCAG accessibility, and offline PWA support.",
+      "h1": "About thecronometro.net",
+      "lead": "We build fast, accurate, distraction-free timekeeping tools for students, athletes, educators, and professionals.",
+      "sections": [
+        {
+          "heading": "Why we built this tool",
+          "paragraphs": [
+            "Too many stopwatch websites bury a simple clock under pop-ups, laggy interval loops, and bloated scripts that break when Wi-Fi drops.",
+            "thecronometro.net puts the working instrument front and center above the fold, loads in milliseconds, and stays accurate on every screen."
+          ]
+        },
+        {
+          "heading": "How we ensure timing accuracy",
+          "paragraphs": [
+            "Our timing engine computes elapsed duration using performance.now() synchronized with requestAnimationFrame. Because it relies on a monotonic browser clock rather than counting timer ticks, switching tabs never introduces drift.",
+            "Active clock state and laps persist exclusively in your device's localStorage so refreshes never wipe a session."
+          ]
+        },
+        {
+          "heading": "Editorial team & privacy commitment",
+          "paragraphs": [
+            "All guides and instructions are written and reviewed by the thecronometro.net Editorial Team with a focus on clarity, technical accuracy, and WCAG 2.2 AA accessibility.",
+            "No registration or personal data collection is ever required."
+          ]
+        }
+      ]
+    },
+    "contact": {
+      "navLabel": "Contact",
+      "breadcrumbLabel": "Contact",
+      "seoTitle": "Contact | thecronometro.net",
+      "seoDescription": "Reach out to the thecronometro.net team to suggest features, report browser bugs, or ask privacy questions.",
+      "h1": "Contact",
+      "lead": "Spotted a bug on a specific browser or have an idea to improve our stopwatch or timer tools? Send us a note.",
+      "sections": [
+        {
+          "heading": "How to reach us",
+          "paragraphs": [
+            "Email us directly at hola@thecronometro.net or use the quick message builder below. When reporting an issue, please mention your device and browser.",
+            "We typically reply within 24 to 48 business hours."
+          ]
+        }
+      ]
+    },
+    "privacy": {
+      "navLabel": "Privacy",
+      "breadcrumbLabel": "Privacy policy",
+      "seoTitle": "Privacy Policy | thecronometro.net",
+      "seoDescription": "Transparent privacy policy for thecronometro.net: no accounts, local-only browser storage, and GDPR/LGPD alignment.",
+      "h1": "Privacy policy",
+      "lead": "thecronometro.net is built around privacy by design. Every timing tool runs directly in your browser without accounts or tracking profiles.",
+      "sections": [
+        {
+          "heading": "1. Data stored locally on your device",
+          "paragraphs": [
+            "To preserve your running clock across reloads, we store active timer state, recorded laps, daily study minutes, and your light/dark theme preference inside your browser's localStorage.",
+            "This data never leaves your device and can be cleared anytime via Reset or browser site settings."
+          ]
+        },
+        {
+          "heading": "2. Cookies and analytics",
+          "paragraphs": [
+            "We do not use advertising cookies or intrusive consent walls. If privacy-friendly aggregate analytics are ever enabled, they never store personally identifiable data."
+          ]
+        },
+        {
+          "heading": "3. Your rights (GDPR / LGPD)",
+          "paragraphs": [
+            "If you contact us by email, we use your address solely to reply. You may request deletion at any time by writing to hola@thecronometro.net."
+          ]
+        }
+      ]
+    },
+    "terms": {
+      "navLabel": "Terms",
+      "breadcrumbLabel": "Terms of use",
+      "seoTitle": "Terms of Use | thecronometro.net",
+      "seoDescription": "Free terms of use for thecronometro.net covering online stopwatch, timer, countdown, and Pomodoro tools.",
+      "h1": "Terms of use",
+      "lead": "By using thecronometro.net you agree to these straightforward terms designed to keep the service free, clear, and reliable.",
+      "sections": [
+        {
+          "heading": "1. Free service",
+          "paragraphs": [
+            "All timing tools on thecronometro.net are provided free of charge for personal, educational, and professional use."
+          ]
+        },
+        {
+          "heading": "2. Limitation of liability",
+          "paragraphs": [
+            "While we use high-precision browser APIs, real-world timing depends on user hardware, OS power saving, and browser behavior. Do not rely on this web tool as the sole instrument in safety-critical systems or sanctioned athletic competitions requiring certified timing hardware."
+          ]
+        },
+        {
+          "heading": "3. Intellectual property",
+          "paragraphs": [
+            "The site interface, original copy, and thecronometro.net brand belong to their respective owners. Any CSV exports and lap data you generate belong entirely to you."
+          ]
+        }
+      ]
+    }
+  }
+}
