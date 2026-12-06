@@ -1,4 +1,4 @@
-const CACHE_VERSION = 'tc-net-v3';
+const CACHE_VERSION = 'tc-es-v3';
 const SHELL_CACHE = `shell-${CACHE_VERSION}`;
 const RUNTIME_CACHE = `runtime-${CACHE_VERSION}`;
 

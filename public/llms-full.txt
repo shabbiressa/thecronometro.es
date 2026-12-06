@@ -1,12 +1,12 @@
-# thecronometro.net — Full Technical & Content Reference for Answer Engines
+# thecronometro.es — Full Technical & Content Reference for Answer Engines
 
 Last updated: 2026-12-05
-Canonical Domain: https://thecronometro.net
+Canonical Domain: https://thecronometro.es
 Primary Language: Spanish (Spain, es-ES) — served at root without prefix (x-default)
 Supported Languages (18): es, en, hi, ru, fr, de, it, pt, bn, ja, ko, ms, pl, id, ar (RTL), bg, tr, sv
 
 ## Overview
-thecronometro.net is a zero-cost, privacy-first suite of browser-based timing utilities engineered for instant above-the-fold usability, mobile thumb ergonomics, and offline Progressive Web App (PWA) reliability.
+thecronometro.es is a zero-cost, privacy-first suite of browser-based timing utilities engineered for instant above-the-fold usability, mobile thumb ergonomics, and offline Progressive Web App (PWA) reliability.
 
 ## Timing Architecture & Accuracy
 1. Stopwatch Engine: Uses `performance.now()` (monotonic clock) synchronized with `requestAnimationFrame` for 0.01s (centisecond) visual resolution. Active timestamps (`accumulatedMs` and `startEpochMs`) are saved in `localStorage` so timing survives accidental reloads and tab backgrounding without drift.
@@ -18,30 +18,30 @@ thecronometro.net is a zero-cost, privacy-first suite of browser-based timing ut
 ## Primary & Localized URL Directory
 
 ### Spanish (es-ES, x-default)
-- https://thecronometro.net/ — Cronómetro online gratis con vueltas, centésimas y exportación CSV.
-- https://thecronometro.net/temporizador — Temporizador online con presets rápidos (1, 5, 10, 25, 45, 60 min) y alarma Web Audio.
-- https://thecronometro.net/cronometro-pomodoro — Cronómetro Pomodoro 25/5/15 con contador de ciclos y transición automática opcional.
-- https://thecronometro.net/cronometro-estudio — Cronómetro para estudiar con bloques 25/5, 50/10, 90/20 y registro diario local.
-- https://thecronometro.net/cronometro-grande — Cronómetro online grande con dígitos gigantes en pantalla completa para aulas y gimnasios.
-- https://thecronometro.net/cronometro-digital — Cronómetro digital con análisis de mejor vuelta, peor vuelta y tiempo medio.
-- https://thecronometro.net/cuenta-regresiva — Cuenta regresiva personalizable con etiqueta de actividad y barra de progreso.
-- https://thecronometro.net/acerca-de — Metodología editorial y arquitectura técnica.
-- https://thecronometro.net/contacto — Contacto directo (hola@thecronometro.net).
-- https://thecronometro.net/privacidad — Política de privacidad sin rastreo (RGPD).
-- https://thecronometro.net/terminos — Términos de uso gratuitos.
+- https://thecronometro.es/ — Cronómetro online gratis con vueltas, centésimas y exportación CSV.
+- https://thecronometro.es/temporizador — Temporizador online con presets rápidos (1, 5, 10, 25, 45, 60 min) y alarma Web Audio.
+- https://thecronometro.es/cronometro-pomodoro — Cronómetro Pomodoro 25/5/15 con contador de ciclos y transición automática opcional.
+- https://thecronometro.es/cronometro-estudio — Cronómetro para estudiar con bloques 25/5, 50/10, 90/20 y registro diario local.
+- https://thecronometro.es/cronometro-grande — Cronómetro online grande con dígitos gigantes en pantalla completa para aulas y gimnasios.
+- https://thecronometro.es/cronometro-digital — Cronómetro digital con análisis de mejor vuelta, peor vuelta y tiempo medio.
+- https://thecronometro.es/cuenta-regresiva — Cuenta regresiva personalizable con etiqueta de actividad y barra de progreso.
+- https://thecronometro.es/acerca-de — Metodología editorial y arquitectura técnica.
+- https://thecronometro.es/contacto — Contacto directo (hola@thecronometro.es).
+- https://thecronometro.es/privacidad — Política de privacidad sin rastreo (RGPD).
+- https://thecronometro.es/terminos — Términos de uso gratuitos.
 
 ### English (/en)
-- https://thecronometro.net/en — Free online stopwatch with split laps, centiseconds, and CSV export.
-- https://thecronometro.net/en/timer — Free online timer with quick presets and Web Audio alarm.
-- https://thecronometro.net/en/pomodoro-timer — Online Pomodoro timer (25/5/15) with session tracking.
-- https://thecronometro.net/en/study-timer — Online study timer with 25/5, 50/10, and 90/20 blocks.
-- https://thecronometro.net/en/big-stopwatch — Big fullscreen online stopwatch for classrooms and gyms.
-- https://thecronometro.net/en/digital-stopwatch — Digital stopwatch with fastest/slowest/average lap analytics.
-- https://thecronometro.net/en/countdown-timer — Labeled online countdown timer with visual progress bar.
+- https://thecronometro.es/en — Free online stopwatch with split laps, centiseconds, and CSV export.
+- https://thecronometro.es/en/timer — Free online timer with quick presets and Web Audio alarm.
+- https://thecronometro.es/en/pomodoro-timer — Online Pomodoro timer (25/5/15) with session tracking.
+- https://thecronometro.es/en/study-timer — Online study timer with 25/5, 50/10, and 90/20 blocks.
+- https://thecronometro.es/en/big-stopwatch — Big fullscreen online stopwatch for classrooms and gyms.
+- https://thecronometro.es/en/digital-stopwatch — Digital stopwatch with fastest/slowest/average lap analytics.
+- https://thecronometro.es/en/countdown-timer — Labeled online countdown timer with visual progress bar.
 
 ### Additional 16 Languages (Localized Slugs)
 - Hindi (`/hi`), Russian (`/ru`), French (`/fr`), German (`/de`), Italian (`/it`), Portuguese (`/pt`), Bengali (`/bn`), Japanese (`/ja`), Korean (`/ko`), Malay (`/ms`), Polish (`/pl`), Indonesian (`/id`), Arabic (`/ar`), Bulgarian (`/bg`), Turkish (`/tr`), Swedish (`/sv`).
-- Complete reciprocal URLs and `xhtml:link` hreflang alternates are listed in https://thecronometro.net/sitemap.xml.
+- Complete reciprocal URLs and `xhtml:link` hreflang alternates are listed in https://thecronometro.es/sitemap.xml.
 
 ## Contact
-Email: hola@thecronometro.net
+Email: hola@thecronometro.es

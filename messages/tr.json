@@ -1,6 +1,6 @@
 {
   "site": {
-    "brand": "thecronometro.net",
+    "brand": "thecronometro.es",
     "tagline": "Tarayıcınızda hassas zaman ölçümü",
     "homeBreadcrumb": "Ana Sayfa",
     "skipToTool": "Kronometreye geç",
@@ -8,11 +8,11 @@
     "themeToLight": "Açık temaya geç",
     "themeToDark": "Koyu temaya geç",
     "updatedLabel": "Son güncelleme",
-    "authorLine": "thecronometro.net Editör Ekibi tarafından hazırlandı",
+    "authorLine": "thecronometro.es Editör Ekibi tarafından hazırlandı",
     "aboutLinkText": "Hassasiyet yöntemimizi inceleyin",
     "relatedToolsTitle": "Diğer ücretsiz zaman araçları",
     "relatedToolsSubtitle": "Ders çalışma, spor veya sunumlar için en uygun aracı seçin.",
-    "footerCopyright": "© 2026 thecronometro.net. Ücretsiz çevrimiçi zaman ölçüm araçları.",
+    "footerCopyright": "© 2026 thecronometro.es. Ücretsiz çevrimiçi zaman ölçüm araçları.",
     "footerNote": "Kayıt yok, izleme çerezi yok ve PWA olarak çevrimdışı çalışır.",
     "offlineBadge": "Çevrimdışı mod aktif",
     "installApp": "Uygulamayı yükle",
@@ -96,9 +96,9 @@
     "submitLabel": "E-posta taslağı aç",
     "copyEmailLabel": "E-postayı kopyala",
     "emailCopied": "Kopyalandı",
-    "directEmail": "hola@thecronometro.net",
+    "directEmail": "hola@thecronometro.es",
     "successTitle": "Taslak hazır",
-    "successBody": "hola@thecronometro.net adresine gönderebilirsiniz.",
+    "successBody": "hola@thecronometro.es adresine gönderebilirsiniz.",
     "errorMissing": "Lütfen adınızı ve mesajınızı girin."
   },
   "navLinks": [
@@ -142,11 +142,11 @@
     "home": {
       "navLabel": "Kronometre",
       "breadcrumbLabel": "Online kronometre",
-      "seoTitle": "Ücretsiz Online Kronometre ve Sayaç | thecronometro.net",
+      "seoTitle": "Ücretsiz Online Kronometre ve Sayaç | thecronometro.es",
       "seoDescription": "Salise hassasiyetli ücretsiz online kronometre, tur kaydı, tam ekran modu ve CSV dışa aktarma. Çevrimdışı çalışır.",
       "h1": "Ücretsiz online kronometre",
       "ogSubtitle": "Salise hassasiyeti · Tur kaydı · Tam ekran",
-      "appName": "Online kronometre — thecronometro.net",
+      "appName": "Online kronometre — thecronometro.es",
       "featureList": [
         "performance.now() ile salise hassasiyeti",
         "Sınırsız tur ve ara süre",
@@ -268,11 +268,11 @@
     "big": {
       "navLabel": "Büyük",
       "breadcrumbLabel": "Büyük kronometre",
-      "seoTitle": "Büyük Ekran Online Kronometre | thecronometro.net",
+      "seoTitle": "Büyük Ekran Online Kronometre | thecronometro.es",
       "seoDescription": "Spor salonları, sınıflar ve projeksiyonlar için dev rakamlı tam ekran online kronometre.",
       "h1": "Büyük online kronometre",
       "ogSubtitle": "Dev rakamlar · Tam ekran · Yüksek kontrast",
-      "appName": "Büyük kronometre — thecronometro.net",
+      "appName": "Büyük kronometre — thecronometro.es",
       "featureList": [
         "Uzaktan okunan dev rakamlar",
         "Tek tık tam ekran",
@@ -386,11 +386,11 @@
     "digital": {
       "navLabel": "Dijital",
       "breadcrumbLabel": "Dijital kronometre",
-      "seoTitle": "Saliseli Dijital Online Kronometre | thecronometro.net",
+      "seoTitle": "Saliseli Dijital Online Kronometre | thecronometro.es",
       "seoDescription": "Salise hassasiyetli dijital kronometre; en hızlı, en yavaş, ortalama tur hesabı ve CSV dışa aktarma.",
       "h1": "Dijital online kronometre",
       "ogSubtitle": "0,01 sn hassasiyet · Tur istatistiği · CSV",
-      "appName": "Dijital kronometre — thecronometro.net",
+      "appName": "Dijital kronometre — thecronometro.es",
       "featureList": [
         "Net SS:DD:SN.sl ekranı",
         "En iyi/en yavaş/ortalama tur",
@@ -504,11 +504,11 @@
     "timer": {
       "navLabel": "Zamanlayıcı",
       "breadcrumbLabel": "Online zamanlayıcı",
-      "seoTitle": "Alarmlı Online Zamanlayıcı Ücretsiz | thecronometro.net",
+      "seoTitle": "Alarmlı Online Zamanlayıcı Ücretsiz | thecronometro.es",
       "seoDescription": "Sesli alarmlı, hızlı seçenekli (5, 10, 25, 45, 60 dk), özel girişli ve sekme başlıklı ücretsiz online zamanlayıcı.",
       "h1": "Alarmlı online zamanlayıcı",
       "ogSubtitle": "Hızlı süreler · Özel giriş · Web Audio alarm",
-      "appName": "Online zamanlayıcı — thecronometro.net",
+      "appName": "Online zamanlayıcı — thecronometro.es",
       "featureList": [
         "5, 10, 25, 45, 60 dk kısayollar",
         "Özel saat/dakika/saniye",
@@ -626,11 +626,11 @@
     "countdown": {
       "navLabel": "Geri sayım",
       "breadcrumbLabel": "Geri sayım",
-      "seoTitle": "Etiketli Online Geri Sayım Sayacı | thecronometro.net",
+      "seoTitle": "Etiketli Online Geri Sayım Sayacı | thecronometro.es",
       "seoDescription": "Etkinlik başlıklı, ilerleme çubuklu ve tam ekran modlu ücretsiz geri sayım aracı.",
       "h1": "Online geri sayım sayacı",
       "ogSubtitle": "Etkinlik başlığı · İlerleme çubuğu · Alarm",
-      "appName": "Geri sayım — thecronometro.net",
+      "appName": "Geri sayım — thecronometro.es",
       "featureList": [
         "Düzenlenebilir etkinlik başlığı",
         "Görsel ilerleme çubuğu",
@@ -744,11 +744,11 @@
     "pomodoro": {
       "navLabel": "Pomodoro",
       "breadcrumbLabel": "Pomodoro sayacı",
-      "seoTitle": "Ücretsiz Online Pomodoro Sayacı 25/5 | thecronometro.net",
+      "seoTitle": "Ücretsiz Online Pomodoro Sayacı 25/5 | thecronometro.es",
       "seoDescription": "25 dakika odak, 5 dakika kısa mola ve 4 döngüde bir 15 dakika uzun mola sunan ücretsiz Pomodoro sayacı.",
       "h1": "Online Pomodoro sayacı",
       "ogSubtitle": "25 / 5 / 15 döngü · Günlük sayaç",
-      "appName": "Pomodoro sayacı — thecronometro.net",
+      "appName": "Pomodoro sayacı — thecronometro.es",
       "featureList": [
         "Klasik 25/5/15 döngüleri",
         "4 döngü ve günlük sayaç",
@@ -866,11 +866,11 @@
     "study": {
       "navLabel": "Ders",
       "breadcrumbLabel": "Ders sayacı",
-      "seoTitle": "Ders Çalışma Sayacı (25/5, 50/10, 90/20) | thecronometro.net",
+      "seoTitle": "Ders Çalışma Sayacı (25/5, 50/10, 90/20) | thecronometro.es",
       "seoDescription": "YKS, KPSS ve üniversite için 25/5, 50/10, 90/20 bloklu, ders adlı ve günlük çalışma dakikası takipçili ücretsiz sayaç.",
       "h1": "Online ders çalışma sayacı",
       "ogSubtitle": "25/5 · 50/10 · 90/20 blok · Günlük dakika",
-      "appName": "Ders sayacı — thecronometro.net",
+      "appName": "Ders sayacı — thecronometro.es",
       "featureList": [
         "25/5, 50/10, 90/20 şablonları",
         "Ders/konu etiketi",
@@ -986,9 +986,9 @@
     "about": {
       "navLabel": "Hakkımızda",
       "breadcrumbLabel": "Hakkımızda",
-      "seoTitle": "Hakkımızda | thecronometro.net",
-      "seoDescription": "thecronometro.net hassasiyet ve gizlilik yaklaşımı.",
-      "h1": "thecronometro.net Hakkında",
+      "seoTitle": "Hakkımızda | thecronometro.es",
+      "seoDescription": "thecronometro.es hassasiyet ve gizlilik yaklaşımı.",
+      "h1": "thecronometro.es Hakkında",
       "lead": "Hızlı ve sade zaman araçları.",
       "sections": [
         {
@@ -1002,15 +1002,15 @@
     "contact": {
       "navLabel": "İletişim",
       "breadcrumbLabel": "İletişim",
-      "seoTitle": "İletişim | thecronometro.net",
-      "seoDescription": "thecronometro.net ile iletişime geçin.",
+      "seoTitle": "İletişim | thecronometro.es",
+      "seoDescription": "thecronometro.es ile iletişime geçin.",
       "h1": "İletişim",
       "lead": "Öneri ve bildirimleriniz için yazın.",
       "sections": [
         {
           "heading": "Ulaşım",
           "paragraphs": [
-            "hola@thecronometro.net adresine yazabilirsiniz."
+            "hola@thecronometro.es adresine yazabilirsiniz."
           ]
         }
       ]
@@ -1018,7 +1018,7 @@
     "privacy": {
       "navLabel": "Gizlilik",
       "breadcrumbLabel": "Gizlilik",
-      "seoTitle": "Gizlilik Politikası | thecronometro.net",
+      "seoTitle": "Gizlilik Politikası | thecronometro.es",
       "seoDescription": "Takip çerezi olmadan yerel gizlilik.",
       "h1": "Gizlilik politikası",
       "lead": "Üyelik ve izleme yok.",
@@ -1034,8 +1034,8 @@
     "terms": {
       "navLabel": "Koşullar",
       "breadcrumbLabel": "Kullanım koşulları",
-      "seoTitle": "Kullanım Koşulları | thecronometro.net",
-      "seoDescription": "thecronometro.net kullanım koşulları.",
+      "seoTitle": "Kullanım Koşulları | thecronometro.es",
+      "seoDescription": "thecronometro.es kullanım koşulları.",
       "h1": "Kullanım koşulları",
       "lead": "Herkes için ücretsiz.",
       "sections": [

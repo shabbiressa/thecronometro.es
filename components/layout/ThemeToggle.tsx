@@ -48,7 +48,7 @@ export function ThemeToggle({ toLightLabel, toDarkLabel }: ThemeToggleProps) {
       onClick={toggle}
       aria-label={isDark ? toLightLabel : toDarkLabel}
       title={isDark ? toLightLabel : toDarkLabel}
-      className="inline-flex min-h-[44px] min-w-[44px] items-center justify-center rounded-lg border border-slate-200 bg-white/80 text-slate-700 transition-colors hover:bg-slate-100 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-sky-500 dark:border-slate-800 dark:bg-slate-900/80 dark:text-slate-200 dark:hover:bg-slate-800"
+      className="inline-flex min-h-[42px] min-w-[42px] sm:min-h-[44px] sm:min-w-[44px] items-center justify-center rounded-lg border border-slate-200 bg-white/80 text-slate-700 transition-colors hover:bg-slate-100 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-sky-500 dark:border-slate-800 dark:bg-slate-900/80 dark:text-slate-200 dark:hover:bg-slate-800 shrink-0"
     >
       {isDark ? (
         <Sun className="h-4 w-4" aria-hidden="true" />

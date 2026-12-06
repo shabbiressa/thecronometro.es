@@ -1,6 +1,6 @@
 {
   "site": {
-    "brand": "thecronometro.net",
+    "brand": "thecronometro.es",
     "tagline": "Dokładny pomiar czasu w przeglądarce",
     "homeBreadcrumb": "Start",
     "skipToTool": "Przejdź do stopera",
@@ -8,11 +8,11 @@
     "themeToLight": "Jasny motyw",
     "themeToDark": "Ciemny motyw",
     "updatedLabel": "Ostatnia aktualizacja",
-    "authorLine": "Opracowane przez Zespół Redakcyjny thecronometro.net",
+    "authorLine": "Opracowane przez Zespół Redakcyjny thecronometro.es",
     "aboutLinkText": "Poznaj naszą metodę pomiaru",
     "relatedToolsTitle": "Inne darmowe narzędzia czasu",
     "relatedToolsSubtitle": "Wybierz zegar do nauki, treningu lub prezentacji.",
-    "footerCopyright": "© 2026 thecronometro.net. Darmowe narzędzia czasu online.",
+    "footerCopyright": "© 2026 thecronometro.es. Darmowe narzędzia czasu online.",
     "footerNote": "Bez rejestracji, bez ciasteczek śledzących, działa offline jako PWA.",
     "offlineBadge": "Tryb offline aktywny",
     "installApp": "Zainstaluj aplikację",
@@ -96,9 +96,9 @@
     "submitLabel": "Otwórz w programie pocztowym",
     "copyEmailLabel": "Kopiuj email",
     "emailCopied": "Skopiowano",
-    "directEmail": "hola@thecronometro.net",
+    "directEmail": "hola@thecronometro.es",
     "successTitle": "Szkic gotowy",
-    "successBody": "Wyślij wiadomość na hola@thecronometro.net.",
+    "successBody": "Wyślij wiadomość na hola@thecronometro.es.",
     "errorMissing": "Wpisz imię oraz wiadomość."
   },
   "navLinks": [
@@ -142,11 +142,11 @@
     "home": {
       "navLabel": "Stoper",
       "breadcrumbLabel": "Stoper online",
-      "seoTitle": "Stoper Online Darmowy i Dokładny | thecronometro.net",
+      "seoTitle": "Stoper Online Darmowy i Dokładny | thecronometro.es",
       "seoDescription": "Darmowy stoper online z setnymi sekundy, międzyczasami, trybem pełnoekranowym i eksportem CSV. Działa offline.",
       "h1": "Darmowy stoper online",
       "ogSubtitle": "Setne sekundy · Międzyczasy · Pełny ekran",
-      "appName": "Stoper online — thecronometro.net",
+      "appName": "Stoper online — thecronometro.es",
       "featureList": [
         "Dokładność do setnych sekundy przez performance.now()",
         "Nieograniczone okrążenia",
@@ -268,11 +268,11 @@
     "big": {
       "navLabel": "Duży",
       "breadcrumbLabel": "Duży stoper",
-      "seoTitle": "Duży Stoper Online Pełny Ekran | thecronometro.net",
+      "seoTitle": "Duży Stoper Online Pełny Ekran | thecronometro.es",
       "seoDescription": "Stoper online z wielkimi cyframi na cały ekran do siłowni, klas i projektorów.",
       "h1": "Duży stoper online",
       "ogSubtitle": "Wielkie cyfry · Pełny ekran · Wysoki kontrast",
-      "appName": "Duży stoper — thecronometro.net",
+      "appName": "Duży stoper — thecronometro.es",
       "featureList": [
         "Ogromne czytelne cyfry",
         "Pełny ekran jednym kliknięciem",
@@ -386,11 +386,11 @@
     "digital": {
       "navLabel": "Cyfrowy",
       "breadcrumbLabel": "Cyfrowy stoper",
-      "seoTitle": "Cyfrowy Stoper Online z Setnymi | thecronometro.net",
+      "seoTitle": "Cyfrowy Stoper Online z Setnymi | thecronometro.es",
       "seoDescription": "Dokładny stoper cyfrowy z setnymi sekundy, analizą okrążeń i eksportem CSV.",
       "h1": "Cyfrowy stoper online",
       "ogSubtitle": "0,01 s · Analiza okrążeń · CSV",
-      "appName": "Cyfrowy stoper — thecronometro.net",
+      "appName": "Cyfrowy stoper — thecronometro.es",
       "featureList": [
         "Czytelny format GG:MM:SS.cc",
         "Najlepszy/najwolniejszy/średni czas",
@@ -504,11 +504,11 @@
     "timer": {
       "navLabel": "Minutnik",
       "breadcrumbLabel": "Minutnik online",
-      "seoTitle": "Minutnik Online z Alarmem Za Darmo | thecronometro.net",
+      "seoTitle": "Minutnik Online z Alarmem Za Darmo | thecronometro.es",
       "seoDescription": "Darmowy minutnik online z alarmem Web Audio, szybkimi przyciskami (5, 10, 25, 45, 60 min) i czasem w karcie przeglądarki.",
       "h1": "Minutnik online z alarmem",
       "ogSubtitle": "Szybkie czasy · Własny czas · Alarm",
-      "appName": "Minutnik online — thecronometro.net",
+      "appName": "Minutnik online — thecronometro.es",
       "featureList": [
         "Przyciski 5, 10, 25, 45, 60 min",
         "Własne godziny/minuty/sekundy",
@@ -626,11 +626,11 @@
     "countdown": {
       "navLabel": "Odliczanie",
       "breadcrumbLabel": "Odliczanie",
-      "seoTitle": "Odliczanie Online z Etykietą | thecronometro.net",
+      "seoTitle": "Odliczanie Online z Etykietą | thecronometro.es",
       "seoDescription": "Konfigurowalne odliczanie z nazwą wydarzenia, paskiem postępu i trybem pełnoekranowym.",
       "h1": "Odliczanie czasu online",
       "ogSubtitle": "Nazwa wydarzenia · Pasek postępu · Alarm",
-      "appName": "Odliczanie — thecronometro.net",
+      "appName": "Odliczanie — thecronometro.es",
       "featureList": [
         "Edytowalna etykieta",
         "Pasek postępu",
@@ -744,11 +744,11 @@
     "pomodoro": {
       "navLabel": "Pomodoro",
       "breadcrumbLabel": "Minutnik Pomodoro",
-      "seoTitle": "Minutnik Pomodoro Online 25/5 | thecronometro.net",
+      "seoTitle": "Minutnik Pomodoro Online 25/5 | thecronometro.es",
       "seoDescription": "Darmowy minutnik Pomodoro: 25 min skupienia, 5 min przerwy i 15 min długiej przerwy po 4 cyklach.",
       "h1": "Minutnik Pomodoro online",
       "ogSubtitle": "Cykle 25 / 5 / 15 · Licznik dzienny",
-      "appName": "Minutnik Pomodoro — thecronometro.net",
+      "appName": "Minutnik Pomodoro — thecronometro.es",
       "featureList": [
         "Cykle 25/5/15",
         "Licznik 4 rund i suma dnia",
@@ -866,11 +866,11 @@
     "study": {
       "navLabel": "Nauka",
       "breadcrumbLabel": "Minutnik do nauki",
-      "seoTitle": "Minutnik do Nauki (25/5, 50/10, 90/20) | thecronometro.net",
+      "seoTitle": "Minutnik do Nauki (25/5, 50/10, 90/20) | thecronometro.es",
       "seoDescription": "Darmowy minutnik do nauki z blokami 25/5, 50/10, 90/20, polem przedmiotu i dziennym licznikiem minut.",
       "h1": "Minutnik do nauki online",
       "ogSubtitle": "Bloki 25/5 · 50/10 · 90/20 · Minuty dziś",
-      "appName": "Minutnik do nauki — thecronometro.net",
+      "appName": "Minutnik do nauki — thecronometro.es",
       "featureList": [
         "Szablony 25/5, 50/10, 90/20",
         "Pole na przedmiot",
@@ -986,9 +986,9 @@
     "about": {
       "navLabel": "O nas",
       "breadcrumbLabel": "O nas",
-      "seoTitle": "O nas | thecronometro.net",
-      "seoDescription": "Dokładność i prywatność w thecronometro.net.",
-      "h1": "O thecronometro.net",
+      "seoTitle": "O nas | thecronometro.es",
+      "seoDescription": "Dokładność i prywatność w thecronometro.es.",
+      "h1": "O thecronometro.es",
       "lead": "Szybkie narzędzia czasu.",
       "sections": [
         {
@@ -1002,15 +1002,15 @@
     "contact": {
       "navLabel": "Kontakt",
       "breadcrumbLabel": "Kontakt",
-      "seoTitle": "Kontakt | thecronometro.net",
-      "seoDescription": "Kontakt z thecronometro.net.",
+      "seoTitle": "Kontakt | thecronometro.es",
+      "seoDescription": "Kontakt z thecronometro.es.",
       "h1": "Kontakt",
       "lead": "Napisz do nas.",
       "sections": [
         {
           "heading": "Kontakt",
           "paragraphs": [
-            "hola@thecronometro.net"
+            "hola@thecronometro.es"
           ]
         }
       ]
@@ -1018,7 +1018,7 @@
     "privacy": {
       "navLabel": "Prywatność",
       "breadcrumbLabel": "Prywatność",
-      "seoTitle": "Polityka prywatności | thecronometro.net",
+      "seoTitle": "Polityka prywatności | thecronometro.es",
       "seoDescription": "Brak ciasteczek śledzących.",
       "h1": "Polityka prywatności",
       "lead": "Dane zostają na Twoim urządzeniu.",
@@ -1034,8 +1034,8 @@
     "terms": {
       "navLabel": "Regulamin",
       "breadcrumbLabel": "Regulamin",
-      "seoTitle": "Regulamin | thecronometro.net",
-      "seoDescription": "Warunki korzystania z thecronometro.net.",
+      "seoTitle": "Regulamin | thecronometro.es",
+      "seoDescription": "Warunki korzystania z thecronometro.es.",
       "h1": "Regulamin",
       "lead": "Darmowy dostęp dla wszystkich.",
       "sections": [

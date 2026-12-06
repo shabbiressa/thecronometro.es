@@ -44,6 +44,7 @@ export function generateStaticParams() {
 }
 
 const THEME_INIT_SCRIPT = `(function(){try{var t=localStorage.getItem('tc-theme');var d=document.documentElement;if(t==='light'){d.classList.remove('dark');}else{d.classList.add('dark');}}catch(e){}})();`;
+const DEV_SW_CLEANUP_SCRIPT = `(function(){try{if('serviceWorker'in navigator){navigator.serviceWorker.getRegistrations().then(function(rs){rs.forEach(function(r){r.unregister();});});}if('caches'in window){caches.keys().then(function(ks){ks.forEach(function(k){caches.delete(k);});});}}catch(e){}})();`;
 
 export default async function LocaleLayout({
   children,
@@ -69,6 +70,9 @@ export default async function LocaleLayout({
     >
       <head>
         <script dangerouslySetInnerHTML={{ __html: THEME_INIT_SCRIPT }} />
+        {process.env.NODE_ENV !== 'production' && (
+          <script dangerouslySetInnerHTML={{ __html: DEV_SW_CLEANUP_SCRIPT }} />
+        )}
       </head>
       <body
         suppressHydrationWarning

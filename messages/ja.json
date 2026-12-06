@@ -1,6 +1,6 @@
 {
   "site": {
-    "brand": "thecronometro.net",
+    "brand": "thecronometro.es",
     "tagline": "ブラウザで使える高精度タイム計測ツール",
     "homeBreadcrumb": "ホーム",
     "skipToTool": "ストップウォッチへスキップ",
@@ -8,11 +8,11 @@
     "themeToLight": "ライトテーマに切り替え",
     "themeToDark": "ダークテーマに切り替え",
     "updatedLabel": "最終更新",
-    "authorLine": "thecronometro.net 編集部 執筆・監修",
+    "authorLine": "thecronometro.es 編集部 執筆・監修",
     "aboutLinkText": "計測精度と設計方針について読む",
     "relatedToolsTitle": "その他の無料オンライン時間ツール",
     "relatedToolsSubtitle": "学習、ワークアウト、プレゼンテーションに最適な計測ツールを選べます。",
-    "footerCopyright": "© 2026 thecronometro.net. 無料オンライン時間計測ツール。",
+    "footerCopyright": "© 2026 thecronometro.es. 無料オンライン時間計測ツール。",
     "footerNote": "登録不要・トラッキングCookieなし・オフライン対応PWAとしてインストール可能。",
     "offlineBadge": "オフラインモード有効",
     "installApp": "アプリをインストール",
@@ -96,9 +96,9 @@
     "submitLabel": "メールアプリで下書きを開く",
     "copyEmailLabel": "メールアドレスをコピー",
     "emailCopied": "コピーしました",
-    "directEmail": "hola@thecronometro.net",
+    "directEmail": "hola@thecronometro.es",
     "successTitle": "メール作成の準備ができました",
-    "successBody": "メールアプリで hola@thecronometro.net 宛ての下書きが開きます。アドレスを直接コピーすることもできます。",
+    "successBody": "メールアプリで hola@thecronometro.es 宛ての下書きが開きます。アドレスを直接コピーすることもできます。",
     "errorMissing": "お名前とメッセージを入力してから送信してください。"
   },
   "navLinks": [
@@ -114,11 +114,11 @@
     "home": {
       "navLabel": "ストップウォッチ",
       "breadcrumbLabel": "オンラインストップウォッチ",
-      "seoTitle": "無料オンラインストップウォッチ（ラップ・1/100秒） | thecronometro.net",
+      "seoTitle": "無料オンラインストップウォッチ（ラップ・1/100秒） | thecronometro.es",
       "seoDescription": "1/100秒単位の計測、ラップ記録、全画面表示、ショートカットキー対応の無料オンラインストップウォッチ。PC・スマホでオフライン動作。",
       "h1": "無料オンラインストップウォッチ",
       "ogSubtitle": "0.01秒精度 · ラップ記録 · 全画面表示",
-      "appName": "オンラインストップウォッチ — thecronometro.net",
+      "appName": "オンラインストップウォッチ — thecronometro.es",
       "featureList": [
         "performance.now() による 0.01 秒単位の正確な計測",
         "スプリットと合計タイムを無制限にラップ記録",
@@ -173,11 +173,11 @@
     "big": {
       "navLabel": "大画面",
       "breadcrumbLabel": "大画面ストップウォッチ",
-      "seoTitle": "大画面オンラインストップウォッチ 全画面モード | thecronometro.net",
+      "seoTitle": "大画面オンラインストップウォッチ 全画面モード | thecronometro.es",
       "seoDescription": "遠くからでもはっきり読める巨大数字のオンラインストップウォッチ。体育館、教室、プロジェクター投影に最適な全画面対応。",
       "h1": "大画面オンラインストップウォッチ",
       "ogSubtitle": "特大デジタル表示 · 高い視認性 · 全画面対応",
-      "appName": "大画面ストップウォッチ — thecronometro.net",
+      "appName": "大画面ストップウォッチ — thecronometro.es",
       "featureList": [
         "教室やジムの端からでも読みやすい特大コントラスト文字",
         "ワンクリックまたは F キーで即座に全画面表示",
@@ -229,11 +229,11 @@
     "digital": {
       "navLabel": "デジタル",
       "breadcrumbLabel": "デジタルストップウォッチ",
-      "seoTitle": "デジタルストップウォッチ（0.01秒・ラップ統計・CSV） | thecronometro.net",
+      "seoTitle": "デジタルストップウォッチ（0.01秒・ラップ統計・CSV） | thecronometro.es",
       "seoDescription": "0.01秒表示、最速・最遅・平均ラップの自動計算、CSVエクスポートを備えた高精度オンラインデジタルストップウォッチ。",
       "h1": "デジタルストップウォッチ",
       "ogSubtitle": "0.01秒精度 · ラップ統計分析 · CSVエクスポート",
-      "appName": "デジタルストップウォッチ — thecronometro.net",
+      "appName": "デジタルストップウォッチ — thecronometro.es",
       "featureList": [
         "視認性に優れた HH:MM:SS.cc 等幅デジタル表示",
         "最速・最遅・平均ラップタイムの自動算出",
@@ -286,11 +286,11 @@
     "timer": {
       "navLabel": "タイマー",
       "breadcrumbLabel": "オンラインタイマー",
-      "seoTitle": "アラーム付き無料オンラインタイマー | thecronometro.net",
+      "seoTitle": "アラーム付き無料オンラインタイマー | thecronometro.es",
       "seoDescription": "5・10・25・45・60分プリセット、任意の時間入力、Web Audioアラーム、ブラウザタブ残時間表示を備えた無料オンラインタイマー。",
       "h1": "無料オンラインタイマー",
       "ogSubtitle": "ワンタップ設定 · 時間指定 · 内蔵アラーム",
-      "appName": "オンラインタイマー — thecronometro.net",
+      "appName": "オンラインタイマー — thecronometro.es",
       "featureList": [
         "1・5・10・25・45・60分のワンタッププリセット",
         "時・分・秒の自由なカスタム入力",
@@ -343,11 +343,11 @@
     "countdown": {
       "navLabel": "カウントダウン",
       "breadcrumbLabel": "カウントダウンタイマー",
-      "seoTitle": "イベント名付き無料カウントダウンタイマー | thecronometro.net",
+      "seoTitle": "イベント名付き無料カウントダウンタイマー | thecronometro.es",
       "seoDescription": "見出しラベル、進捗バー、全画面表示、終了アラーム付きの無料オンラインカウントダウン。講演、ワークショップ、配信に最適。",
       "h1": "オンラインカウントダウン",
       "ogSubtitle": "イベントラベル · 進捗バー · 明確な通知",
-      "appName": "カウントダウンタイマー — thecronometro.net",
+      "appName": "カウントダウンタイマー — thecronometro.es",
       "featureList": [
         "時計の上部に表示できる自由なイベントラベル",
         "残り時間の割合を示すスムーズな進捗バー",
@@ -399,11 +399,11 @@
     "pomodoro": {
       "navLabel": "ポモドーロ",
       "breadcrumbLabel": "ポモドーロタイマー",
-      "seoTitle": "無料ポモドーロタイマー 25/5 オンライン | thecronometro.net",
+      "seoTitle": "無料ポモドーロタイマー 25/5 オンライン | thecronometro.es",
       "seoDescription": "25分集中・5分休憩・4回ごとの15分長休憩を備えた無料オンラインポモドーロタイマー。本日の達成回数も記録。",
       "h1": "ポモドーロタイマー",
       "ogSubtitle": "25 / 5 / 15 サイクル · 達成カウンター · 集中支援",
-      "appName": "ポモドーロタイマー — thecronometro.net",
+      "appName": "ポモドーロタイマー — thecronometro.es",
       "featureList": [
         "25分集中・5分小休憩・15分長休憩の定番サイクル",
         "4サイクル表示と本日の完了数カウンター",
@@ -456,11 +456,11 @@
     "study": {
       "navLabel": "勉強タイマー",
       "breadcrumbLabel": "勉強タイマー",
-      "seoTitle": "無料オンライン勉強タイマー（25/5・50/10・90/20） | thecronometro.net",
+      "seoTitle": "無料オンライン勉強タイマー（25/5・50/10・90/20） | thecronometro.es",
       "seoDescription": "25/5・50/10・90/20の学習ブロック、科目ラベル、本日の累計学習分数を記録できる無料勉強タイマー。受験生や資格学習に。",
       "h1": "オンライン勉強タイマー",
       "ogSubtitle": "25/5 · 50/10 · 90/20 · 本日の学習時間記録",
-      "appName": "勉強タイマー — thecronometro.net",
+      "appName": "勉強タイマー — thecronometro.es",
       "featureList": [
         "25/5・50/10・90/20 をワンクリック切替",
         "科目や教材名を書ける学習ラベル",
@@ -514,16 +514,16 @@
     "about": {
       "navLabel": "サイトについて",
       "breadcrumbLabel": "サイトについて",
-      "seoTitle": "thecronometro.net について — 精度と設計方針",
+      "seoTitle": "thecronometro.es について — 精度と設計方針",
       "seoDescription": "performance.now() による正確な計測、ローカル保存によるプライバシー保護、オフラインPWA対応の設計思想をご紹介します。",
-      "h1": "thecronometro.net について",
+      "h1": "thecronometro.es について",
       "lead": "学生、アスリート、教育関係者、ビジネスパーソンのために、高速で正確かつ集中を妨げない時間計測ツールを提供しています。",
       "sections": [
         {
           "heading": "開発の背景",
           "paragraphs": [
             "多くのオンライン時計サイトはポップアップや重い広告スクリプトに埋もれ、オフラインでは使えなくなってしまいます。",
-            "thecronometro.net は実用ツールを最上部に配置し、一瞬で起動し、どの画面サイズでも正確に動くことを目指しています。"
+            "thecronometro.es は実用ツールを最上部に配置し、一瞬で起動し、どの画面サイズでも正確に動くことを目指しています。"
           ]
         },
         {
@@ -545,7 +545,7 @@
     "contact": {
       "navLabel": "お問い合わせ",
       "breadcrumbLabel": "お問い合わせ",
-      "seoTitle": "お問い合わせ | thecronometro.net",
+      "seoTitle": "お問い合わせ | thecronometro.es",
       "seoDescription": "機能のご提案、不具合の報告、プライバシーに関するお問い合わせはこちらから。",
       "h1": "お問い合わせ",
       "lead": "特定のブラウザでの不具合報告や機能改善のご提案がありましたら、お気軽にお知らせください。",
@@ -553,7 +553,7 @@
         {
           "heading": "連絡方法",
           "paragraphs": [
-            "hola@thecronometro.net 宛てに直接メールをお送りいただくか、下のフォームから下書きを作成してください。不具合の場合はご利用端末とブラウザをご記載ください。",
+            "hola@thecronometro.es 宛てに直接メールをお送りいただくか、下のフォームから下書きを作成してください。不具合の場合はご利用端末とブラウザをご記載ください。",
             "通常、24〜48営業時間以内に返信いたします。"
           ]
         }
@@ -562,10 +562,10 @@
     "privacy": {
       "navLabel": "プライバシー",
       "breadcrumbLabel": "プライバシーポリシー",
-      "seoTitle": "プライバシーポリシー | thecronometro.net",
-      "seoDescription": "thecronometro.net のプライバシーポリシー：アカウント不要、端末内ローカル保存、追跡Cookieなし。",
+      "seoTitle": "プライバシーポリシー | thecronometro.es",
+      "seoDescription": "thecronometro.es のプライバシーポリシー：アカウント不要、端末内ローカル保存、追跡Cookieなし。",
       "h1": "プライバシーポリシー",
-      "lead": "thecronometro.net はプライバシー・バイ・デザインに基づいて構築されています。計測処理はすべてお使いのブラウザ内で完結します。",
+      "lead": "thecronometro.es はプライバシー・バイ・デザインに基づいて構築されています。計測処理はすべてお使いのブラウザ内で完結します。",
       "sections": [
         {
           "heading": "1. 端末内に保存されるデータ",
@@ -583,7 +583,7 @@
         {
           "heading": "3. ユーザーの権利",
           "paragraphs": [
-            "メールでお問い合わせいただいた際のアドレスは返信目的にのみ使用します。削除をご希望の場合は hola@thecronometro.net までご連絡ください。"
+            "メールでお問い合わせいただいた際のアドレスは返信目的にのみ使用します。削除をご希望の場合は hola@thecronometro.es までご連絡ください。"
           ]
         }
       ]
@@ -591,15 +591,15 @@
     "terms": {
       "navLabel": "利用規約",
       "breadcrumbLabel": "利用規約",
-      "seoTitle": "利用規約 | thecronometro.net",
-      "seoDescription": "thecronometro.net が提供する無料オンラインストップウォッチ・タイマーの利用規約。",
+      "seoTitle": "利用規約 | thecronometro.es",
+      "seoDescription": "thecronometro.es が提供する無料オンラインストップウォッチ・タイマーの利用規約。",
       "h1": "利用規約",
-      "lead": "thecronometro.net をご利用いただくことで、ツールを無料かつ安定して提供するための以下のシンプルな規約に同意したものとみなされます。",
+      "lead": "thecronometro.es をご利用いただくことで、ツールを無料かつ安定して提供するための以下のシンプルな規約に同意したものとみなされます。",
       "sections": [
         {
           "heading": "1. 無料提供",
           "paragraphs": [
-            "thecronometro.net 上のすべての計測ツールは個人・教育・業務用途で無料にてご利用いただけます。"
+            "thecronometro.es 上のすべての計測ツールは個人・教育・業務用途で無料にてご利用いただけます。"
           ]
         },
         {

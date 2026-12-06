@@ -1,6 +1,6 @@
 {
   "site": {
-    "brand": "thecronometro.net",
+    "brand": "thecronometro.es",
     "tagline": "브라우저 기반 정밀 시간 측정 도구",
     "homeBreadcrumb": "홈",
     "skipToTool": "스톱워치로 바로 이동",
@@ -8,11 +8,11 @@
     "themeToLight": "라이트 테마로 전환",
     "themeToDark": "다크 테마로 전환",
     "updatedLabel": "최근 업데이트",
-    "authorLine": "thecronometro.net 편집팀 작성 및 검수",
+    "authorLine": "thecronometro.es 편집팀 작성 및 검수",
     "aboutLinkText": "정밀도와 설계 원칙 자세히 보기",
     "relatedToolsTitle": "다른 무료 온라인 시간 도구",
     "relatedToolsSubtitle": "공부, 운동, 발표 상황에 맞는 시간 도구를 선택하세요.",
-    "footerCopyright": "© 2026 thecronometro.net. 무료 온라인 시간 도구.",
+    "footerCopyright": "© 2026 thecronometro.es. 무료 온라인 시간 도구.",
     "footerNote": "회원가입 없음, 추적 쿠키 없음, 오프라인 PWA 설치 지원.",
     "offlineBadge": "오프라인 모드 활성",
     "installApp": "앱 설치",
@@ -96,9 +96,9 @@
     "submitLabel": "이메일 앱에서 초안 열기",
     "copyEmailLabel": "이메일 주소 복사",
     "emailCopied": "이메일 복사됨",
-    "directEmail": "hola@thecronometro.net",
+    "directEmail": "hola@thecronometro.es",
     "successTitle": "이메일 초안 준비 완료",
-    "successBody": "기본 이메일 앱에서 hola@thecronometro.net 수신 초안이 열립니다. 주소를 직접 복사할 수도 있습니다.",
+    "successBody": "기본 이메일 앱에서 hola@thecronometro.es 수신 초안이 열립니다. 주소를 직접 복사할 수도 있습니다.",
     "errorMissing": "계속하기 전에 이름과 메시지를 입력해 주세요."
   },
   "navLinks": [
@@ -114,11 +114,11 @@
     "home": {
       "navLabel": "스톱워치",
       "breadcrumbLabel": "온라인 스톱워치",
-      "seoTitle": "무료 온라인 스톱워치 (구간 기록 · 0.01초) | thecronometro.net",
+      "seoTitle": "무료 온라인 스톱워치 (구간 기록 · 0.01초) | thecronometro.es",
       "seoDescription": "0.01초 단위 정밀 측정, 무제한 랩 기록, 전체 화면, 키보드 단축키, CSV 내보내기를 지원하는 무료 온라인 스톱워치. 오프라인에서도 작동합니다.",
       "h1": "무료 온라인 스톱워치",
       "ogSubtitle": "0.01초 정밀도 · 구간 랩 기록 · 전체 화면",
-      "appName": "온라인 스톱워치 — thecronometro.net",
+      "appName": "온라인 스톱워치 — thecronometro.es",
       "featureList": [
         "performance.now() 기반 0.01초(센티초) 정밀 측정",
         "구간 시간과 누적 시간을 무제한 랩으로 기록",
@@ -173,11 +173,11 @@
     "big": {
       "navLabel": "전체 화면",
       "breadcrumbLabel": "대형 스톱워치",
-      "seoTitle": "대형 온라인 스톱워치 전체 화면 | thecronometro.net",
+      "seoTitle": "대형 온라인 스톱워치 전체 화면 | thecronometro.es",
       "seoDescription": "강의실, 헬스장, 무대, 프로젝터에서 멀리서도 한눈에 읽히는 초대형 고대비 온라인 스톱워치. 클릭 한 번으로 전체 화면 실행.",
       "h1": "대형 온라인 스톱워치",
       "ogSubtitle": "초대형 숫자 · 원거리 시인성 · 전체 화면",
-      "appName": "대형 스톱워치 — thecronometro.net",
+      "appName": "대형 스톱워치 — thecronometro.es",
       "featureList": [
         "공간 반대편에서도 선명하게 보이는 초대형 숫자",
         "한 번의 클릭 또는 F 키로 전체 화면 전환",
@@ -229,11 +229,11 @@
     "digital": {
       "navLabel": "디지털",
       "breadcrumbLabel": "디지털 스톱워치",
-      "seoTitle": "디지털 스톱워치 온라인 (0.01초 · 랩 통계) | thecronometro.net",
+      "seoTitle": "디지털 스톱워치 온라인 (0.01초 · 랩 통계) | thecronometro.es",
       "seoDescription": "0.01초 정밀 표시, 최고·최저·평균 랩 자동 통계, 원클릭 CSV 내보내기를 제공하는 온라인 디지털 스톱워치.",
       "h1": "온라인 디지털 스톱워치",
       "ogSubtitle": "0.01초 정밀도 · 랩 통계 분석 · CSV 내보내기",
-      "appName": "디지털 스톱워치 — thecronometro.net",
+      "appName": "디지털 스톱워치 — thecronometro.es",
       "featureList": [
         "선명한 HH:MM:SS.cc 고정폭 디지털 표시",
         "최고·최저·평균 랩 자동 계산",
@@ -286,11 +286,11 @@
     "timer": {
       "navLabel": "타이머",
       "breadcrumbLabel": "온라인 타이머",
-      "seoTitle": "알람 포함 무료 온라인 타이머 | thecronometro.net",
+      "seoTitle": "알람 포함 무료 온라인 타이머 | thecronometro.es",
       "seoDescription": "5·10·25·45·60분 빠른 프리셋, 시·분·초 직접 입력, 웹 오디오 알람, 브라우저 탭 남은 시간 표시를 지원하는 무료 온라인 타이머.",
       "h1": "무료 온라인 타이머",
       "ogSubtitle": "빠른 프리셋 · 사용자 지정 시간 · 내장 알람",
-      "appName": "온라인 타이머 — thecronometro.net",
+      "appName": "온라인 타이머 — thecronometro.es",
       "featureList": [
         "1·5·10·25·45·60분 원터치 프리셋",
         "시·분·초 단위 자유 설정",
@@ -343,11 +343,11 @@
     "countdown": {
       "navLabel": "카운트다운",
       "breadcrumbLabel": "카운트다운 타이머",
-      "seoTitle": "라벨 포함 무료 카운트다운 타이머 | thecronometro.net",
+      "seoTitle": "라벨 포함 무료 카운트다운 타이머 | thecronometro.es",
       "seoDescription": "이벤트 제목 라벨, 진행률 막대, 전체 화면, 알람을 지원하는 무료 온라인 카운트다운 타이머. 세미나, 시험, 방송 대기에 최적화.",
       "h1": "온라인 카운트다운 타이머",
       "ogSubtitle": "이벤트 라벨 · 진행 막대 · 깔끔한 알림",
-      "appName": "카운트다운 타이머 — thecronometro.net",
+      "appName": "카운트다운 타이머 — thecronometro.es",
       "featureList": [
         "시계 위에 크게 표시되는 사용자 지정 이벤트 라벨",
         "남은 비율을 직관적으로 보여주는 진행률 막대",
@@ -399,11 +399,11 @@
     "pomodoro": {
       "navLabel": "뽀모도로",
       "breadcrumbLabel": "뽀모도로 타이머",
-      "seoTitle": "무료 뽀모도로 타이머 25/5 온라인 | thecronometro.net",
+      "seoTitle": "무료 뽀모도로 타이머 25/5 온라인 | thecronometro.es",
       "seoDescription": "25분 집중, 5분 짧은 휴식, 4회마다 15분 긴 휴식 주기를 제공하는 무료 온라인 뽀모도로 타이머. 오늘 완료 횟수 자동 기록.",
       "h1": "온라인 뽀모도로 타이머",
       "ogSubtitle": "25 / 5 / 15 사이클 · 회차 카운터 · 방해 요소 제거",
-      "appName": "뽀모도로 타이머 — thecronometro.net",
+      "appName": "뽀모도로 타이머 — thecronometro.es",
       "featureList": [
         "표준 25분 집중, 5분 짧은 휴식, 15분 긴 휴식 사이클",
         "4회차 진행 표시 및 오늘 완료한 뽀모도로 개수 집계",
@@ -456,11 +456,11 @@
     "study": {
       "navLabel": "공부 타이머",
       "breadcrumbLabel": "공부 타이머",
-      "seoTitle": "무료 온라인 공부 타이머 (25/5 · 50/10 · 90/20) | thecronometro.net",
+      "seoTitle": "무료 온라인 공부 타이머 (25/5 · 50/10 · 90/20) | thecronometro.es",
       "seoDescription": "25/5, 50/10, 90/20 학습 블록, 과목 라벨, 오늘 공부한 시간(분) 자동 기록을 제공하는 무료 온라인 공부 타이머.",
       "h1": "온라인 공부 타이머",
       "ogSubtitle": "25/5 · 50/10 · 90/20 블록 · 오늘 공부 시간 기록",
-      "appName": "공부 타이머 — thecronometro.net",
+      "appName": "공부 타이머 — thecronometro.es",
       "featureList": [
         "원클릭 25/5, 50/10, 90/20 학습 프리셋",
         "공부 중인 과목이나 단원 입력 라벨",
@@ -514,16 +514,16 @@
     "about": {
       "navLabel": "소개",
       "breadcrumbLabel": "소개",
-      "seoTitle": "thecronometro.net 소개 — 정밀도와 설계 원칙",
-      "seoDescription": "performance.now 기반 정밀 측정, 로컬 저장 개인정보 보호, 오프라인 PWA를 지원하는 thecronometro.net을 소개합니다.",
-      "h1": "thecronometro.net 소개",
+      "seoTitle": "thecronometro.es 소개 — 정밀도와 설계 원칙",
+      "seoDescription": "performance.now 기반 정밀 측정, 로컬 저장 개인정보 보호, 오프라인 PWA를 지원하는 thecronometro.es을 소개합니다.",
+      "h1": "thecronometro.es 소개",
       "lead": "학생, 운동선수, 교사, 전문가를 위해 빠르고 정확하며 방해 요소가 없는 시간 측정 도구를 만듭니다.",
       "sections": [
         {
           "heading": "제작 배경",
           "paragraphs": [
             "많은 스톱워치 사이트들이 과도한 팝업과 무거운 스크립트로 정작 중요한 시계를 가리고, 오프라인에서는 작동하지 않습니다.",
-            "thecronometro.net은 화면 최상단에 시계를 곧바로 배치해 수 밀리초 내에 로딩되며 어떤 화면에서도 정확히 동작합니다."
+            "thecronometro.es은 화면 최상단에 시계를 곧바로 배치해 수 밀리초 내에 로딩되며 어떤 화면에서도 정확히 동작합니다."
           ]
         },
         {
@@ -545,15 +545,15 @@
     "contact": {
       "navLabel": "문의",
       "breadcrumbLabel": "문의하기",
-      "seoTitle": "문의하기 | thecronometro.net",
-      "seoDescription": "기능 제안, 브라우저 오류 제보 또는 개인정보 문의를 위해 thecronometro.net 팀에 연락하세요.",
+      "seoTitle": "문의하기 | thecronometro.es",
+      "seoDescription": "기능 제안, 브라우저 오류 제보 또는 개인정보 문의를 위해 thecronometro.es 팀에 연락하세요.",
       "h1": "문의하기",
       "lead": "특정 브라우저에서 오류를 발견했거나 개선 아이디어가 있다면 언제든 메시지를 보내주세요.",
       "sections": [
         {
           "heading": "연락 방법",
           "paragraphs": [
-            "hola@thecronometro.net으로 직접 메일을 보내거나 아래 양식을 통해 메일 초안을 작성할 수 있습니다. 오류 신고 시 기기와 브라우저 정보를 적어주세요.",
+            "hola@thecronometro.es으로 직접 메일을 보내거나 아래 양식을 통해 메일 초안을 작성할 수 있습니다. 오류 신고 시 기기와 브라우저 정보를 적어주세요.",
             "보통 영업일 기준 24~48시간 내에 답변드립니다."
           ]
         }
@@ -562,10 +562,10 @@
     "privacy": {
       "navLabel": "개인정보",
       "breadcrumbLabel": "개인정보처리방침",
-      "seoTitle": "개인정보처리방침 | thecronometro.net",
-      "seoDescription": "thecronometro.net 개인정보처리방침: 계정 없음, 기기 내 로컬 저장만 사용, 추적 쿠키 미사용.",
+      "seoTitle": "개인정보처리방침 | thecronometro.es",
+      "seoDescription": "thecronometro.es 개인정보처리방침: 계정 없음, 기기 내 로컬 저장만 사용, 추적 쿠키 미사용.",
       "h1": "개인정보처리방침",
-      "lead": "thecronometro.net은 설계 단계부터 개인정보 보호를 최우선으로 합니다. 모든 도구는 추적 프로필 없이 브라우저 내에서만 실행됩니다.",
+      "lead": "thecronometro.es은 설계 단계부터 개인정보 보호를 최우선으로 합니다. 모든 도구는 추적 프로필 없이 브라우저 내에서만 실행됩니다.",
       "sections": [
         {
           "heading": "1. 기기에 로컬 저장되는 데이터",
@@ -583,7 +583,7 @@
         {
           "heading": "3. 이용자의 권리",
           "paragraphs": [
-            "이메일로 문의하신 경우 회신 목적으로만 주소를 사용합니다. 삭제 요청은 hola@thecronometro.net으로 보내주세요."
+            "이메일로 문의하신 경우 회신 목적으로만 주소를 사용합니다. 삭제 요청은 hola@thecronometro.es으로 보내주세요."
           ]
         }
       ]
@@ -591,15 +591,15 @@
     "terms": {
       "navLabel": "이용약관",
       "breadcrumbLabel": "이용약관",
-      "seoTitle": "이용약관 | thecronometro.net",
-      "seoDescription": "thecronometro.net 온라인 스톱워치, 타이머, 뽀모도로 도구의 무료 이용약관.",
+      "seoTitle": "이용약관 | thecronometro.es",
+      "seoDescription": "thecronometro.es 온라인 스톱워치, 타이머, 뽀모도로 도구의 무료 이용약관.",
       "h1": "이용약관",
-      "lead": "thecronometro.net을 이용함으로써 서비스를 무료이고 안정적으로 유지하기 위한 다음의 간단한 약관에 동의하게 됩니다.",
+      "lead": "thecronometro.es을 이용함으로써 서비스를 무료이고 안정적으로 유지하기 위한 다음의 간단한 약관에 동의하게 됩니다.",
       "sections": [
         {
           "heading": "1. 무료 서비스",
           "paragraphs": [
-            "thecronometro.net의 모든 시간 도구는 개인, 교육, 업무 목적에서 무료로 제공됩니다."
+            "thecronometro.es의 모든 시간 도구는 개인, 교육, 업무 목적에서 무료로 제공됩니다."
           ]
         },
         {

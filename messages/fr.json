@@ -1,6 +1,6 @@
 {
   "site": {
-    "brand": "thecronometro.net",
+    "brand": "thecronometro.es",
     "tagline": "Chronomètre et minuteur précis dans votre navigateur",
     "homeBreadcrumb": "Accueil",
     "skipToTool": "Aller au chronomètre",
@@ -8,11 +8,11 @@
     "themeToLight": "Passer au thème clair",
     "themeToDark": "Passer au thème sombre",
     "updatedLabel": "Dernière mise à jour",
-    "authorLine": "Rédigé et vérifié par l’équipe éditoriale de thecronometro.net",
+    "authorLine": "Rédigé et vérifié par l’équipe éditoriale de thecronometro.es",
     "aboutLinkText": "Découvrir notre méthode de précision",
     "relatedToolsTitle": "Autres outils de temps gratuits",
     "relatedToolsSubtitle": "Choisissez l’instrument adapté pour étudier, vous entraîner ou animer une réunion.",
-    "footerCopyright": "© 2026 thecronometro.net. Outils de mesure du temps gratuits en ligne.",
+    "footerCopyright": "© 2026 thecronometro.es. Outils de mesure du temps gratuits en ligne.",
     "footerNote": "Sans inscription, sans cookies publicitaires et utilisable hors ligne (PWA).",
     "offlineBadge": "Mode hors ligne actif",
     "installApp": "Installer l’app",
@@ -96,9 +96,9 @@
     "submitLabel": "Ouvrir dans ma messagerie",
     "copyEmailLabel": "Copier l’adresse e-mail",
     "emailCopied": "E-mail copié",
-    "directEmail": "hola@thecronometro.net",
+    "directEmail": "hola@thecronometro.es",
     "successTitle": "Brouillon prêt",
-    "successBody": "Votre messagerie va ouvrir un message vers hola@thecronometro.net.",
+    "successBody": "Votre messagerie va ouvrir un message vers hola@thecronometro.es.",
     "errorMissing": "Veuillez saisir votre nom et votre message."
   },
   "navLinks": [
@@ -142,11 +142,11 @@
     "home": {
       "navLabel": "Chronomètre",
       "breadcrumbLabel": "Chronomètre en ligne",
-      "seoTitle": "Chronomètre en Ligne Gratuit et Précis | thecronometro.net",
+      "seoTitle": "Chronomètre en Ligne Gratuit et Précis | thecronometro.es",
       "seoDescription": "Chronomètre en ligne gratuit avec centièmes de seconde, temps intermédiaires, plein écran et raccourcis clavier. Fonctionne hors ligne.",
       "h1": "Chronomètre en ligne gratuit",
       "ogSubtitle": "Centièmes de seconde · Temps au tour · Mode plein écran",
-      "appName": "Chronomètre en ligne — thecronometro.net",
+      "appName": "Chronomètre en ligne — thecronometro.es",
       "featureList": [
         "Précision au centième via performance.now()",
         "Tours illimités avec temps intermédiaire et cumulé",
@@ -271,11 +271,11 @@
     "big": {
       "navLabel": "Grand écran",
       "breadcrumbLabel": "Grand chronomètre",
-      "seoTitle": "Grand Chronomètre en Ligne Plein Écran | thecronometro.net",
+      "seoTitle": "Grand Chronomètre en Ligne Plein Écran | thecronometro.es",
       "seoDescription": "Chronomètre géant lisible à distance en plein écran pour salles de classe, gymnases, examens et présentations. Gratuit et sans publicité intrusive.",
       "h1": "Grand chronomètre en ligne",
       "ogSubtitle": "Chiffres géants · Lecture à distance · Plein écran",
-      "appName": "Grand chronomètre — thecronometro.net",
+      "appName": "Grand chronomètre — thecronometro.es",
       "featureList": [
         "Chiffres géants à contraste élevé",
         "Mode plein écran en un clic",
@@ -385,11 +385,11 @@
     "digital": {
       "navLabel": "Numérique",
       "breadcrumbLabel": "Chronomètre numérique",
-      "seoTitle": "Chronomètre Numérique en Ligne avec Centièmes | thecronometro.net",
+      "seoTitle": "Chronomètre Numérique en Ligne avec Centièmes | thecronometro.es",
       "seoDescription": "Chronomètre numérique précis au centième de seconde avec calcul automatique du meilleur tour, du plus lent et de la moyenne, plus export CSV.",
       "h1": "Chronomètre numérique en ligne",
       "ogSubtitle": "Précision 0,01 s · Statistiques de tours · Export CSV",
-      "appName": "Chronomètre numérique — thecronometro.net",
+      "appName": "Chronomètre numérique — thecronometro.es",
       "featureList": [
         "Affichage HH:MM:SS.cc net",
         "Calcul meilleur, pire et moyenne",
@@ -499,11 +499,11 @@
     "timer": {
       "navLabel": "Minuteur",
       "breadcrumbLabel": "Minuteur en ligne",
-      "seoTitle": "Minuteur en Ligne Gratuit avec Alarme | thecronometro.net",
+      "seoTitle": "Minuteur en Ligne Gratuit avec Alarme | thecronometro.es",
       "seoDescription": "Minuteur gratuit avec alarme sonore Web Audio, raccourcis (5, 10, 25, 45, 60 min), durée personnalisée et temps restant dans l’onglet.",
       "h1": "Minuteur en ligne avec alarme",
       "ogSubtitle": "Raccourcis rapides · Durée libre · Alarme intégrée",
-      "appName": "Minuteur en ligne — thecronometro.net",
+      "appName": "Minuteur en ligne — thecronometro.es",
       "featureList": [
         "Préréglages 5, 10, 25, 45 et 60 min",
         "Saisie manuelle H:M:S",
@@ -613,11 +613,11 @@
     "countdown": {
       "navLabel": "Compte à rebours",
       "breadcrumbLabel": "Compte à rebours",
-      "seoTitle": "Compte à Rebours en Ligne Gratuit | thecronometro.net",
+      "seoTitle": "Compte à Rebours en Ligne Gratuit | thecronometro.es",
       "seoDescription": "Compte à rebours personnalisable avec titre d’événement, barre de progression visuelle, mode plein écran et alarme. Parfait pour conférences et cours.",
       "h1": "Compte à rebours en ligne",
       "ogSubtitle": "Libellé d’événement · Barre de progression · Alarme",
-      "appName": "Compte à rebours — thecronometro.net",
+      "appName": "Compte à rebours — thecronometro.es",
       "featureList": [
         "Libellé modifiable au-dessus du compteur",
         "Barre de progression visuelle",
@@ -727,11 +727,11 @@
     "pomodoro": {
       "navLabel": "Pomodoro",
       "breadcrumbLabel": "Minuteur Pomodoro",
-      "seoTitle": "Minuteur Pomodoro en Ligne 25/5 Gratuit | thecronometro.net",
+      "seoTitle": "Minuteur Pomodoro en Ligne 25/5 Gratuit | thecronometro.es",
       "seoDescription": "Minuteur Pomodoro gratuit avec cycles de 25 min de concentration, 5 min de pause et grande pause de 15 min toutes les 4 sessions.",
       "h1": "Minuteur Pomodoro en ligne",
       "ogSubtitle": "Cycles 25 / 5 / 15 · Compteur quotidien · Zéro distraction",
-      "appName": "Minuteur Pomodoro — thecronometro.net",
+      "appName": "Minuteur Pomodoro — thecronometro.es",
       "featureList": [
         "Cycles 25 / 5 / 15 prêts à l’emploi",
         "Suivi des 4 blocs et total du jour",
@@ -845,11 +845,11 @@
     "study": {
       "navLabel": "Étude",
       "breadcrumbLabel": "Minuteur d’étude",
-      "seoTitle": "Minuteur pour Étudier (25/5, 50/10, 90/20) | thecronometro.net",
+      "seoTitle": "Minuteur pour Étudier (25/5, 50/10, 90/20) | thecronometro.es",
       "seoDescription": "Minuteur d’étude gratuit avec blocs 25/5, 50/10 et 90/20, champ matière et compteur de minutes étudiées aujourd’hui.",
       "h1": "Minuteur pour étudier en ligne",
       "ogSubtitle": "Blocs 25/5 · 50/10 · 90/20 · Suivi quotidien local",
-      "appName": "Minuteur d’étude — thecronometro.net",
+      "appName": "Minuteur d’étude — thecronometro.es",
       "featureList": [
         "Modèles 25/5, 50/10 et 90/20 en un clic",
         "Champ pour noter la matière étudiée",
@@ -961,9 +961,9 @@
     "about": {
       "navLabel": "À propos",
       "breadcrumbLabel": "À propos",
-      "seoTitle": "À propos de thecronometro.net",
-      "seoDescription": "Découvrez comment thecronometro.net garantit une précision au centième, le respect de la vie privée et le mode hors ligne.",
-      "h1": "À propos de thecronometro.net",
+      "seoTitle": "À propos de thecronometro.es",
+      "seoDescription": "Découvrez comment thecronometro.es garantit une précision au centième, le respect de la vie privée et le mode hors ligne.",
+      "h1": "À propos de thecronometro.es",
       "lead": "Des outils de temps rapides, fiables et sans distraction.",
       "sections": [
         {
@@ -978,15 +978,15 @@
     "contact": {
       "navLabel": "Contact",
       "breadcrumbLabel": "Contact",
-      "seoTitle": "Contact | thecronometro.net",
-      "seoDescription": "Contactez l’équipe thecronometro.net pour toute suggestion ou question.",
+      "seoTitle": "Contact | thecronometro.es",
+      "seoDescription": "Contactez l’équipe thecronometro.es pour toute suggestion ou question.",
       "h1": "Contact",
       "lead": "Une suggestion ou un bug à signaler ? Écrivez-nous.",
       "sections": [
         {
           "heading": "Nous écrire",
           "paragraphs": [
-            "Utilisez le formulaire ci-dessous ou écrivez à hola@thecronometro.net."
+            "Utilisez le formulaire ci-dessous ou écrivez à hola@thecronometro.es."
           ]
         }
       ]
@@ -994,8 +994,8 @@
     "privacy": {
       "navLabel": "Confidentialité",
       "breadcrumbLabel": "Confidentialité",
-      "seoTitle": "Politique de confidentialité | thecronometro.net",
-      "seoDescription": "Politique de confidentialité transparente de thecronometro.net : aucun suivi, stockage local uniquement.",
+      "seoTitle": "Politique de confidentialité | thecronometro.es",
+      "seoDescription": "Politique de confidentialité transparente de thecronometro.es : aucun suivi, stockage local uniquement.",
       "h1": "Politique de confidentialité",
       "lead": "Aucun compte ni cookie publicitaire.",
       "sections": [
@@ -1010,8 +1010,8 @@
     "terms": {
       "navLabel": "Conditions",
       "breadcrumbLabel": "Conditions d’utilisation",
-      "seoTitle": "Conditions d’utilisation | thecronometro.net",
-      "seoDescription": "Conditions d’utilisation gratuites de thecronometro.net.",
+      "seoTitle": "Conditions d’utilisation | thecronometro.es",
+      "seoDescription": "Conditions d’utilisation gratuites de thecronometro.es.",
       "h1": "Conditions d’utilisation",
       "lead": "Service gratuit et ouvert.",
       "sections": [

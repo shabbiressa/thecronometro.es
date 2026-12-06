@@ -38,11 +38,11 @@ export function SiteHeader({ locale, pageId, dict }: SiteHeaderProps) {
 
   return (
     <header className="border-b border-slate-200/80 bg-white/90 dark:border-slate-800/80 dark:bg-[#090d16]/90">
-      <div className="mx-auto flex h-14 max-w-6xl items-center justify-between gap-4 px-4 sm:px-6 lg:gap-8">
+      <div className="mx-auto flex h-14 max-w-6xl items-center justify-between gap-2 px-3 sm:gap-4 sm:px-6 lg:gap-8">
         {/* Zone 1: Single-line brand wordmark */}
         <a
           href={homeHref}
-          className="text-base font-bold tracking-tight text-slate-900 whitespace-nowrap shrink-0 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-sky-500 dark:text-slate-50 sm:text-lg"
+          className="min-w-0 truncate text-[15px] font-bold tracking-tight text-slate-900 whitespace-nowrap focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-sky-500 dark:text-slate-50 sm:text-lg"
         >
           {dict.site.brand}
         </a>

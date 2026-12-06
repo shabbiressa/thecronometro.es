@@ -1,4 +1,4 @@
-# thecronometro.net
+# thecronometro.es
 
 > Free, distraction-free online stopwatch, timer, countdown, Pomodoro, and study clock in 18 languages (Spanish primary at root, plus English, Hindi, Russian, French, German, Italian, Portuguese, Bengali, Japanese, Korean, Malay, Polish, Indonesian, Arabic RTL, Bulgarian, Turkish, and Swedish). Runs offline as a PWA with monotonic centisecond precision.
 
@@ -12,42 +12,42 @@ Last updated: 2026-12-05
 - No sign-up, no tracking cookies, dark-first UI with light mode toggle, full Arabic RTL support, WCAG 2.2 AA accessible.
 
 ## Spanish (Primary — es-ES, x-default)
-- Cronómetro online: https://thecronometro.net/
-- Temporizador online: https://thecronometro.net/temporizador
-- Cronómetro Pomodoro: https://thecronometro.net/cronometro-pomodoro
-- Cronómetro para estudiar: https://thecronometro.net/cronometro-estudio
-- Cronómetro grande pantalla completa: https://thecronometro.net/cronometro-grande
-- Cronómetro digital: https://thecronometro.net/cronometro-digital
-- Cuenta regresiva: https://thecronometro.net/cuenta-regresiva
+- Cronómetro online: https://thecronometro.es/
+- Temporizador online: https://thecronometro.es/temporizador
+- Cronómetro Pomodoro: https://thecronometro.es/cronometro-pomodoro
+- Cronómetro para estudiar: https://thecronometro.es/cronometro-estudio
+- Cronómetro grande pantalla completa: https://thecronometro.es/cronometro-grande
+- Cronómetro digital: https://thecronometro.es/cronometro-digital
+- Cuenta regresiva: https://thecronometro.es/cuenta-regresiva
 
 ## English (en)
-- Online stopwatch: https://thecronometro.net/en
-- Online timer: https://thecronometro.net/en/timer
-- Pomodoro timer: https://thecronometro.net/en/pomodoro-timer
-- Study timer: https://thecronometro.net/en/study-timer
-- Big stopwatch: https://thecronometro.net/en/big-stopwatch
-- Digital stopwatch: https://thecronometro.net/en/digital-stopwatch
-- Countdown timer: https://thecronometro.net/en/countdown-timer
+- Online stopwatch: https://thecronometro.es/en
+- Online timer: https://thecronometro.es/en/timer
+- Pomodoro timer: https://thecronometro.es/en/pomodoro-timer
+- Study timer: https://thecronometro.es/en/study-timer
+- Big stopwatch: https://thecronometro.es/en/big-stopwatch
+- Digital stopwatch: https://thecronometro.es/en/digital-stopwatch
+- Countdown timer: https://thecronometro.es/en/countdown-timer
 
 ## Multilingual Home URLs (18 Languages)
-- Español (es): https://thecronometro.net/
-- English (en): https://thecronometro.net/en
-- हिन्दी (hi): https://thecronometro.net/hi
-- Русский (ru): https://thecronometro.net/ru
-- Français (fr): https://thecronometro.net/fr
-- Deutsch (de): https://thecronometro.net/de
-- Italiano (it): https://thecronometro.net/it
-- Português (pt): https://thecronometro.net/pt
-- বাংলা (bn): https://thecronometro.net/bn
-- 日本語 (ja): https://thecronometro.net/ja
-- 한국어 (ko): https://thecronometro.net/ko
-- Bahasa Melayu (ms): https://thecronometro.net/ms
-- Polski (pl): https://thecronometro.net/pl
-- Bahasa Indonesia (id): https://thecronometro.net/id
-- العربية (ar, RTL): https://thecronometro.net/ar
-- Български (bg): https://thecronometro.net/bg
-- Türkçe (tr): https://thecronometro.net/tr
-- Svenska (sv): https://thecronometro.net/sv
+- Español (es): https://thecronometro.es/
+- English (en): https://thecronometro.es/en
+- हिन्दी (hi): https://thecronometro.es/hi
+- Русский (ru): https://thecronometro.es/ru
+- Français (fr): https://thecronometro.es/fr
+- Deutsch (de): https://thecronometro.es/de
+- Italiano (it): https://thecronometro.es/it
+- Português (pt): https://thecronometro.es/pt
+- বাংলা (bn): https://thecronometro.es/bn
+- 日本語 (ja): https://thecronometro.es/ja
+- 한국어 (ko): https://thecronometro.es/ko
+- Bahasa Melayu (ms): https://thecronometro.es/ms
+- Polski (pl): https://thecronometro.es/pl
+- Bahasa Indonesia (id): https://thecronometro.es/id
+- العربية (ar, RTL): https://thecronometro.es/ar
+- Български (bg): https://thecronometro.es/bg
+- Türkçe (tr): https://thecronometro.es/tr
+- Svenska (sv): https://thecronometro.es/sv
 
 ## Full Documentation
-- Extended summary: https://thecronometro.net/llms-full.txt
+- Extended summary: https://thecronometro.es/llms-full.txt

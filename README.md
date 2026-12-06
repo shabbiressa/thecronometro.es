@@ -1,4 +1,4 @@
-# thecronometro.net
+# thecronometro.es
 
 Multi-language (18 languages), offline-ready online stopwatch, timer, countdown, Pomodoro, and study timer built with Next.js 15 App Router, TypeScript strict mode, and Tailwind CSS v4.
 
@@ -31,13 +31,13 @@ npm run start
 
 1. Push this repository to GitHub/GitLab/Bitbucket.
 2. Import the project in Vercel (`Framework Preset: Next.js`).
-3. Add the primary domain `thecronometro.net` and `www.thecronometro.net` in Vercel Project Settings → Domains (Vercel and `vercel.json` + `middleware.ts` enforce 301 `www` → `thecronometro.net` redirect).
+3. Add the primary domain `thecronometro.es` and `www.thecronometro.es` in Vercel Project Settings → Domains (Vercel and `vercel.json` + `middleware.ts` enforce 301 `www` → `thecronometro.es` redirect).
 4. Verify `/sitemap.xml`, `/robots.txt`, `/llms.txt`, `/manifest.webmanifest`, and `/sw.js` after deployment.
 
 ## Manual Action Items Before Launch
 
 1. **Brand Logo**: Replace the generated vector/PNG icons in `public/icon.svg`, `public/pwa-*.png`, and `public/apple-touch-icon.png` with final brand artwork if desired.
-2. **Domain & DNS**: Point `thecronometro.net` and `www.thecronometro.net` to Vercel and verify HTTPS SSL provisioning.
+2. **Domain & DNS**: Point `thecronometro.es` and `www.thecronometro.es` to Vercel and verify HTTPS SSL provisioning.
 3. **Analytics (Optional)**: If adding privacy-friendly analytics (e.g. Plausible or GA4), load via `next/script` with `strategy="lazyOnload"` in `app/[locale]/layout.tsx` and update the Privacy Policy if tracking cookies are introduced.
 4. **Social Profiles**: Add verified social URLs to `sameAs` in `lib/schema/builders.ts` (`buildOrganizationSchema`).
-5. **Contact Email**: Ensure `hola@thecronometro.net` inbox/forwarding is active.
+5. **Contact Email**: Ensure `hola@thecronometro.es` inbox/forwarding is active.

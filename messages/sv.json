@@ -1,6 +1,6 @@
 {
   "site": {
-    "brand": "thecronometro.net",
+    "brand": "thecronometro.es",
     "tagline": "Exakt tidtagning direkt i webbläsaren",
     "homeBreadcrumb": "Hem",
     "skipToTool": "Gå till stoppuret",
@@ -8,11 +8,11 @@
     "themeToLight": "Byt till ljust tema",
     "themeToDark": "Byt till mörkt tema",
     "updatedLabel": "Senast uppdaterad",
-    "authorLine": "Skriven och granskad av redaktionen på thecronometro.net",
+    "authorLine": "Skriven och granskad av redaktionen på thecronometro.es",
     "aboutLinkText": "Läs om vår precision",
     "relatedToolsTitle": "Fler gratis tidverktyg",
     "relatedToolsSubtitle": "Välj rätt verktyg för studier, träning eller presentationer.",
-    "footerCopyright": "© 2026 thecronometro.net. Gratis tidtagarverktyg online.",
+    "footerCopyright": "© 2026 thecronometro.es. Gratis tidtagarverktyg online.",
     "footerNote": "Ingen registrering, inga spårningscookies och fungerar offline som PWA.",
     "offlineBadge": "Offlineläge aktivt",
     "installApp": "Installera app",
@@ -96,9 +96,9 @@
     "submitLabel": "Öppna i e-postapp",
     "copyEmailLabel": "Kopiera e-post",
     "emailCopied": "Kopierad",
-    "directEmail": "hola@thecronometro.net",
+    "directEmail": "hola@thecronometro.es",
     "successTitle": "Utkast klart",
-    "successBody": "Skicka till hola@thecronometro.net.",
+    "successBody": "Skicka till hola@thecronometro.es.",
     "errorMissing": "Ange namn och meddelande."
   },
   "navLinks": [
@@ -142,11 +142,11 @@
     "home": {
       "navLabel": "Stoppur",
       "breadcrumbLabel": "Online-stoppur",
-      "seoTitle": "Gratis Stoppur Online med Hundradelar | thecronometro.net",
+      "seoTitle": "Gratis Stoppur Online med Hundradelar | thecronometro.es",
       "seoDescription": "Exakt gratis online-stoppur med hundradels sekunder, varvtider, helskärm och CSV-export. Fungerar offline.",
       "h1": "Gratis stoppur online",
       "ogSubtitle": "Hundradelar · Varvtider · Helskärm",
-      "appName": "Online-stoppur — thecronometro.net",
+      "appName": "Online-stoppur — thecronometro.es",
       "featureList": [
         "Hundradels precision med performance.now()",
         "Obegränsat antal varv",
@@ -268,11 +268,11 @@
     "big": {
       "navLabel": "Stort",
       "breadcrumbLabel": "Stort stoppur",
-      "seoTitle": "Stort Stoppur Online i Helskärm | thecronometro.net",
+      "seoTitle": "Stort Stoppur Online i Helskärm | thecronometro.es",
       "seoDescription": "Stort stoppur med jättesiffror i helskärm för gym, klassrum och projektorer.",
       "h1": "Stort stoppur online",
       "ogSubtitle": "Jättesiffror · Helskärm · Hög kontrast",
-      "appName": "Stort stoppur — thecronometro.net",
+      "appName": "Stort stoppur — thecronometro.es",
       "featureList": [
         "Extra stora siffror",
         "Ett klick till helskärm",
@@ -386,11 +386,11 @@
     "digital": {
       "navLabel": "Digitalt",
       "breadcrumbLabel": "Digitalt stoppur",
-      "seoTitle": "Digitalt Stoppur med Hundradelar | thecronometro.net",
+      "seoTitle": "Digitalt Stoppur med Hundradelar | thecronometro.es",
       "seoDescription": "Exakt digitalt stoppur med hundradelar, snabbaste/långsammaste/snittvarv och CSV-export.",
       "h1": "Digitalt stoppur online",
       "ogSubtitle": "0,01 s · Varvstatistik · CSV",
-      "appName": "Digitalt stoppur — thecronometro.net",
+      "appName": "Digitalt stoppur — thecronometro.es",
       "featureList": [
         "Tydlig HH:MM:SS.cc",
         "Snabbaste/långsammaste/snitt",
@@ -504,11 +504,11 @@
     "timer": {
       "navLabel": "Timer",
       "breadcrumbLabel": "Timer online",
-      "seoTitle": "Gratis Timer Online med Larm | thecronometro.net",
+      "seoTitle": "Gratis Timer Online med Larm | thecronometro.es",
       "seoDescription": "Gratis timer med Web Audio-larm, snabbval (5, 10, 25, 45, 60 min), egen tid och återstående tid i fliken.",
       "h1": "Online-timer med larm",
       "ogSubtitle": "Snabbval · Egen tid · Ljudlarm",
-      "appName": "Timer online — thecronometro.net",
+      "appName": "Timer online — thecronometro.es",
       "featureList": [
         "Snabbval 5–60 min",
         "Valfri H:M:S",
@@ -626,11 +626,11 @@
     "countdown": {
       "navLabel": "Nedräkning",
       "breadcrumbLabel": "Nedräkning",
-      "seoTitle": "Gratis Nedräkning Online med Etikett | thecronometro.net",
+      "seoTitle": "Gratis Nedräkning Online med Etikett | thecronometro.es",
       "seoDescription": "Anpassningsbar nedräkning med händelseetikett, förloppsindikator och helskärm.",
       "h1": "Nedräkning online",
       "ogSubtitle": "Etikett · Förlopp · Larm",
-      "appName": "Nedräkning — thecronometro.net",
+      "appName": "Nedräkning — thecronometro.es",
       "featureList": [
         "Valfri händelseetikett",
         "Visuell förloppsindikator",
@@ -744,11 +744,11 @@
     "pomodoro": {
       "navLabel": "Pomodoro",
       "breadcrumbLabel": "Pomodoro-timer",
-      "seoTitle": "Pomodoro-Timer Online 25/5 Gratis | thecronometro.net",
+      "seoTitle": "Pomodoro-Timer Online 25/5 Gratis | thecronometro.es",
       "seoDescription": "Gratis Pomodoro-timer med 25 min fokus, 5 min kort paus och 15 min lång paus efter 4 cykler.",
       "h1": "Pomodoro-timer online",
       "ogSubtitle": "25 / 5 / 15 cykler · Dagsräknare",
-      "appName": "Pomodoro-timer — thecronometro.net",
+      "appName": "Pomodoro-timer — thecronometro.es",
       "featureList": [
         "25/5/15-cykler",
         "4-rundorsräknare",
@@ -866,11 +866,11 @@
     "study": {
       "navLabel": "Studier",
       "breadcrumbLabel": "Studietimer",
-      "seoTitle": "Studietimer Online (25/5, 50/10, 90/20) | thecronometro.net",
+      "seoTitle": "Studietimer Online (25/5, 50/10, 90/20) | thecronometro.es",
       "seoDescription": "Gratis studietimer med 25/5, 50/10 och 90/20 block, ämnesetikett och daglig studieminut-räknare.",
       "h1": "Studietimer online",
       "ogSubtitle": "25/5 · 50/10 · 90/20 · Minuter idag",
-      "appName": "Studietimer — thecronometro.net",
+      "appName": "Studietimer — thecronometro.es",
       "featureList": [
         "25/5, 50/10, 90/20",
         "Ämnesfält",
@@ -986,9 +986,9 @@
     "about": {
       "navLabel": "Om oss",
       "breadcrumbLabel": "Om oss",
-      "seoTitle": "Om thecronometro.net",
-      "seoDescription": "Precision och integritet hos thecronometro.net.",
-      "h1": "Om thecronometro.net",
+      "seoTitle": "Om thecronometro.es",
+      "seoDescription": "Precision och integritet hos thecronometro.es.",
+      "h1": "Om thecronometro.es",
       "lead": "Snabba tidverktyg utan störningar.",
       "sections": [
         {
@@ -1002,15 +1002,15 @@
     "contact": {
       "navLabel": "Kontakt",
       "breadcrumbLabel": "Kontakt",
-      "seoTitle": "Kontakt | thecronometro.net",
-      "seoDescription": "Kontakta thecronometro.net.",
+      "seoTitle": "Kontakt | thecronometro.es",
+      "seoDescription": "Kontakta thecronometro.es.",
       "h1": "Kontakt",
       "lead": "Hör av dig med förslag.",
       "sections": [
         {
           "heading": "Kontakt",
           "paragraphs": [
-            "Skriv till hola@thecronometro.net."
+            "Skriv till hola@thecronometro.es."
           ]
         }
       ]
@@ -1018,7 +1018,7 @@
     "privacy": {
       "navLabel": "Integritet",
       "breadcrumbLabel": "Integritetspolicy",
-      "seoTitle": "Integritetspolicy | thecronometro.net",
+      "seoTitle": "Integritetspolicy | thecronometro.es",
       "seoDescription": "Lokal lagring utan spårning.",
       "h1": "Integritetspolicy",
       "lead": "Inga konton eller spårningscookies.",
@@ -1034,7 +1034,7 @@
     "terms": {
       "navLabel": "Villkor",
       "breadcrumbLabel": "Användarvillkor",
-      "seoTitle": "Användarvillkor | thecronometro.net",
+      "seoTitle": "Användarvillkor | thecronometro.es",
       "seoDescription": "Gratis användarvillkor.",
       "h1": "Användarvillkor",
       "lead": "Fritt att använda.",

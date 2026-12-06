@@ -1,6 +1,6 @@
 {
   "site": {
-    "brand": "thecronometro.net",
+    "brand": "thecronometro.es",
     "tagline": "Pengukuran masa tepat dalam pelayar anda",
     "homeBreadcrumb": "Utama",
     "skipToTool": "Pergi ke jam randik",
@@ -8,11 +8,11 @@
     "themeToLight": "Tema cerah",
     "themeToDark": "Tema gelap",
     "updatedLabel": "Kemas kini terakhir",
-    "authorLine": "Ditulis dan disemak oleh Pasukan Editorial thecronometro.net",
+    "authorLine": "Ditulis dan disemak oleh Pasukan Editorial thecronometro.es",
     "aboutLinkText": "Ketahui ketepatan kami",
     "relatedToolsTitle": "Alat masa percuma lain",
     "relatedToolsSubtitle": "Pilih alat terbaik untuk belajar, bersukan atau pembentangan.",
-    "footerCopyright": "© 2026 thecronometro.net. Alat pengukuran masa dalam talian percuma.",
+    "footerCopyright": "© 2026 thecronometro.es. Alat pengukuran masa dalam talian percuma.",
     "footerNote": "Tiada pendaftaran, tiada kuki penjejak dan berfungsi luar talian sebagai PWA.",
     "offlineBadge": "Mod luar talian aktif",
     "installApp": "Pasang aplikasi",
@@ -96,9 +96,9 @@
     "submitLabel": "Buka draf e-mel",
     "copyEmailLabel": "Salin e-mel",
     "emailCopied": "Disalin",
-    "directEmail": "hola@thecronometro.net",
+    "directEmail": "hola@thecronometro.es",
     "successTitle": "Draf sedia",
-    "successBody": "Hantar ke hola@thecronometro.net.",
+    "successBody": "Hantar ke hola@thecronometro.es.",
     "errorMissing": "Sila isi nama dan mesej."
   },
   "navLinks": [
@@ -142,11 +142,11 @@
     "home": {
       "navLabel": "Jam randik",
       "breadcrumbLabel": "Jam randik dalam talian",
-      "seoTitle": "Jam Randik Dalam Talian Percuma | thecronometro.net",
+      "seoTitle": "Jam Randik Dalam Talian Percuma | thecronometro.es",
       "seoDescription": "Jam randik dalam talian percuma dengan perseratus saat, pusingan, skrin penuh dan eksport CSV. Berfungsi luar talian.",
       "h1": "Jam randik dalam talian percuma",
       "ogSubtitle": "Perseratus saat · Pusingan · Skrin penuh",
-      "appName": "Jam randik dalam talian — thecronometro.net",
+      "appName": "Jam randik dalam talian — thecronometro.es",
       "featureList": [
         "Ketepatan 0.01 saat melalui performance.now()",
         "Pusingan tanpa had",
@@ -268,11 +268,11 @@
     "big": {
       "navLabel": "Besar",
       "breadcrumbLabel": "Jam randik besar",
-      "seoTitle": "Jam Randik Besar Skrin Penuh | thecronometro.net",
+      "seoTitle": "Jam Randik Besar Skrin Penuh | thecronometro.es",
       "seoDescription": "Jam randik dalam talian dengan angka besar skrin penuh untuk gim, bilik darjah dan projektor.",
       "h1": "Jam randik besar dalam talian",
       "ogSubtitle": "Angka besar · Skrin penuh · Kontras tinggi",
-      "appName": "Jam randik besar — thecronometro.net",
+      "appName": "Jam randik besar — thecronometro.es",
       "featureList": [
         "Angka gergasi jelas",
         "Skrin penuh satu klik",
@@ -386,11 +386,11 @@
     "digital": {
       "navLabel": "Digital",
       "breadcrumbLabel": "Jam randik digital",
-      "seoTitle": "Jam Randik Digital 0.01 Saat | thecronometro.net",
+      "seoTitle": "Jam Randik Digital 0.01 Saat | thecronometro.es",
       "seoDescription": "Jam randik digital tepat ke perseratus saat dengan analisis terpantas, terlambat, purata dan CSV.",
       "h1": "Jam randik digital dalam talian",
       "ogSubtitle": "Ketepatan 0.01 s · Statistik · CSV",
-      "appName": "Jam randik digital — thecronometro.net",
+      "appName": "Jam randik digital — thecronometro.es",
       "featureList": [
         "Paparan JJ:MM:SS.cc",
         "Terpantas/terperlahan/purata",
@@ -504,11 +504,11 @@
     "timer": {
       "navLabel": "Pemasa",
       "breadcrumbLabel": "Pemasa dalam talian",
-      "seoTitle": "Pemasa Dalam Talian Percuma dengan Penggera | thecronometro.net",
+      "seoTitle": "Pemasa Dalam Talian Percuma dengan Penggera | thecronometro.es",
       "seoDescription": "Pemasa percuma dengan penggera Web Audio, pratetap 5–60 minit, input tersuai dan paparan tab.",
       "h1": "Pemasa dalam talian dengan penggera",
       "ogSubtitle": "Pratetap pantas · Input tersuai · Penggera",
-      "appName": "Pemasa dalam talian — thecronometro.net",
+      "appName": "Pemasa dalam talian — thecronometro.es",
       "featureList": [
         "Pratetap 5, 10, 25, 45, 60 min",
         "Input jam/minit/saat",
@@ -626,11 +626,11 @@
     "countdown": {
       "navLabel": "Kira detik",
       "breadcrumbLabel": "Kira detik",
-      "seoTitle": "Kira Detik Dalam Talian Percuma | thecronometro.net",
+      "seoTitle": "Kira Detik Dalam Talian Percuma | thecronometro.es",
       "seoDescription": "Kira detik dengan label acara, bar kemajuan, skrin penuh dan penggera.",
       "h1": "Kira detik dalam talian",
       "ogSubtitle": "Label acara · Bar kemajuan · Penggera",
-      "appName": "Kira detik — thecronometro.net",
+      "appName": "Kira detik — thecronometro.es",
       "featureList": [
         "Label acara boleh disunting",
         "Bar kemajuan visual",
@@ -744,11 +744,11 @@
     "pomodoro": {
       "navLabel": "Pomodoro",
       "breadcrumbLabel": "Pemasa Pomodoro",
-      "seoTitle": "Pemasa Pomodoro 25/5 Percuma | thecronometro.net",
+      "seoTitle": "Pemasa Pomodoro 25/5 Percuma | thecronometro.es",
       "seoDescription": "Pemasa Pomodoro percuma: 25 min fokus, 5 min rehat pendek dan 15 min rehat panjang setiap 4 kitaran.",
       "h1": "Pemasa Pomodoro dalam talian",
       "ogSubtitle": "Kitaran 25 / 5 / 15 · Kaunter harian",
-      "appName": "Pemasa Pomodoro — thecronometro.net",
+      "appName": "Pemasa Pomodoro — thecronometro.es",
       "featureList": [
         "Kitaran 25/5/15",
         "Kaunter 4 pusingan & harian",
@@ -866,11 +866,11 @@
     "study": {
       "navLabel": "Belajar",
       "breadcrumbLabel": "Pemasa belajar",
-      "seoTitle": "Pemasa Belajar (25/5, 50/10, 90/20) | thecronometro.net",
+      "seoTitle": "Pemasa Belajar (25/5, 50/10, 90/20) | thecronometro.es",
       "seoDescription": "Pemasa belajar percuma dengan blok 25/5, 50/10, 90/20, label subjek dan rekod minit belajar harian.",
       "h1": "Pemasa belajar dalam talian",
       "ogSubtitle": "Blok 25/5 · 50/10 · 90/20 · Minit hari ini",
-      "appName": "Pemasa belajar — thecronometro.net",
+      "appName": "Pemasa belajar — thecronometro.es",
       "featureList": [
         "Pratetap 25/5, 50/10, 90/20",
         "Label subjek",
@@ -986,9 +986,9 @@
     "about": {
       "navLabel": "Tentang",
       "breadcrumbLabel": "Tentang",
-      "seoTitle": "Tentang thecronometro.net",
-      "seoDescription": "Ketepatan dan privasi thecronometro.net.",
-      "h1": "Tentang thecronometro.net",
+      "seoTitle": "Tentang thecronometro.es",
+      "seoDescription": "Ketepatan dan privasi thecronometro.es.",
+      "h1": "Tentang thecronometro.es",
       "lead": "Alat masa pantas tanpa gangguan.",
       "sections": [
         {
@@ -1002,15 +1002,15 @@
     "contact": {
       "navLabel": "Hubungi",
       "breadcrumbLabel": "Hubungi",
-      "seoTitle": "Hubungi | thecronometro.net",
-      "seoDescription": "Hubungi pasukan thecronometro.net.",
+      "seoTitle": "Hubungi | thecronometro.es",
+      "seoDescription": "Hubungi pasukan thecronometro.es.",
       "h1": "Hubungi kami",
       "lead": "Hantar cadangan atau laporan ralat.",
       "sections": [
         {
           "heading": "Hubungan",
           "paragraphs": [
-            "hola@thecronometro.net"
+            "hola@thecronometro.es"
           ]
         }
       ]
@@ -1018,7 +1018,7 @@
     "privacy": {
       "navLabel": "Privasi",
       "breadcrumbLabel": "Privasi",
-      "seoTitle": "Dasar Privasi | thecronometro.net",
+      "seoTitle": "Dasar Privasi | thecronometro.es",
       "seoDescription": "Tiada penjejakan, storan setempat sahaja.",
       "h1": "Dasar privasi",
       "lead": "Tiada akaun atau kuki iklan.",
@@ -1034,8 +1034,8 @@
     "terms": {
       "navLabel": "Terma",
       "breadcrumbLabel": "Terma penggunaan",
-      "seoTitle": "Terma Penggunaan | thecronometro.net",
-      "seoDescription": "Terma penggunaan percuma thecronometro.net.",
+      "seoTitle": "Terma Penggunaan | thecronometro.es",
+      "seoDescription": "Terma penggunaan percuma thecronometro.es.",
       "h1": "Terma penggunaan",
       "lead": "Percuma untuk semua.",
       "sections": [

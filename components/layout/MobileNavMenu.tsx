@@ -83,7 +83,7 @@ export function HeaderNavControls({
 
   return (
     <>
-      <div className="flex items-center gap-1.5 sm:gap-2 shrink-0">
+      <div className="flex items-center gap-1 sm:gap-2 shrink-0">
         {/* Language Switcher Dropdown (real <a> tags stay in DOM for crawlers) */}
         <div ref={langContainerRef} className="relative">
           <button
@@ -94,8 +94,8 @@ export function HeaderNavControls({
             }}
             aria-expanded={langOpen}
             aria-haspopup="true"
-            aria-label={languageLabel}
-            className="inline-flex min-h-[44px] items-center gap-1.5 rounded-lg border border-slate-200 bg-slate-50 px-2.5 py-2 text-xs font-semibold text-slate-800 transition-colors hover:bg-slate-100 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-sky-500 dark:border-slate-800 dark:bg-slate-900 dark:text-slate-100 dark:hover:bg-slate-800 whitespace-nowrap shrink-0"
+            aria-label={`${languageLabel}: ${currentMeta.label}`}
+            className="inline-flex min-h-[42px] sm:min-h-[44px] items-center gap-1 sm:gap-1.5 rounded-lg border border-slate-200 bg-slate-50 px-2 sm:px-2.5 py-2 text-xs font-semibold text-slate-800 transition-colors hover:bg-slate-100 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-sky-500 dark:border-slate-800 dark:bg-slate-900 dark:text-slate-100 dark:hover:bg-slate-800 whitespace-nowrap shrink-0"
           >
             <Globe className="h-4 w-4 text-sky-600 dark:text-sky-400" aria-hidden="true" />
             <span>{currentMeta.shortLabel}</span>
@@ -110,13 +110,13 @@ export function HeaderNavControls({
           <nav
             aria-label={languageLabel}
             aria-hidden={!langOpen}
-            className={`fixed inset-x-3 top-16 z-50 rounded-2xl border border-slate-200 bg-white p-3 shadow-xl dark:border-slate-800 dark:bg-[#0f1623] md:absolute md:inset-x-auto md:end-0 md:top-full md:mt-2 md:w-[400px] ${
+            className={`fixed inset-x-3 top-16 z-50 rounded-2xl border border-slate-200 bg-white p-3 shadow-xl dark:border-slate-800 dark:bg-[#0f1623] md:absolute md:inset-x-auto md:end-0 md:top-full md:mt-2 md:w-[324px] ${
               langOpen ? 'block' : 'hidden'
             }`}
           >
             <div className="mb-2 flex items-center justify-between px-1">
               <span className="text-xs font-semibold text-slate-600 dark:text-slate-300">
-                {languageLabel} ({LOCALES.length})
+                {languageLabel} · {currentMeta.label}
               </span>
               <button
                 type="button"
@@ -127,25 +127,24 @@ export function HeaderNavControls({
                 <X className="h-4 w-4" aria-hidden="true" />
               </button>
             </div>
-            <ul className="grid max-h-[65vh] grid-cols-2 gap-1.5 overflow-y-auto sm:grid-cols-3">
+            <ul className="grid max-h-[65vh] grid-cols-4 min-[360px]:grid-cols-6 gap-1.5 overflow-y-auto">
               {localeLinks.map((item) => (
                 <li key={item.code}>
                   <a
                     href={item.href}
                     hrefLang={item.hreflang}
                     lang={item.htmlLang}
+                    title={item.label}
+                    aria-label={`${item.label} (${item.shortLabel})`}
                     aria-current={item.active ? 'true' : undefined}
                     onClick={() => setLangOpen(false)}
-                    className={`flex min-h-[44px] items-center justify-between gap-1.5 rounded-lg border px-2.5 py-2 text-xs transition-colors ${
+                    className={`flex min-h-[44px] items-center justify-center rounded-lg border px-2 py-2 font-mono text-xs font-semibold tracking-wide transition-colors ${
                       item.active
-                        ? 'border-sky-500/60 bg-sky-500/10 font-semibold text-sky-700 dark:text-sky-300'
+                        ? 'border-sky-500/70 bg-sky-500/15 text-sky-700 dark:text-sky-300'
                         : 'border-slate-200/80 text-slate-700 hover:border-slate-300 hover:bg-slate-50 dark:border-slate-800 dark:text-slate-200 dark:hover:border-slate-700 dark:hover:bg-slate-800/70'
                     }`}
                   >
-                    <span className="truncate">{item.label}</span>
-                    <span className="font-mono text-[11px] font-semibold text-slate-400 shrink-0">
-                      {item.shortLabel}
-                    </span>
+                    {item.shortLabel}
                   </a>
                 </li>
               ))}
@@ -166,7 +165,7 @@ export function HeaderNavControls({
           aria-expanded={drawerOpen}
           aria-controls="mobile-nav-drawer"
           aria-label={drawerOpen ? closeLabel : menuLabel}
-          className="inline-flex md:hidden min-h-[44px] min-w-[44px] items-center justify-center rounded-lg border border-slate-200 bg-slate-50 text-slate-800 transition-colors hover:bg-slate-100 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-sky-500 dark:border-slate-800 dark:bg-slate-900 dark:text-slate-100 dark:hover:bg-slate-800 shrink-0"
+          className="inline-flex md:hidden min-h-[42px] min-w-[42px] sm:min-h-[44px] sm:min-w-[44px] items-center justify-center rounded-lg border border-slate-200 bg-slate-50 text-slate-800 transition-colors hover:bg-slate-100 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-sky-500 dark:border-slate-800 dark:bg-slate-900 dark:text-slate-100 dark:hover:bg-slate-800 shrink-0"
         >
           {drawerOpen ? (
             <X className="h-5 w-5" aria-hidden="true" />
@@ -240,30 +239,34 @@ export function HeaderNavControls({
               </ul>
             </nav>
 
-            {/* All 18 Languages */}
+            {/* All 18 Languages (compact responsive short-code grid) */}
             <nav aria-label={languageLabel} className="border-t border-slate-200 pt-5 dark:border-slate-800">
-              <p className="mb-2.5 px-1 text-xs font-semibold tracking-wide text-slate-500 dark:text-slate-400">
-                {languageLabel}
-              </p>
-              <ul className="grid grid-cols-2 gap-1.5">
+              <div className="mb-2.5 flex items-center justify-between px-1">
+                <p className="text-xs font-semibold tracking-wide text-slate-500 dark:text-slate-400">
+                  {languageLabel}
+                </p>
+                <span className="text-xs font-medium text-sky-600 dark:text-sky-400">
+                  {currentMeta.label}
+                </span>
+              </div>
+              <ul className="grid grid-cols-4 min-[360px]:grid-cols-6 gap-1.5">
                 {localeLinks.map((item) => (
                   <li key={item.code}>
                     <a
                       href={item.href}
                       hrefLang={item.hreflang}
                       lang={item.htmlLang}
+                      title={item.label}
+                      aria-label={`${item.label} (${item.shortLabel})`}
                       aria-current={item.active ? 'true' : undefined}
                       onClick={() => setDrawerOpen(false)}
-                      className={`flex min-h-[44px] items-center justify-between gap-1 rounded-xl border px-3 py-2 text-xs transition-colors ${
+                      className={`flex min-h-[44px] items-center justify-center rounded-xl border px-2 py-2 font-mono text-xs font-semibold tracking-wide transition-colors ${
                         item.active
-                          ? 'border-sky-500/60 bg-sky-500/10 font-semibold text-sky-700 dark:text-sky-300'
+                          ? 'border-sky-500/70 bg-sky-500/15 text-sky-700 dark:text-sky-300'
                           : 'border-slate-200 text-slate-700 hover:bg-slate-50 dark:border-slate-800 dark:text-slate-200 dark:hover:bg-slate-800/70'
                       }`}
                     >
-                      <span className="truncate">{item.label}</span>
-                      <span className="font-mono text-[11px] text-slate-400 shrink-0">
-                        {item.shortLabel}
-                      </span>
+                      {item.shortLabel}
                     </a>
                   </li>
                 ))}

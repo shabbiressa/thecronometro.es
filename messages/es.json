@@ -1,6 +1,6 @@
 {
   "site": {
-    "brand": "thecronometro.net",
+    "brand": "thecronometro.es",
     "tagline": "Medición de tiempo exacta en tu navegador",
     "homeBreadcrumb": "Inicio",
     "skipToTool": "Ir al cronómetro",
@@ -8,11 +8,11 @@
     "themeToLight": "Cambiar a tema claro",
     "themeToDark": "Cambiar a tema oscuro",
     "updatedLabel": "Última actualización",
-    "authorLine": "Redactado y revisado por el Equipo Editorial de thecronometro.net",
+    "authorLine": "Redactado y revisado por el Equipo Editorial de thecronometro.es",
     "aboutLinkText": "Conoce nuestra metodología y precisión",
     "relatedToolsTitle": "Otras herramientas de tiempo gratuitas",
     "relatedToolsSubtitle": "Elige el instrumento más adecuado para estudiar, entrenar o controlar presentaciones.",
-    "footerCopyright": "© 2026 thecronometro.net. Herramienta gratuita en línea.",
+    "footerCopyright": "© 2026 thecronometro.es. Herramienta gratuita en línea.",
     "footerNote": "Sin registro, sin cookies de rastreo y compatible sin conexión como PWA.",
     "offlineBadge": "Modo sin conexión activo",
     "installApp": "Instalar app",
@@ -96,9 +96,9 @@
     "submitLabel": "Abrir mensaje en mi correo",
     "copyEmailLabel": "Copiar correo de contacto",
     "emailCopied": "Correo copiado",
-    "directEmail": "hola@thecronometro.net",
+    "directEmail": "hola@thecronometro.es",
     "successTitle": "Cliente de correo preparado",
-    "successBody": "Se ha generado el borrador con tus datos para enviarlo a hola@thecronometro.net. También puedes copiar la dirección directamente.",
+    "successBody": "Se ha generado el borrador con tus datos para enviarlo a hola@thecronometro.es. También puedes copiar la dirección directamente.",
     "errorMissing": "Por favor, completa tu nombre y el mensaje antes de continuar."
   },
   "navLinks": [
@@ -142,11 +142,11 @@
     "home": {
       "navLabel": "Cronómetro",
       "breadcrumbLabel": "Cronómetro online",
-      "seoTitle": "Cronómetro Online Gratis y Preciso | thecronometro.net",
+      "seoTitle": "Cronómetro Online Gratis y Preciso | thecronometro.es",
       "seoDescription": "Cronómetro online gratis con centésimas, vueltas parciales, pantalla completa y atajos de teclado. Funciona sin conexión en ordenador y móvil.",
       "h1": "Cronómetro online gratis",
       "ogSubtitle": "Precisión de centésimas · Vueltas · Modo pantalla completa",
-      "appName": "Cronómetro Online thecronometro.net",
+      "appName": "Cronómetro Online thecronometro.es",
       "featureList": [
         "Medición con centésimas de segundo mediante performance.now()",
         "Registro ilimitado de vueltas con parcial y tiempo total",
@@ -272,11 +272,11 @@
     "big": {
       "navLabel": "Grande",
       "breadcrumbLabel": "Cronómetro grande",
-      "seoTitle": "Cronómetro Online Grande Pantalla Completa | thecronometro.net",
+      "seoTitle": "Cronómetro Online Grande Pantalla Completa | thecronometro.es",
       "seoDescription": "Cronómetro online grande con números gigantes en pantalla completa. Ideal para proyectores, aulas, gimnasios y competiciones. Gratis y sin anuncios invasivos.",
       "h1": "Cronómetro online grande",
       "ogSubtitle": "Dígitos gigantes · Lectura a distancia · Pantalla completa",
-      "appName": "Cronómetro Grande thecronometro.net",
+      "appName": "Cronómetro Grande thecronometro.es",
       "featureList": [
         "Tipografía gigante de alto contraste legible a varios metros",
         "Modo pantalla completa con un solo clic o tecla F",
@@ -393,11 +393,11 @@
     "digital": {
       "navLabel": "Digital",
       "breadcrumbLabel": "Cronómetro digital",
-      "seoTitle": "Cronómetro Digital Online con Centésimas | thecronometro.net",
+      "seoTitle": "Cronómetro Digital Online con Centésimas | thecronometro.es",
       "seoDescription": "Cronómetro digital online exacto hasta las centésimas de segundo. Registra parciales, calcula la media por vuelta y exporta tus marcas gratis.",
       "h1": "Cronómetro digital online",
       "ogSubtitle": "Centésimas exactas · Estadísticas de vuelta · Exportación CSV",
-      "appName": "Cronómetro Digital thecronometro.net",
+      "appName": "Cronómetro Digital thecronometro.es",
       "featureList": [
         "Lectura digital HH:MM:SS.cc con dígito fijo",
         "Cálculo de vuelta más rápida, más lenta y media",
@@ -520,11 +520,11 @@
     "timer": {
       "navLabel": "Temporizador",
       "breadcrumbLabel": "Temporizador online",
-      "seoTitle": "Temporizador Online Gratis con Alarma | thecronometro.net",
+      "seoTitle": "Temporizador Online Gratis con Alarma | thecronometro.es",
       "seoDescription": "Temporizador online gratuito con alarma sonora, tiempos preestablecidos (5, 10, 25, 45, 60 min) y ajuste personalizado. Funciona en ordenador y móvil.",
       "h1": "Temporizador online con alarma",
       "ogSubtitle": "Ajustes rápidos · Entrada personalizada · Aviso sonoro integrado",
-      "appName": "Temporizador Online thecronometro.net",
+      "appName": "Temporizador Online thecronometro.es",
       "featureList": [
         "Accesos rápidos de 5, 10, 25, 45 y 60 minutos",
         "Configuración manual de horas, minutos y segundos",
@@ -645,11 +645,11 @@
     "countdown": {
       "navLabel": "Cuenta regresiva",
       "breadcrumbLabel": "Cuenta regresiva",
-      "seoTitle": "Cuenta Regresiva Online Gratis con Etiqueta | thecronometro.net",
+      "seoTitle": "Cuenta Regresiva Online Gratis con Etiqueta | thecronometro.es",
       "seoDescription": "Cuenta regresiva online personalizable con nombre de actividad, barra de progreso visual y alarma al llegar a cero. Perfecta para charlas, clases y tareas.",
       "h1": "Cuenta regresiva online",
       "ogSubtitle": "Etiqueta personalizada · Progreso visual · Alarma integrada",
-      "appName": "Cuenta Regresiva thecronometro.net",
+      "appName": "Cuenta Regresiva thecronometro.es",
       "featureList": [
         "Campo de etiqueta visible para identificar la actividad",
         "Barra de progreso proporcional al tiempo restante",
@@ -766,11 +766,11 @@
     "pomodoro": {
       "navLabel": "Pomodoro",
       "breadcrumbLabel": "Cronómetro Pomodoro",
-      "seoTitle": "Cronómetro Pomodoro Online 25/5 Gratis | thecronometro.net",
+      "seoTitle": "Cronómetro Pomodoro Online 25/5 Gratis | thecronometro.es",
       "seoDescription": "Cronómetro Pomodoro online gratuito con ciclos automáticos de 25 min de enfoque, 5 min de descanso y pausa larga de 15 min. Mejora tu concentración sin distracciones.",
       "h1": "Cronómetro Pomodoro online",
       "ogSubtitle": "Ciclos 25 / 5 / 15 · Contador de sesiones · Cero distracciones",
-      "appName": "Cronómetro Pomodoro thecronometro.net",
+      "appName": "Cronómetro Pomodoro thecronometro.es",
       "featureList": [
         "Ciclos clásicos de 25 min de trabajo, 5 min de pausa y 15 min de descanso largo",
         "Registro automático de los 4 bloques por ronda y total diario",
@@ -891,11 +891,11 @@
     "study": {
       "navLabel": "Estudio",
       "breadcrumbLabel": "Cronómetro de estudio",
-      "seoTitle": "Cronómetro para Estudiar y Oposiciones | thecronometro.net",
+      "seoTitle": "Cronómetro para Estudiar y Oposiciones | thecronometro.es",
       "seoDescription": "Cronómetro para estudiar gratis con bloques 25/5, 50/10 y 90/20, nombre de asignatura y registro diario de minutos estudiados. Ideal para universidad y oposiciones.",
       "h1": "Cronómetro para estudiar",
       "ogSubtitle": "Bloques 25/5 · 50/10 · 90/20 · Registro diario local",
-      "appName": "Cronómetro de Estudio thecronometro.net",
+      "appName": "Cronómetro de Estudio thecronometro.es",
       "featureList": [
         "Modos de estudio 25/5, 50/10 y 90/20 en un clic",
         "Campo para anotar la asignatura o tema actual",
@@ -1014,16 +1014,16 @@
     "about": {
       "navLabel": "Acerca de",
       "breadcrumbLabel": "Acerca de",
-      "seoTitle": "Acerca de thecronometro.net — Precisión y Filosofía",
-      "seoDescription": "Conoce cómo funciona thecronometro.net: precisión de centésimas con performance.now, privacidad sin rastreo, accesibilidad y soporte sin conexión.",
-      "h1": "Acerca de thecronometro.net",
+      "seoTitle": "Acerca de thecronometro.es — Precisión y Filosofía",
+      "seoDescription": "Conoce cómo funciona thecronometro.es: precisión de centésimas con performance.now, privacidad sin rastreo, accesibilidad y soporte sin conexión.",
+      "h1": "Acerca de thecronometro.es",
       "lead": "Creamos herramientas de tiempo rápidas, fiables y libres de distracciones para estudiantes, deportistas, docentes y profesionales en España y en todo el mundo.",
       "sections": [
         {
           "heading": "Por qué construimos este cronómetro",
           "paragraphs": [
             "Muchas webs de cronómetros y temporizadores sobrecargan la pantalla con banners invasivos, cuentas atrás imprecisas basadas en intervalos lentos y páginas pesadas que fallan cuando se pierde la conexión.",
-            "thecronometro.net nace con el objetivo opuesto: mostrar la herramienta útil en el primer píxel de pantalla, cargar en milisegundos y ofrecer precisión real en cualquier móvil u ordenador."
+            "thecronometro.es nace con el objetivo opuesto: mostrar la herramienta útil en el primer píxel de pantalla, cargar en milisegundos y ofrecer precisión real en cualquier móvil u ordenador."
           ]
         },
         {
@@ -1036,7 +1036,7 @@
         {
           "heading": "Equipo editorial y compromiso de privacidad",
           "paragraphs": [
-            "El contenido formativo y las guías de uso son elaborados y revisados por el Equipo Editorial de thecronometro.net con foco en claridad, rigor técnico y accesibilidad WCAG 2.2 AA.",
+            "El contenido formativo y las guías de uso son elaborados y revisados por el Equipo Editorial de thecronometro.es con foco en claridad, rigor técnico y accesibilidad WCAG 2.2 AA.",
             "No requerimos registro ni recopilamos datos personales para utilizar ninguna de nuestras herramientas."
           ]
         }
@@ -1045,15 +1045,15 @@
     "contact": {
       "navLabel": "Contacto",
       "breadcrumbLabel": "Contacto",
-      "seoTitle": "Contacto | thecronometro.net",
-      "seoDescription": "Ponte en contacto con el equipo de thecronometro.net para sugerir mejoras, reportar fallos técnicos o realizar consultas sobre privacidad.",
+      "seoTitle": "Contacto | thecronometro.es",
+      "seoDescription": "Ponte en contacto con el equipo de thecronometro.es para sugerir mejoras, reportar fallos técnicos o realizar consultas sobre privacidad.",
       "h1": "Contacto",
       "lead": "¿Has encontrado un error en algún navegador o quieres proponer una mejora para el cronómetro o el temporizador? Escríbenos.",
       "sections": [
         {
           "heading": "Cómo contactarnos",
           "paragraphs": [
-            "Puedes enviarnos un mensaje directo a hola@thecronometro.net usando el formulario inferior. Si reportas un fallo técnico, indícanos tu dispositivo y navegador para reproducirlo cuanto antes.",
+            "Puedes enviarnos un mensaje directo a hola@thecronometro.es usando el formulario inferior. Si reportas un fallo técnico, indícanos tu dispositivo y navegador para reproducirlo cuanto antes.",
             "Respondemos habitualmente en un plazo de 24 a 48 horas laborables."
           ]
         }
@@ -1062,10 +1062,10 @@
     "privacy": {
       "navLabel": "Privacidad",
       "breadcrumbLabel": "Política de privacidad",
-      "seoTitle": "Política de Privacidad | thecronometro.net",
-      "seoDescription": "Información transparente sobre privacidad en thecronometro.net: sin registro de usuarios, almacenamiento únicamente local y cumplimiento RGPD.",
+      "seoTitle": "Política de Privacidad | thecronometro.es",
+      "seoDescription": "Información transparente sobre privacidad en thecronometro.es: sin registro de usuarios, almacenamiento únicamente local y cumplimiento RGPD.",
       "h1": "Política de privacidad",
-      "lead": "En thecronometro.net respetamos tu privacidad por diseño. Nuestras herramientas funcionan en tu dispositivo sin necesidad de cuentas ni perfiles.",
+      "lead": "En thecronometro.es respetamos tu privacidad por diseño. Nuestras herramientas funcionan en tu dispositivo sin necesidad de cuentas ni perfiles.",
       "sections": [
         {
           "heading": "1. Datos almacenados localmente en tu dispositivo",
@@ -1083,7 +1083,7 @@
         {
           "heading": "3. Tus derechos (RGPD)",
           "paragraphs": [
-            "Si nos escribes por correo electrónico para realizar una consulta, trataremos tu dirección únicamente para responderte. Puedes solicitar la eliminación de tu correo en cualquier momento escribiendo a hola@thecronometro.net."
+            "Si nos escribes por correo electrónico para realizar una consulta, trataremos tu dirección únicamente para responderte. Puedes solicitar la eliminación de tu correo en cualquier momento escribiendo a hola@thecronometro.es."
           ]
         }
       ]
@@ -1091,15 +1091,15 @@
     "terms": {
       "navLabel": "Términos",
       "breadcrumbLabel": "Términos de uso",
-      "seoTitle": "Términos de Uso | thecronometro.net",
-      "seoDescription": "Condiciones de uso gratuitas de thecronometro.net para cronómetro online, temporizador, cuenta regresiva y modo Pomodoro.",
+      "seoTitle": "Términos de Uso | thecronometro.es",
+      "seoDescription": "Condiciones de uso gratuitas de thecronometro.es para cronómetro online, temporizador, cuenta regresiva y modo Pomodoro.",
       "h1": "Términos de uso",
-      "lead": "Al utilizar thecronometro.net aceptas estas condiciones básicas de uso pensadas para ofrecer un servicio libre, seguro y transparente.",
+      "lead": "Al utilizar thecronometro.es aceptas estas condiciones básicas de uso pensadas para ofrecer un servicio libre, seguro y transparente.",
       "sections": [
         {
           "heading": "1. Uso gratuito del servicio",
           "paragraphs": [
-            "Todas las herramientas de cronometraje y temporización de thecronometro.net se ofrecen de forma gratuita para uso personal, educativo y profesional."
+            "Todas las herramientas de cronometraje y temporización de thecronometro.es se ofrecen de forma gratuita para uso personal, educativo y profesional."
           ]
         },
         {
@@ -1111,7 +1111,7 @@
         {
           "heading": "3. Propiedad intelectual",
           "paragraphs": [
-            "El diseño, los textos originales y la marca thecronometro.net están protegidos por la normativa aplicable. Los datos y CSV que generes con tus tiempos te pertenecen íntegramente."
+            "El diseño, los textos originales y la marca thecronometro.es están protegidos por la normativa aplicable. Los datos y CSV que generes con tus tiempos te pertenecen íntegramente."
           ]
         }
       ]

@@ -1,6 +1,6 @@
-export const SITE_URL = 'https://thecronometro.net';
-export const SITE_NAME = 'thecronometro.net';
-export const CONTACT_EMAIL = 'hola@thecronometro.net';
+export const SITE_URL = 'https://thecronometro.es';
+export const SITE_NAME = 'thecronometro.es';
+export const CONTACT_EMAIL = 'hola@thecronometro.es';
 export const LAST_UPDATED_ISO = '2026-12-05';
 
 export const LOCALES = [

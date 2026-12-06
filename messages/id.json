@@ -1,6 +1,6 @@
 {
   "site": {
-    "brand": "thecronometro.net",
+    "brand": "thecronometro.es",
     "tagline": "Pengukuran waktu akurat di browser Anda",
     "homeBreadcrumb": "Beranda",
     "skipToTool": "Lompat ke stopwatch",
@@ -8,11 +8,11 @@
     "themeToLight": "Tema terang",
     "themeToDark": "Tema gelap",
     "updatedLabel": "Pembaruan terakhir",
-    "authorLine": "Ditulis dan ditinjau oleh Tim Editorial thecronometro.net",
+    "authorLine": "Ditulis dan ditinjau oleh Tim Editorial thecronometro.es",
     "aboutLinkText": "Pelajari akurasi kami",
     "relatedToolsTitle": "Alat waktu gratis lainnya",
     "relatedToolsSubtitle": "Pilih alat yang tepat untuk belajar, olahraga, atau presentasi.",
-    "footerCopyright": "© 2026 thecronometro.net. Alat pengukur waktu online gratis.",
+    "footerCopyright": "© 2026 thecronometro.es. Alat pengukur waktu online gratis.",
     "footerNote": "Tanpa daftar, tanpa cookie pelacak, dan bisa dipakai offline sebagai PWA.",
     "offlineBadge": "Mode offline aktif",
     "installApp": "Pasang aplikasi",
@@ -96,9 +96,9 @@
     "submitLabel": "Buka draf email",
     "copyEmailLabel": "Salin email",
     "emailCopied": "Tersalin",
-    "directEmail": "hola@thecronometro.net",
+    "directEmail": "hola@thecronometro.es",
     "successTitle": "Draf siap",
-    "successBody": "Kirim ke hola@thecronometro.net.",
+    "successBody": "Kirim ke hola@thecronometro.es.",
     "errorMissing": "Harap isi nama dan pesan."
   },
   "navLinks": [
@@ -142,11 +142,11 @@
     "home": {
       "navLabel": "Stopwatch",
       "breadcrumbLabel": "Stopwatch online",
-      "seoTitle": "Stopwatch Online Gratis & Akurat | thecronometro.net",
+      "seoTitle": "Stopwatch Online Gratis & Akurat | thecronometro.es",
       "seoDescription": "Stopwatch online gratis dengan seperseratus detik, catatan putaran, layar penuh, dan ekspor CSV. Bisa digunakan offline.",
       "h1": "Stopwatch online gratis",
       "ogSubtitle": "Seperseratus detik · Putaran · Layar penuh",
-      "appName": "Stopwatch online — thecronometro.net",
+      "appName": "Stopwatch online — thecronometro.es",
       "featureList": [
         "Presisi 0,01 detik via performance.now()",
         "Putaran tak terbatas",
@@ -268,11 +268,11 @@
     "big": {
       "navLabel": "Besar",
       "breadcrumbLabel": "Stopwatch besar",
-      "seoTitle": "Stopwatch Online Besar Layar Penuh | thecronometro.net",
+      "seoTitle": "Stopwatch Online Besar Layar Penuh | thecronometro.es",
       "seoDescription": "Stopwatch layar penuh dengan angka raksasa kontras tinggi untuk gym, kelas, dan proyektor.",
       "h1": "Stopwatch online besar",
       "ogSubtitle": "Angka raksasa · Layar penuh · Kontras tinggi",
-      "appName": "Stopwatch besar — thecronometro.net",
+      "appName": "Stopwatch besar — thecronometro.es",
       "featureList": [
         "Angka ekstra besar",
         "Layar penuh satu klik",
@@ -386,11 +386,11 @@
     "digital": {
       "navLabel": "Digital",
       "breadcrumbLabel": "Stopwatch digital",
-      "seoTitle": "Stopwatch Digital Online 0,01 Detik | thecronometro.net",
+      "seoTitle": "Stopwatch Digital Online 0,01 Detik | thecronometro.es",
       "seoDescription": "Stopwatch digital presisi seperseratus detik dengan statistik tercepat, terlambat, rata-rata, dan CSV.",
       "h1": "Stopwatch digital online",
       "ogSubtitle": "Presisi 0,01 dtk · Statistik · CSV",
-      "appName": "Stopwatch digital — thecronometro.net",
+      "appName": "Stopwatch digital — thecronometro.es",
       "featureList": [
         "Tampilan JJ:MM:DD.cc",
         "Analisis tercepat/rata-rata",
@@ -504,11 +504,11 @@
     "timer": {
       "navLabel": "Timer",
       "breadcrumbLabel": "Penghitung waktu",
-      "seoTitle": "Timer Online Gratis dengan Alarm | thecronometro.net",
+      "seoTitle": "Timer Online Gratis dengan Alarm | thecronometro.es",
       "seoDescription": "Timer online gratis dengan alarm Web Audio, preset 5–60 menit, input manual, dan waktu di judul tab.",
       "h1": "Timer online dengan alarm",
       "ogSubtitle": "Preset cepat · Input manual · Alarm Web Audio",
-      "appName": "Penghitung waktu — thecronometro.net",
+      "appName": "Penghitung waktu — thecronometro.es",
       "featureList": [
         "Preset 5, 10, 25, 45, 60 mnt",
         "Input jam/menit/detik",
@@ -626,11 +626,11 @@
     "countdown": {
       "navLabel": "Hitung mundur",
       "breadcrumbLabel": "Hitung mundur",
-      "seoTitle": "Hitung Mundur Online Gratis | thecronometro.net",
+      "seoTitle": "Hitung Mundur Online Gratis | thecronometro.es",
       "seoDescription": "Hitung mundur dengan label acara, bilah progres, layar penuh, dan alarm.",
       "h1": "Hitung mundur online",
       "ogSubtitle": "Label acara · Bilah progres · Alarm",
-      "appName": "Hitung mundur — thecronometro.net",
+      "appName": "Hitung mundur — thecronometro.es",
       "featureList": [
         "Label acara yang bisa diedit",
         "Bilah progres visual",
@@ -744,11 +744,11 @@
     "pomodoro": {
       "navLabel": "Pomodoro",
       "breadcrumbLabel": "Timer Pomodoro",
-      "seoTitle": "Timer Pomodoro Online 25/5 Gratis | thecronometro.net",
+      "seoTitle": "Timer Pomodoro Online 25/5 Gratis | thecronometro.es",
       "seoDescription": "Timer Pomodoro gratis: 25 menit fokus, 5 menit istirahat, dan 15 menit istirahat panjang tiap 4 siklus.",
       "h1": "Timer Pomodoro online",
       "ogSubtitle": "Siklus 25 / 5 / 15 · Penghitung harian",
-      "appName": "Timer Pomodoro — thecronometro.net",
+      "appName": "Timer Pomodoro — thecronometro.es",
       "featureList": [
         "Siklus 25/5/15",
         "Penghitung 4 ronde & harian",
@@ -866,11 +866,11 @@
     "study": {
       "navLabel": "Belajar",
       "breadcrumbLabel": "Timer belajar",
-      "seoTitle": "Timer Belajar Online (25/5, 50/10, 90/20) | thecronometro.net",
+      "seoTitle": "Timer Belajar Online (25/5, 50/10, 90/20) | thecronometro.es",
       "seoDescription": "Timer belajar gratis dengan blok 25/5, 50/10, 90/20, label mata pelajaran, dan catatan menit belajar harian.",
       "h1": "Timer belajar online",
       "ogSubtitle": "Blok 25/5 · 50/10 · 90/20 · Menit hari ini",
-      "appName": "Timer belajar — thecronometro.net",
+      "appName": "Timer belajar — thecronometro.es",
       "featureList": [
         "Preset 25/5, 50/10, 90/20",
         "Label mata pelajaran",
@@ -986,9 +986,9 @@
     "about": {
       "navLabel": "Tentang",
       "breadcrumbLabel": "Tentang",
-      "seoTitle": "Tentang thecronometro.net",
-      "seoDescription": "Akurasi dan privasi thecronometro.net.",
-      "h1": "Tentang thecronometro.net",
+      "seoTitle": "Tentang thecronometro.es",
+      "seoDescription": "Akurasi dan privasi thecronometro.es.",
+      "h1": "Tentang thecronometro.es",
       "lead": "Alat waktu cepat tanpa gangguan.",
       "sections": [
         {
@@ -1002,15 +1002,15 @@
     "contact": {
       "navLabel": "Kontak",
       "breadcrumbLabel": "Kontak",
-      "seoTitle": "Kontak | thecronometro.net",
-      "seoDescription": "Hubungi tim thecronometro.net.",
+      "seoTitle": "Kontak | thecronometro.es",
+      "seoDescription": "Hubungi tim thecronometro.es.",
       "h1": "Kontak",
       "lead": "Kirim saran atau laporan bug.",
       "sections": [
         {
           "heading": "Hubungi kami",
           "paragraphs": [
-            "hola@thecronometro.net"
+            "hola@thecronometro.es"
           ]
         }
       ]
@@ -1018,7 +1018,7 @@
     "privacy": {
       "navLabel": "Privasi",
       "breadcrumbLabel": "Privasi",
-      "seoTitle": "Kebijakan Privasi | thecronometro.net",
+      "seoTitle": "Kebijakan Privasi | thecronometro.es",
       "seoDescription": "Tanpa pelacakan, hanya penyimpanan lokal.",
       "h1": "Kebijakan privasi",
       "lead": "Tanpa akun atau cookie iklan.",
@@ -1034,8 +1034,8 @@
     "terms": {
       "navLabel": "Ketentuan",
       "breadcrumbLabel": "Ketentuan",
-      "seoTitle": "Ketentuan Penggunaan | thecronometro.net",
-      "seoDescription": "Ketentuan penggunaan gratis thecronometro.net.",
+      "seoTitle": "Ketentuan Penggunaan | thecronometro.es",
+      "seoDescription": "Ketentuan penggunaan gratis thecronometro.es.",
       "h1": "Ketentuan penggunaan",
       "lead": "Gratis untuk semua.",
       "sections": [

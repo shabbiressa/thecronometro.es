@@ -3,7 +3,7 @@ import type { MetadataRoute } from 'next';
 export default function manifest(): MetadataRoute.Manifest {
   return {
     id: '/',
-    name: 'thecronometro.net — Cronómetro y Temporizador Online',
+    name: 'thecronometro.es — Cronómetro y Temporizador Online',
     short_name: 'Cronómetro',
     description:
       'Cronómetro online gratuito, temporizador, cuenta regresiva y Pomodoro en 18 idiomas con precisión de centésimas y funcionamiento sin conexión.',

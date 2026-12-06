@@ -8,10 +8,10 @@
       "has": [
         {
           "type": "host",
-          "value": "www.thecronometro.net"
+          "value": "www.thecronometro.es"
         }
       ],
-      "destination": "https://thecronometro.net/:path*",
+      "destination": "https://thecronometro.es/:path*",
       "permanent": true
     }
   ],

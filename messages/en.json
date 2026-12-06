@@ -1,6 +1,6 @@
 {
   "site": {
-    "brand": "thecronometro.net",
+    "brand": "thecronometro.es",
     "tagline": "Accurate browser-based timekeeping",
     "homeBreadcrumb": "Home",
     "skipToTool": "Skip to stopwatch",
@@ -8,11 +8,11 @@
     "themeToLight": "Switch to light theme",
     "themeToDark": "Switch to dark theme",
     "updatedLabel": "Last updated",
-    "authorLine": "Written and reviewed by the thecronometro.net Editorial Team",
+    "authorLine": "Written and reviewed by the thecronometro.es Editorial Team",
     "aboutLinkText": "Read about our timing accuracy and principles",
     "relatedToolsTitle": "More free online time tools",
     "relatedToolsSubtitle": "Pick the exact instrument you need for studying, workouts, or presentations.",
-    "footerCopyright": "© 2026 thecronometro.net. Free online timing tools.",
+    "footerCopyright": "© 2026 thecronometro.es. Free online timing tools.",
     "footerNote": "No sign-up, no tracking cookies, and installable offline as a PWA.",
     "offlineBadge": "Offline mode active",
     "installApp": "Install app",
@@ -96,9 +96,9 @@
     "submitLabel": "Open draft in email app",
     "copyEmailLabel": "Copy contact email",
     "emailCopied": "Email copied",
-    "directEmail": "hola@thecronometro.net",
+    "directEmail": "hola@thecronometro.es",
     "successTitle": "Email draft ready",
-    "successBody": "Your email client should open a draft addressed to hola@thecronometro.net. You can also copy the address directly.",
+    "successBody": "Your email client should open a draft addressed to hola@thecronometro.es. You can also copy the address directly.",
     "errorMissing": "Please enter your name and a message before continuing."
   },
   "navLinks": [
@@ -142,11 +142,11 @@
     "home": {
       "navLabel": "Stopwatch",
       "breadcrumbLabel": "Online stopwatch",
-      "seoTitle": "Free Online Stopwatch with Laps & Centiseconds | thecronometro.net",
+      "seoTitle": "Free Online Stopwatch with Laps & Centiseconds | thecronometro.es",
       "seoDescription": "Accurate free online stopwatch with centiseconds, split laps, fullscreen mode, and keyboard shortcuts. Works offline on desktop and mobile.",
       "h1": "Free online stopwatch",
       "ogSubtitle": "Centisecond precision · Split laps · Fullscreen mode",
-      "appName": "Online Stopwatch — thecronometro.net",
+      "appName": "Online Stopwatch — thecronometro.es",
       "featureList": [
         "Centisecond accuracy powered by performance.now()",
         "Unlimited lap recording with split and cumulative totals",
@@ -272,11 +272,11 @@
     "big": {
       "navLabel": "Fullscreen",
       "breadcrumbLabel": "Big stopwatch",
-      "seoTitle": "Big Online Stopwatch Fullscreen Mode | thecronometro.net",
+      "seoTitle": "Big Online Stopwatch Fullscreen Mode | thecronometro.es",
       "seoDescription": "Big online stopwatch with giant high-contrast digits for fullscreen projection. Built for gyms, classrooms, projectors, and timed events.",
       "h1": "Big online stopwatch",
       "ogSubtitle": "Giant digits · Distance legibility · Fullscreen ready",
-      "appName": "Big Stopwatch — thecronometro.net",
+      "appName": "Big Stopwatch — thecronometro.es",
       "featureList": [
         "Oversized high-contrast typography readable across the room",
         "One-click fullscreen display or F keyboard shortcut",
@@ -393,11 +393,11 @@
     "digital": {
       "navLabel": "Digital",
       "breadcrumbLabel": "Digital stopwatch",
-      "seoTitle": "Digital Stopwatch Online with Centiseconds | thecronometro.net",
+      "seoTitle": "Digital Stopwatch Online with Centiseconds | thecronometro.es",
       "seoDescription": "Precision digital stopwatch online with centiseconds (0.01s), automatic lap statistics (fastest, slowest, average), and instant CSV export.",
       "h1": "Digital stopwatch online",
       "ogSubtitle": "0.01s precision · Lap analytics · Instant CSV export",
-      "appName": "Digital Stopwatch — thecronometro.net",
+      "appName": "Digital Stopwatch — thecronometro.es",
       "featureList": [
         "Crisp HH:MM:SS.cc digital readout with tabular alignment",
         "Fastest, slowest, and average lap calculations",
@@ -520,11 +520,11 @@
     "timer": {
       "navLabel": "Timer",
       "breadcrumbLabel": "Online timer",
-      "seoTitle": "Free Online Timer with Alarm & Presets | thecronometro.net",
+      "seoTitle": "Free Online Timer with Alarm & Presets | thecronometro.es",
       "seoDescription": "Free online countdown timer with Web Audio alarm, quick presets (5, 10, 25, 45, 60 min), custom input, and live tab-title countdown.",
       "h1": "Free online timer",
       "ogSubtitle": "Quick presets · Custom HH:MM:SS · Built-in Web Audio alarm",
-      "appName": "Online Timer — thecronometro.net",
+      "appName": "Online Timer — thecronometro.es",
       "featureList": [
         "One-tap presets for 5, 10, 25, 45, and 60 minutes",
         "Custom hours, minutes, and seconds input",
@@ -645,11 +645,11 @@
     "countdown": {
       "navLabel": "Countdown",
       "breadcrumbLabel": "Countdown timer",
-      "seoTitle": "Free Countdown Timer with Event Label | thecronometro.net",
+      "seoTitle": "Free Countdown Timer with Event Label | thecronometro.es",
       "seoDescription": "Customizable online countdown timer with event label, visual progress bar, fullscreen mode, and sound alert. Built for talks, exams, and streams.",
       "h1": "Online countdown timer",
       "ogSubtitle": "Custom event label · Visual progress · Built-in alert",
-      "appName": "Countdown Timer — thecronometro.net",
+      "appName": "Countdown Timer — thecronometro.es",
       "featureList": [
         "Editable event label shown above the clock",
         "Smooth visual progress bar tracking remaining time",
@@ -766,11 +766,11 @@
     "pomodoro": {
       "navLabel": "Pomodoro",
       "breadcrumbLabel": "Pomodoro timer",
-      "seoTitle": "Free Pomodoro Timer 25/5 Online | thecronometro.net",
+      "seoTitle": "Free Pomodoro Timer 25/5 Online | thecronometro.es",
       "seoDescription": "Free online Pomodoro timer with 25-minute focus blocks, 5-minute short breaks, and 15-minute long breaks every 4 cycles. Stay focused with zero clutter.",
       "h1": "Online Pomodoro timer",
       "ogSubtitle": "25 / 5 / 15 cycles · Session counter · Distraction-free",
-      "appName": "Pomodoro Timer — thecronometro.net",
+      "appName": "Pomodoro Timer — thecronometro.es",
       "featureList": [
         "Classic 25 min focus, 5 min short break, and 15 min long break cycles",
         "4-cycle round indicator plus daily completed Pomodoro count",
@@ -891,11 +891,11 @@
     "study": {
       "navLabel": "Study",
       "breadcrumbLabel": "Study timer",
-      "seoTitle": "Free Study Timer (25/5, 50/10, 90/20) | thecronometro.net",
+      "seoTitle": "Free Study Timer (25/5, 50/10, 90/20) | thecronometro.es",
       "seoDescription": "Free online study timer with 25/5, 50/10, and 90/20 blocks, subject label, and daily minutes studied tracker. Ideal for students and exam prep.",
       "h1": "Online study timer",
       "ogSubtitle": "25/5 · 50/10 · 90/20 blocks · Daily study minutes tracker",
-      "appName": "Study Timer — thecronometro.net",
+      "appName": "Study Timer — thecronometro.es",
       "featureList": [
         "One-click 25/5, 50/10, and 90/20 study presets",
         "Editable subject or topic label for each session",
@@ -1014,16 +1014,16 @@
     "about": {
       "navLabel": "About",
       "breadcrumbLabel": "About",
-      "seoTitle": "About thecronometro.net — Accuracy & Design Philosophy",
-      "seoDescription": "Learn how thecronometro.net delivers centisecond precision using performance.now, privacy-first local storage, WCAG accessibility, and offline PWA support.",
-      "h1": "About thecronometro.net",
+      "seoTitle": "About thecronometro.es — Accuracy & Design Philosophy",
+      "seoDescription": "Learn how thecronometro.es delivers centisecond precision using performance.now, privacy-first local storage, WCAG accessibility, and offline PWA support.",
+      "h1": "About thecronometro.es",
       "lead": "We build fast, accurate, distraction-free timekeeping tools for students, athletes, educators, and professionals.",
       "sections": [
         {
           "heading": "Why we built this tool",
           "paragraphs": [
             "Too many stopwatch websites bury a simple clock under pop-ups, laggy interval loops, and bloated scripts that break when Wi-Fi drops.",
-            "thecronometro.net puts the working instrument front and center above the fold, loads in milliseconds, and stays accurate on every screen."
+            "thecronometro.es puts the working instrument front and center above the fold, loads in milliseconds, and stays accurate on every screen."
           ]
         },
         {
@@ -1036,7 +1036,7 @@
         {
           "heading": "Editorial team & privacy commitment",
           "paragraphs": [
-            "All guides and instructions are written and reviewed by the thecronometro.net Editorial Team with a focus on clarity, technical accuracy, and WCAG 2.2 AA accessibility.",
+            "All guides and instructions are written and reviewed by the thecronometro.es Editorial Team with a focus on clarity, technical accuracy, and WCAG 2.2 AA accessibility.",
             "No registration or personal data collection is ever required."
           ]
         }
@@ -1045,15 +1045,15 @@
     "contact": {
       "navLabel": "Contact",
       "breadcrumbLabel": "Contact",
-      "seoTitle": "Contact | thecronometro.net",
-      "seoDescription": "Reach out to the thecronometro.net team to suggest features, report browser bugs, or ask privacy questions.",
+      "seoTitle": "Contact | thecronometro.es",
+      "seoDescription": "Reach out to the thecronometro.es team to suggest features, report browser bugs, or ask privacy questions.",
       "h1": "Contact",
       "lead": "Spotted a bug on a specific browser or have an idea to improve our stopwatch or timer tools? Send us a note.",
       "sections": [
         {
           "heading": "How to reach us",
           "paragraphs": [
-            "Email us directly at hola@thecronometro.net or use the quick message builder below. When reporting an issue, please mention your device and browser.",
+            "Email us directly at hola@thecronometro.es or use the quick message builder below. When reporting an issue, please mention your device and browser.",
             "We typically reply within 24 to 48 business hours."
           ]
         }
@@ -1062,10 +1062,10 @@
     "privacy": {
       "navLabel": "Privacy",
       "breadcrumbLabel": "Privacy policy",
-      "seoTitle": "Privacy Policy | thecronometro.net",
-      "seoDescription": "Transparent privacy policy for thecronometro.net: no accounts, local-only browser storage, and GDPR/LGPD alignment.",
+      "seoTitle": "Privacy Policy | thecronometro.es",
+      "seoDescription": "Transparent privacy policy for thecronometro.es: no accounts, local-only browser storage, and GDPR/LGPD alignment.",
       "h1": "Privacy policy",
-      "lead": "thecronometro.net is built around privacy by design. Every timing tool runs directly in your browser without accounts or tracking profiles.",
+      "lead": "thecronometro.es is built around privacy by design. Every timing tool runs directly in your browser without accounts or tracking profiles.",
       "sections": [
         {
           "heading": "1. Data stored locally on your device",
@@ -1083,7 +1083,7 @@
         {
           "heading": "3. Your rights (GDPR / LGPD)",
           "paragraphs": [
-            "If you contact us by email, we use your address solely to reply. You may request deletion at any time by writing to hola@thecronometro.net."
+            "If you contact us by email, we use your address solely to reply. You may request deletion at any time by writing to hola@thecronometro.es."
           ]
         }
       ]
@@ -1091,15 +1091,15 @@
     "terms": {
       "navLabel": "Terms",
       "breadcrumbLabel": "Terms of use",
-      "seoTitle": "Terms of Use | thecronometro.net",
-      "seoDescription": "Free terms of use for thecronometro.net covering online stopwatch, timer, countdown, and Pomodoro tools.",
+      "seoTitle": "Terms of Use | thecronometro.es",
+      "seoDescription": "Free terms of use for thecronometro.es covering online stopwatch, timer, countdown, and Pomodoro tools.",
       "h1": "Terms of use",
-      "lead": "By using thecronometro.net you agree to these straightforward terms designed to keep the service free, clear, and reliable.",
+      "lead": "By using thecronometro.es you agree to these straightforward terms designed to keep the service free, clear, and reliable.",
       "sections": [
         {
           "heading": "1. Free service",
           "paragraphs": [
-            "All timing tools on thecronometro.net are provided free of charge for personal, educational, and professional use."
+            "All timing tools on thecronometro.es are provided free of charge for personal, educational, and professional use."
           ]
         },
         {
@@ -1111,7 +1111,7 @@
         {
           "heading": "3. Intellectual property",
           "paragraphs": [
-            "The site interface, original copy, and thecronometro.net brand belong to their respective owners. Any CSV exports and lap data you generate belong entirely to you."
+            "The site interface, original copy, and thecronometro.es brand belong to their respective owners. Any CSV exports and lap data you generate belong entirely to you."
           ]
         }
       ]

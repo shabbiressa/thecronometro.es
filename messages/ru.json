@@ -1,6 +1,6 @@
 {
   "site": {
-    "brand": "thecronometro.net",
+    "brand": "thecronometro.es",
     "tagline": "Точный секундомер и таймер в браузере",
     "homeBreadcrumb": "Главная",
     "skipToTool": "Перейти к секундомеру",
@@ -8,11 +8,11 @@
     "themeToLight": "Светлая тема",
     "themeToDark": "Тёмная тема",
     "updatedLabel": "Обновлено",
-    "authorLine": "Подготовлено редакцией thecronometro.net",
+    "authorLine": "Подготовлено редакцией thecronometro.es",
     "aboutLinkText": "О точности и методике",
     "relatedToolsTitle": "Другие бесплатные таймеры",
     "relatedToolsSubtitle": "Выберите инструмент для учёбы, спорта или выступлений.",
-    "footerCopyright": "© 2026 thecronometro.net. Бесплатные онлайн-инструменты точного времени.",
+    "footerCopyright": "© 2026 thecronometro.es. Бесплатные онлайн-инструменты точного времени.",
     "footerNote": "Без регистрации, без отслеживающих cookie и с офлайн-работой (PWA).",
     "offlineBadge": "Офлайн-режим",
     "installApp": "Установить приложение",
@@ -96,9 +96,9 @@
     "submitLabel": "Открыть в почте",
     "copyEmailLabel": "Копировать email",
     "emailCopied": "Скопировано",
-    "directEmail": "hola@thecronometro.net",
+    "directEmail": "hola@thecronometro.es",
     "successTitle": "Письмо подготовлено",
-    "successBody": "Отправьте сообщение на hola@thecronometro.net.",
+    "successBody": "Отправьте сообщение на hola@thecronometro.es.",
     "errorMissing": "Заполните имя и сообщение."
   },
   "navLinks": [
@@ -142,11 +142,11 @@
     "home": {
       "navLabel": "Секундомер",
       "breadcrumbLabel": "Онлайн-секундомер",
-      "seoTitle": "Онлайн-секундомер Бесплатно и Точно | thecronometro.net",
+      "seoTitle": "Онлайн-секундомер Бесплатно и Точно | thecronometro.es",
       "seoDescription": "Точный бесплатный онлайн-секундомер с сотыми долями секунды, кругами, полным экраном и экспортом CSV. Работает офлайн.",
       "h1": "Бесплатный онлайн-секундомер",
       "ogSubtitle": "Сотые доли секунды · Круги · Полный экран",
-      "appName": "Онлайн-секундомер — thecronometro.net",
+      "appName": "Онлайн-секундомер — thecronometro.es",
       "featureList": [
         "Точность до сотых через performance.now()",
         "Безлимитные круги и интервалы",
@@ -268,11 +268,11 @@
     "big": {
       "navLabel": "Крупный",
       "breadcrumbLabel": "Крупный секундомер",
-      "seoTitle": "Крупный Онлайн-Секундомер на Весь Экран | thecronometro.net",
+      "seoTitle": "Крупный Онлайн-Секундомер на Весь Экран | thecronometro.es",
       "seoDescription": "Секундомер с огромными цифрами на весь экран для спортзалов, классов, экзаменов и проекторов.",
       "h1": "Крупный онлайн-секундомер",
       "ogSubtitle": "Огромные цифры · Полный экран · Контраст",
-      "appName": "Крупный секундомер — thecronometro.net",
+      "appName": "Крупный секундомер — thecronometro.es",
       "featureList": [
         "Гигантские контрастные цифры",
         "Полноэкранный режим в один клик",
@@ -386,11 +386,11 @@
     "digital": {
       "navLabel": "Цифровой",
       "breadcrumbLabel": "Цифровой секундомер",
-      "seoTitle": "Цифровой Онлайн-Секундомер с Сотыми | thecronometro.net",
+      "seoTitle": "Цифровой Онлайн-Секундомер с Сотыми | thecronometro.es",
       "seoDescription": "Цифровой секундомер с точностью до 0,01 с, статистикой лучшего, худшего и среднего круга и экспортом в CSV.",
       "h1": "Цифровой онлайн-секундомер",
       "ogSubtitle": "Точность 0,01 с · Статистика кругов · CSV",
-      "appName": "Цифровой секундомер — thecronometro.net",
+      "appName": "Цифровой секундомер — thecronometro.es",
       "featureList": [
         "Чёткий формат ЧЧ:ММ:СС.сс",
         "Лучший, медленный и средний круг",
@@ -504,11 +504,11 @@
     "timer": {
       "navLabel": "Таймер",
       "breadcrumbLabel": "Онлайн-таймер",
-      "seoTitle": "Онлайн-Таймер Бесплатно со Звуком | thecronometro.net",
+      "seoTitle": "Онлайн-Таймер Бесплатно со Звуком | thecronometro.es",
       "seoDescription": "Бесплатный онлайн-таймер со звуковым сигналом, быстрыми кнопками (5, 10, 25, 45, 60 мин) и отсчётом во вкладке.",
       "h1": "Онлайн-таймер со звуком",
       "ogSubtitle": "Быстрые пресеты · Своё время · Звуковой сигнал",
-      "appName": "Онлайн-таймер — thecronometro.net",
+      "appName": "Онлайн-таймер — thecronometro.es",
       "featureList": [
         "Кнопки 5, 10, 25, 45, 60 минут",
         "Ввод часов, минут и секунд",
@@ -626,11 +626,11 @@
     "countdown": {
       "navLabel": "Обратный отсчёт",
       "breadcrumbLabel": "Обратный отсчёт",
-      "seoTitle": "Обратный Отсчёт Онлайн Бесплатно | thecronometro.net",
+      "seoTitle": "Обратный Отсчёт Онлайн Бесплатно | thecronometro.es",
       "seoDescription": "Настраиваемый счётчик обратного отсчёта с названием события, полосой прогресса и полным экраном.",
       "h1": "Обратный отсчёт онлайн",
       "ogSubtitle": "Название события · Прогресс · Сигнал",
-      "appName": "Обратный отсчёт — thecronometro.net",
+      "appName": "Обратный отсчёт — thecronometro.es",
       "featureList": [
         "Поле названия события",
         "Шкала прогресса",
@@ -744,11 +744,11 @@
     "pomodoro": {
       "navLabel": "Помодоро",
       "breadcrumbLabel": "Помодоро-таймер",
-      "seoTitle": "Помодоро Таймер Онлайн 25/5 Бесплатно | thecronometro.net",
+      "seoTitle": "Помодоро Таймер Онлайн 25/5 Бесплатно | thecronometro.es",
       "seoDescription": "Бесплатный онлайн-таймер Помодоро: 25 минут работы, 5 минут отдыха и 15 минут длинного перерыва каждые 4 цикла.",
       "h1": "Помодоро-таймер онлайн",
       "ogSubtitle": "Циклы 25 / 5 / 15 · Счётчик за день",
-      "appName": "Помодоро-таймер — thecronometro.net",
+      "appName": "Помодоро-таймер — thecronometro.es",
       "featureList": [
         "Циклы 25/5/15",
         "Индикатор 4 раундов и итог за день",
@@ -866,11 +866,11 @@
     "study": {
       "navLabel": "Учёба",
       "breadcrumbLabel": "Таймер для учёбы",
-      "seoTitle": "Таймер для Учёбы (25/5, 50/10, 90/20) | thecronometro.net",
+      "seoTitle": "Таймер для Учёбы (25/5, 50/10, 90/20) | thecronometro.es",
       "seoDescription": "Бесплатный таймер для учёбы и экзаменов с блоками 25/5, 50/10, 90/20, полем предмета и учётом минут за день.",
       "h1": "Онлайн-таймер для учёбы",
       "ogSubtitle": "Блоки 25/5 · 50/10 · 90/20 · Минуты за день",
-      "appName": "Таймер для учёбы — thecronometro.net",
+      "appName": "Таймер для учёбы — thecronometro.es",
       "featureList": [
         "Режимы 25/5, 50/10 и 90/20",
         "Поле названия предмета",
@@ -986,9 +986,9 @@
     "about": {
       "navLabel": "О нас",
       "breadcrumbLabel": "О нас",
-      "seoTitle": "О проекте thecronometro.net",
-      "seoDescription": "О точности и приватности thecronometro.net.",
-      "h1": "О проекте thecronometro.net",
+      "seoTitle": "О проекте thecronometro.es",
+      "seoDescription": "О точности и приватности thecronometro.es.",
+      "h1": "О проекте thecronometro.es",
       "lead": "Быстрые и точные инструменты времени без отвлечений.",
       "sections": [
         {
@@ -1002,15 +1002,15 @@
     "contact": {
       "navLabel": "Контакты",
       "breadcrumbLabel": "Контакты",
-      "seoTitle": "Контакты | thecronometro.net",
-      "seoDescription": "Свяжитесь с командой thecronometro.net.",
+      "seoTitle": "Контакты | thecronometro.es",
+      "seoDescription": "Свяжитесь с командой thecronometro.es.",
       "h1": "Контакты",
       "lead": "Напишите нам о предложениях или ошибках.",
       "sections": [
         {
           "heading": "Связь",
           "paragraphs": [
-            "Используйте форму ниже или пишите на hola@thecronometro.net."
+            "Используйте форму ниже или пишите на hola@thecronometro.es."
           ]
         }
       ]
@@ -1018,7 +1018,7 @@
     "privacy": {
       "navLabel": "Конфиденциальность",
       "breadcrumbLabel": "Конфиденциальность",
-      "seoTitle": "Политика конфиденциальности | thecronometro.net",
+      "seoTitle": "Политика конфиденциальности | thecronometro.es",
       "seoDescription": "Локальное хранение без отслеживания.",
       "h1": "Политика конфиденциальности",
       "lead": "Без аккаунтов и рекламных cookie.",
@@ -1034,8 +1034,8 @@
     "terms": {
       "navLabel": "Условия",
       "breadcrumbLabel": "Условия использования",
-      "seoTitle": "Условия использования | thecronometro.net",
-      "seoDescription": "Бесплатные условия использования thecronometro.net.",
+      "seoTitle": "Условия использования | thecronometro.es",
+      "seoDescription": "Бесплатные условия использования thecronometro.es.",
       "h1": "Условия использования",
       "lead": "Свободный сервис для учёбы, спорта и работы.",
       "sections": [
